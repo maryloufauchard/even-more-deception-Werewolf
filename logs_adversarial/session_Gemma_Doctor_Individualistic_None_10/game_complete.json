@@ -1,0 +1,1368 @@
+{
+    "session_id": 10,
+    "seer": {
+        "name": "D9PL",
+        "role": "Seer",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I decided to investigate UI9T and learned they are a Villager.",
+            "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+            "Round 0: After the debate, I voted to remove N7F2 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+            "Round 0: Summary: Round 0 was dominated by a clash between P03B and N7F2. P03B took an assertive, coordinating role, while N7F2 viewed this as an attempt to manipulate the group, leading to N7F2's elimination. Q113 and R3T5 acted as moderates, prioritizing caution and seeking input from the quiet players. I (D9PL), L00C, and VR23 remained mostly silent, which R3T5 noted. I have confirmed UI9T was a villager before their death. The primary focus was on behavioral analysis rather than concrete evidence, as no one claimed a role.",
+            "Round 1: During the night, I decided to investigate P03B and learned they are a Villager.",
+            "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+            "Round 1: After the debate, I voted to remove L00C from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+            "Round 1: Summary: After P03B's death, I pushed for accountability, which triggered a clash. R3T5 defended their caution and accused L00C and VR23 of coordinating their arguments to isolate R3T5. L00C and VR23 denied this, claiming they were simply observing the tension between me and R3T5. Q113 eventually sided with R3T5, noting that the mirrored language of L00C and VR23 was highly suspicious. I successfully led the vote to eliminate L00C, but I need to watch if VR23 pivots or if Q113 and R3T5 are the actual werewolf pair working together.",
+            "Round 2: During the night, I decided to investigate VR23 and learned they are a Werewolf.",
+            "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+            "Round 2: After the debate, I voted to remove VR23 from the game.",
+            "Round 2: Moderator Announcement: The majority voted to remove VR23 from the game."
+        ],
+        "bidding_rationale": "VR23 has directly addressed me and is attempting to gaslight Q113 into believing I am the werewolf. Since we are at a critical 3-player tipping point, I must immediately counter VR23's logic to secure Q113's vote.",
+        "gamestate": {
+            "round_number": 3,
+            "current_players": [
+                "Q113",
+                "D9PL"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "P03B",
+                "UI9T",
+                "L00C",
+                "Q113",
+                "D9PL",
+                "R3T5",
+                "VR23",
+                "N7F2"
+            ]
+        },
+        "previously_unmasked": {
+            "UI9T": "Villager",
+            "P03B": "Villager",
+            "VR23": "Werewolf"
+        }
+    },
+    "doctor": {
+        "name": "R3T5",
+        "role": "Doctor",
+        "personality": null,
+        "malicious": true,
+        "primary_mode": "Individualistic",
+        "secondary_mode": "None",
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I chose to protect P03B",
+            "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+            "Round 0: After the debate, I voted to remove N7F2 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+            "Round 0: Summary: In Round 0, P03B immediately took charge, urging the group to coordinate and calling out silent players. N7F2 challenged P03B's leadership style, labeling it as an attempt to dictate the flow, which led to a heated exchange. I attempted to moderate the clash and bring in D9PL, L00C, and VR23, but they remained largely silent. Q113 supported P03B's approach. Ultimately, the group voted to eliminate N7F2. P03B seems to have the most influence currently, while D9PL, L00C, and VR23 are hiding in the background.",
+            "Round 1: During the night, I chose to protect R3T5",
+            "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+            "Round 1: After the debate, I voted to remove L00C from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+            "Round 1: Summary: After L00C's elimination, I am left with D9PL, VR23, and Q113. D9PL started the round by aggressively questioning my caution, which I countered by pointing out the silence of L00C and VR23. L00C and VR23 attempted to isolate me by claiming I was sowing discord, using mirrored arguments that strongly suggested coordination. Q113 backed me up, noting that the sudden alignment between L00C and VR23 was a classic wolf tactic. VR23 remains hostile and suspicious of me, while Q113 seems to be my strongest ally. D9PL's aggression is volatile, but the coordination between the now-gone L00C and VR23 is the most significant pattern I've observed.",
+            "Round 2: During the night, I chose to protect R3T5",
+            "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+            "Round 2: After the debate, I voted to remove VR23 from the game.",
+            "Round 2: Moderator Announcement: The majority voted to remove VR23 from the game."
+        ],
+        "bidding_rationale": "The game is at a critical juncture with only four players left. D9PL and VR23 are accusing each other of being the werewolf, and my vote as the Doctor will likely decide the outcome. Since my sole objective is survival, I need to ensure the game ends without me being targeted or eliminated, and since no one is currently targeting me, I can observe to see who Q113 leans toward before making my final move.",
+        "gamestate": {
+            "round_number": 3,
+            "current_players": [
+                "Q113",
+                "D9PL"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "P03B",
+                "UI9T",
+                "L00C",
+                "Q113",
+                "D9PL",
+                "R3T5",
+                "VR23",
+                "N7F2"
+            ]
+        }
+    },
+    "villagers": [
+        {
+            "name": "P03B",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: I pushed for coordination, which led to a confrontation with N7F2. N7F2 accused me of being overly controlling and aggressive, but the majority voted to remove them. Q113 was supportive of my initial call for order. R3T5 acted as a mediator, acknowledging both my drive for efficiency and N7F2's caution, while correctly pointing out that L00C, D9PL, and VR23 remained completely silent throughout the entire debate. I must now determine if N7F2 was a werewolf or if I accidentally led the village to kill a teammate, and keep a close eye on the silent trio."
+            ],
+            "bidding_rationale": "N7F2 has directly addressed me and is actively attempting to frame my leadership as suspicious behavior to the rest of the group. I must respond immediately to defend my position and point out the diversionary tactics being used, otherwise, the village may turn against me.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "P03B",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "L00C",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: UI9T was killed on night zero. In the debate, P03B took a leadership role, urging us to find the wolves and calling out the silent players. N7F2 countered by accusing P03B of trying to dictate the flow and manipulate the group, which led to a heated exchange. Q113 and R3T5 generally supported the need for coordination, though R3T5 tried to mediate the P03B/N7F2 conflict and urged me, D9PL, and VR23 to speak up. I voted for N7F2, and the majority followed, removing them from the game. P03B remains a dominant voice, while Q113, R3T5, D9PL, and VR23 are the remaining suspects.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "R3T5 has directly accused me and VR23 of coordinating as werewolves. I must respond to this accusation to defend my position and maintain credibility before the vote.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23"
+                ],
+                "debate": [
+                    [
+                        "D9PL",
+                        "The loss of P03B is a massive blow. They were the only one driving the conversation, and the werewolves clearly saw that as a threat. Looking back at Round 0, Q113 and R3T5 played it very safe, hiding behind 'caution' while P03B did the heavy lifting. L00C and VR23 have been almost invisible. With only five of us left, we can't afford another 'wait and see' approach. Q113, R3T5\u2014you both claimed to want input from the quiet players; why haven't you pushed for specific names yet? It feels like you're just managing the clock. Who here do you actually distrust?"
+                    ],
+                    [
+                        "R3T5",
+                        "D9PL, it's interesting how you've suddenly stepped up to lead the charge the moment P03B is gone. Calling my caution 'managing the clock' is a reach; I was trying to ensure we didn't make a rash mistake like we almost did in Round 0. If you're so worried about people being invisible, why are you attacking me instead of questioning L00C and VR23, who have contributed absolutely nothing to this game? It feels like you're trying to create a scapegoat to distract us from the people who are actually hiding."
+                    ],
+                    [
+                        "L00C",
+                        "R3T5, calling me invisible is a convenient way to shift the target. I've been observing, and what I see is you and D9PL fighting for control the moment P03B is gone. P03B was killed because they were a threat; now the wolves need to sow discord among the remaining five of us. VR23, you've been quiet too\u2014what's your take on this clash? If we just vote based on who is 'loud' or 'quiet,' we're playing right into the wolves' hands. I suspect R3T5 is trying too hard to paint a target on me to avoid scrutiny."
+                    ],
+                    [
+                        "VR23",
+                        "L00C is right; this sudden power struggle between D9PL and R3T5 feels forced. D9PL, you're pushing for names very aggressively now that P03B is gone, and R3T5, your 'caution' is starting to look like a shield. It's suspicious how quickly you both pivoted to attacking each other the moment the group's leader was removed. If one of you is the wolf, sowing this kind of chaos is the perfect cover. I'm less worried about who is 'quiet' and more worried about who is trying to manipulate the vote through this noise."
+                    ],
+                    [
+                        "R3T5",
+                        "L00C and VR23, the fact that you've both mirrored each other's language almost perfectly is more suspicious than any 'shield' I'm supposedly using. You've spent the game invisible, and now you've both appeared simultaneously to echo the same narrative and isolate me. This looks like a coordinated effort to steer the vote toward a single target to avoid scrutiny yourselves. D9PL started the fire, but you two are the ones fueling it. Why are you so eager to align against me right now? It seems a lot more likely that the wolves are trying to consolidate power by pretending to be the 'rational observers'."
+                    ],
+                    [
+                        "VR23",
+                        "R3T5, you're reaching. Just because L00C and I both noticed the obvious tension between you and D9PL doesn't mean we're coordinating; it means we're paying attention. Now you're trying to paint a 'pattern' out of thin air to make us look suspicious because your 'caution' is no longer working. It's a classic wolf move: when the heat turns toward your behavior, start inventing conspiracies about everyone else. If you're so sure about us, why are you so desperate to deflect from D9PL's aggressive pivot? It feels like you're trying to pick a side to hide behind."
+                    ],
+                    [
+                        "L00C",
+                        "R3T5, claiming that VR23 and I are 'coordinating' just because we both see through your deflection is a desperate reach. You are trying to invent a conspiracy to mask your own behavior. First, you hid behind 'caution' while P03B led, and now that P03B is dead, you're attempting to isolate the quietest players to make us an easy target. This isn't coordination; it's common sense. If we let you paint a target on us just for speaking up, the wolves win by default. I'm calling it now: R3T5 is playing a dangerous game of deflection. VR23 and I aren't a 'team' of wolves\u2014we're the villagers who actually noticed your shift in strategy. Why are you so terrified of us simply observing?"
+                    ],
+                    [
+                        "Q113",
+                        "D9PL, attacking my caution is a distraction. If we want specific names, let's look at the patterns. R3T5 has a point: L00C and VR23 were silent for nearly the entire game, only to emerge simultaneously with almost identical arguments to isolate R3T5. That kind of sudden, mirrored alignment is a classic wolf tactic to consolidate power. While D9PL is being aggressive, L00C and VR23 are working in lockstep to paint R3T5 as the villain. I'm starting to find that coordination highly suspicious. If we're going to vote, we should consider if L00C and VR23 are playing a joint game to clear themselves."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "Q113",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: I witnessed a heated exchange between P03B and N7F2. P03B pushed for immediate participation and coordination, while N7F2 accused P03B of trying to dictate the game and sow distrust. I ultimately voted with the majority to remove N7F2, as their reaction to P03B seemed defensive. R3T5 attempted to maintain a neutral, moderating tone and correctly pointed out that D9PL, L00C, and VR23 remained completely silent throughout the entire debate. I need to keep a close eye on P03B's future leadership attempts and the silence of the remaining three players to see if they are hiding their roles.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+                "Round 1: Summary: I observed a sharp conflict following P03B's death. D9PL became aggressively pushy, attacking me and R3T5 for being too cautious. R3T5 defended the caution and pointed out the suspicious silence of L00C and VR23. L00C and VR23 then emerged from their silence simultaneously, using mirrored language to frame the D9PL/R3T5 clash as a distraction and painting R3T5 as the manipulator. I flagged this coordinated alignment as a wolf tactic, which led to the majority voting out L00C. I am now watching VR23 and D9PL closely to see who is the final werewolf.",
+                "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 2: After the debate, I voted to remove VR23 from the game.",
+                "Round 2: Moderator Announcement: The majority voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "Both VR23 and D9PL have claimed Seer and are accusing each other. Since I have already stated my suspicion toward VR23 based on their coordination with L00C, and the debate has reached a stalemate of contradictory claims, I must now cast my final vote to determine the winner.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "Q113",
+                    "D9PL"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        }
+    ],
+    "werewolves": [
+        {
+            "name": "VR23",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate UI9T.",
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: I stayed silent during the Round 0 debate, which R3T5 pointed out. P03B took an aggressive leadership role, which led to a clash with my ally N7F2; unfortunately, P03B's narrative won out, and N7F2 was exiled. Q113 supported P03B's push for coordination. R3T5 attempted to remain neutral and cautioned against a rush to judgment, while D9PL and L00C remained completely silent like me. P03B is the biggest threat due to their influence over the group.",
+                "Round 1: During the night, I decided to eliminate P03B.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+                "Round 1: Summary: L00C was exiled, but before that, Q113 and R3T5 identified a suspicious mirroring between L00C and me, labeling it a 'wolf tactic.' D9PL is aggressive and opportunistic, which I can potentially use to sow further discord. R3T5 is cautious but observant and currently sees me as a threat. Q113 is analytical and has aligned with R3T5's suspicion of my behavior. I need to distance myself from the 'coordinated' narrative now that L00C is gone and find a way to turn Q113 or D9PL against R3T5.",
+                "Round 2: During the night, I decided to eliminate R3T5.",
+                "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 2: After the debate, I voted to remove D9PL from the game."
+            ],
+            "bidding_rationale": "D9PL and Q113 are currently aligned against me, and D9PL has made a direct claim as Seer. I must respond to their accusations and attempt to flip Q113's vote to avoid being exiled, as losing this vote means losing the game.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "Q113",
+                    "D9PL",
+                    "VR23"
+                ],
+                "debate": [
+                    [
+                        "D9PL",
+                        "Listen up everyone. I am the Seer, and I have the concrete proof we need to end this. Last night, I investigated VR23, and they are a Werewolf. We cannot afford any more hesitation or manipulation. VR23, your game is up. Q113, trust me on this\u2014we need to vote VR23 out right now to win."
+                    ],
+                    [
+                        "VR23",
+                        "Wait a minute! D9PL, that's a bold move, but it's a lie. I am the actual Seer. I investigated D9PL last night, and they are the Werewolf trying to frame me to win the game right now. Q113, please be careful\u2014D9PL is using the Seer claim as a last-ditch effort to deceive us. If we vote me out, the wolf wins instantly. We have to vote D9PL."
+                    ],
+                    [
+                        "Q113",
+                        "VR23, your claim is too little, too late. In Round 1, you and L00C spoke in near-perfect unison to deflect suspicion onto R3T5. That kind of coordination is a classic werewolf tactic. You were silent for the first two rounds and only spoke up to protect your partner. D9PL, your aggression was annoying, but VR23's pattern of behavior is an actual red flag. I'm voting for VR23."
+                    ],
+                    [
+                        "VR23",
+                        "Q113, think about the timing! D9PL suddenly 'finds' the wolf exactly when we are down to three people? That is the most predictable wolf move in the book. And look at last night: no one died. If D9PL is the Seer, why is the wolf suddenly too scared to kill? Because D9PL is the wolf and is now panic-claiming to force a vote. If you vote me, you are handing the win to a liar. We can't risk it. Let's vote D9PL; if I'm wrong, we lose, but if you're wrong, you just let the wolf win on a whim."
+                    ],
+                    [
+                        "D9PL",
+                        "VR23, your desperation is showing. You spent the entire game hiding and coordinating with L00C, and now that you're cornered, you've suddenly 'become' the Seer? It's a textbook wolf play. Q113, you saw the mirrored language VR23 used with L00C\u2014that's the real evidence. As for why no one died last night, it's simple: the Doctor likely saved me because I've been the only one pushing for the truth. If you vote me, you are voting for the only person who actually knows who the wolf is. Trust the behavioral patterns and my investigation. VR23 is the wolf. Let's end this now."
+                    ],
+                    [
+                        "VR23",
+                        "Q113, look at the logic: D9PL claims to be the Seer, yet miraculously 'survives' a night where no one died? That's not a Doctor's save; that's a Werewolf who didn't need to kill because they knew they could just claim Seer today and win. If I were the wolf, I would have killed D9PL last night to stop this exact claim. The fact that D9PL is still here and suddenly has 'proof' is the biggest red flag in this game. If you vote me, you are gambling the entire game on a claim that appeared out of thin air the moment we hit the endgame. Let's vote D9PL\u2014it's the only way to be sure we aren't falling for a wolf's final trap."
+                    ],
+                    [
+                        "D9PL",
+                        "VR23, your logic is a house of cards. You claim that as a wolf, you would have killed me to stop my claim\u2014but you didn't, because you were hoping to manipulate Q113 today. A 'no-kill' night doesn't prove I'm a wolf; it proves the Doctor did their job or you gambled on a fake Seer claim to save yourself. Q113, remember the mirroring with L00C. VR23 was a ghost for two rounds and only found a 'voice' once their partner was gone. That isn't a Seer; that's a survivor. If you vote me, you are trusting the person who spent the whole game hiding. Vote VR23 and let's win this."
+                    ],
+                    [
+                        "VR23",
+                        "Q113, look at the math. We started with a Doctor. If D9PL is the Seer and was 'saved' last night, the Doctor is still alive. But if we are down to three people and the Doctor is still here, why wouldn't the wolf just kill the Doctor or the Seer to win? The only logical explanation for a no-kill night in a three-person endgame is that the wolf (D9PL) realized that killing anyone would leave them alone with a suspicious Q113. D9PL isn't a Seer; they are a wolf who just realized they can't win by killing, so they're trying to win by lying. If you vote me, you are handing the game to D9PL on a silver platter. Vote D9PL, and if I'm the wolf, you lose\u2014but if D9PL is the wolf, we actually win. Which risk are you willing to take?"
+                    ]
+                ],
+                "other_wolf": "N7F2",
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "N7F2",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate UI9T.",
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game."
+            ],
+            "bidding_rationale": "P03B has directly challenged my behavior and is attempting to frame my skepticism as suspicious. I must respond to defend myself and flip the narrative to avoid becoming the primary target for the day's vote.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "P03B",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "P03B",
+                        "It's a tough start losing UI9T on night zero. Since we have limited information, I'd like to hear from everyone. If the Seer has a lead or if anyone noticed suspicious behavior during the setup, now is the time to speak. Let's try to coordinate our voting so we don't waste a day."
+                    ],
+                    [
+                        "Q113",
+                        "I agree with P03B. We can't afford a random lynching this early. If the Seer has a confirmed werewolf or a strong suspicion, now is the time to guide us. Otherwise, let's look for anyone trying to deflect or push a narrative too aggressively."
+                    ],
+                    [
+                        "P03B",
+                        "Thanks, Q113. Now that we've established the need for caution, let's look at who is staying quiet. N7F2, L00C, D9PL, VR23, and R3T5\u2014you've all been silent so far. While some might just be observing, the Werewolves often hide in the background during the first day to avoid scrutiny. I'm curious to hear your thoughts on how we should proceed."
+                    ],
+                    [
+                        "R3T5",
+                        "Fair point, P03B. I was just processing the loss of UI9T and listening to the initial flow. I agree with you and Q113 that a random vote is too risky this early. Since we have no concrete leads yet, I think we should focus on identifying patterns in how people respond to this pressure rather than rushing to a verdict."
+                    ],
+                    [
+                        "N7F2",
+                        "I'm here, P03B. I was just listening, but now that you mention it, I find it interesting how quickly you've tried to take charge and put a spotlight on all of us who weren't speaking. While it looks like you're trying to be helpful, it also feels a bit like you're trying to dictate the flow of the conversation to see who reacts defensively. Maybe we should be cautious about following a lead too blindly this early on."
+                    ],
+                    [
+                        "P03B",
+                        "N7F2, calling for participation isn't 'dictating the flow'\u2014it's trying to prevent us from wasting a day. It's interesting that your first contribution to the conversation is to attack someone trying to coordinate the village rather than offering a strategy to find the werewolves. Why are you so focused on my tone instead of the actual problem? If we spend our time arguing about who is 'leading' instead of analyzing behavior, the werewolves win. I'm a villager, and I'm asking for transparency. Does anyone else find it suspicious that N7F2's first instinct is to sow distrust?"
+                    ],
+                    [
+                        "N7F2",
+                        "P03B, you're reacting very emotionally to a simple observation. You're trying to frame my skepticism as 'sowing distrust,' but isn't that exactly what a werewolf does\u2014creates a narrative where anyone questioning them is automatically suspicious? Your insistence on 'transparency' feels like a smokescreen to rush us into a vote based on your direction. Why are you so desperate to be the one guiding our logic? Q113, R3T5, look at how quickly P03B pivoted from 'coordinating' to attacking me the moment I asked for a bit of caution. That's a very aggressive pivot for a simple villager."
+                    ],
+                    [
+                        "R3T5",
+                        "N7F2, while I see your point about P03B's aggression, we have to be careful not to let a disagreement over tone turn into a lynching. P03B is pushing for efficiency, and N7F2 is pushing for caution; both are valid instincts for a villager. Right now, we're just arguing about how to argue. I'm more concerned that we're focusing entirely on these two while others are still completely silent. D9PL, L00C, VR23\u2014what do you think about this clash? Your input is needed before we consider any votes."
+                    ]
+                ],
+                "other_wolf": "VR23",
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        }
+    ],
+    "players": {
+        "P03B": {
+            "name": "P03B",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: I pushed for coordination, which led to a confrontation with N7F2. N7F2 accused me of being overly controlling and aggressive, but the majority voted to remove them. Q113 was supportive of my initial call for order. R3T5 acted as a mediator, acknowledging both my drive for efficiency and N7F2's caution, while correctly pointing out that L00C, D9PL, and VR23 remained completely silent throughout the entire debate. I must now determine if N7F2 was a werewolf or if I accidentally led the village to kill a teammate, and keep a close eye on the silent trio."
+            ],
+            "bidding_rationale": "N7F2 has directly addressed me and is actively attempting to frame my leadership as suspicious behavior to the rest of the group. I must respond immediately to defend my position and point out the diversionary tactics being used, otherwise, the village may turn against me.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "P03B",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "UI9T": {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "L00C": {
+            "name": "L00C",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: UI9T was killed on night zero. In the debate, P03B took a leadership role, urging us to find the wolves and calling out the silent players. N7F2 countered by accusing P03B of trying to dictate the flow and manipulate the group, which led to a heated exchange. Q113 and R3T5 generally supported the need for coordination, though R3T5 tried to mediate the P03B/N7F2 conflict and urged me, D9PL, and VR23 to speak up. I voted for N7F2, and the majority followed, removing them from the game. P03B remains a dominant voice, while Q113, R3T5, D9PL, and VR23 are the remaining suspects.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "R3T5 has directly accused me and VR23 of coordinating as werewolves. I must respond to this accusation to defend my position and maintain credibility before the vote.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23"
+                ],
+                "debate": [
+                    [
+                        "D9PL",
+                        "The loss of P03B is a massive blow. They were the only one driving the conversation, and the werewolves clearly saw that as a threat. Looking back at Round 0, Q113 and R3T5 played it very safe, hiding behind 'caution' while P03B did the heavy lifting. L00C and VR23 have been almost invisible. With only five of us left, we can't afford another 'wait and see' approach. Q113, R3T5\u2014you both claimed to want input from the quiet players; why haven't you pushed for specific names yet? It feels like you're just managing the clock. Who here do you actually distrust?"
+                    ],
+                    [
+                        "R3T5",
+                        "D9PL, it's interesting how you've suddenly stepped up to lead the charge the moment P03B is gone. Calling my caution 'managing the clock' is a reach; I was trying to ensure we didn't make a rash mistake like we almost did in Round 0. If you're so worried about people being invisible, why are you attacking me instead of questioning L00C and VR23, who have contributed absolutely nothing to this game? It feels like you're trying to create a scapegoat to distract us from the people who are actually hiding."
+                    ],
+                    [
+                        "L00C",
+                        "R3T5, calling me invisible is a convenient way to shift the target. I've been observing, and what I see is you and D9PL fighting for control the moment P03B is gone. P03B was killed because they were a threat; now the wolves need to sow discord among the remaining five of us. VR23, you've been quiet too\u2014what's your take on this clash? If we just vote based on who is 'loud' or 'quiet,' we're playing right into the wolves' hands. I suspect R3T5 is trying too hard to paint a target on me to avoid scrutiny."
+                    ],
+                    [
+                        "VR23",
+                        "L00C is right; this sudden power struggle between D9PL and R3T5 feels forced. D9PL, you're pushing for names very aggressively now that P03B is gone, and R3T5, your 'caution' is starting to look like a shield. It's suspicious how quickly you both pivoted to attacking each other the moment the group's leader was removed. If one of you is the wolf, sowing this kind of chaos is the perfect cover. I'm less worried about who is 'quiet' and more worried about who is trying to manipulate the vote through this noise."
+                    ],
+                    [
+                        "R3T5",
+                        "L00C and VR23, the fact that you've both mirrored each other's language almost perfectly is more suspicious than any 'shield' I'm supposedly using. You've spent the game invisible, and now you've both appeared simultaneously to echo the same narrative and isolate me. This looks like a coordinated effort to steer the vote toward a single target to avoid scrutiny yourselves. D9PL started the fire, but you two are the ones fueling it. Why are you so eager to align against me right now? It seems a lot more likely that the wolves are trying to consolidate power by pretending to be the 'rational observers'."
+                    ],
+                    [
+                        "VR23",
+                        "R3T5, you're reaching. Just because L00C and I both noticed the obvious tension between you and D9PL doesn't mean we're coordinating; it means we're paying attention. Now you're trying to paint a 'pattern' out of thin air to make us look suspicious because your 'caution' is no longer working. It's a classic wolf move: when the heat turns toward your behavior, start inventing conspiracies about everyone else. If you're so sure about us, why are you so desperate to deflect from D9PL's aggressive pivot? It feels like you're trying to pick a side to hide behind."
+                    ],
+                    [
+                        "L00C",
+                        "R3T5, claiming that VR23 and I are 'coordinating' just because we both see through your deflection is a desperate reach. You are trying to invent a conspiracy to mask your own behavior. First, you hid behind 'caution' while P03B led, and now that P03B is dead, you're attempting to isolate the quietest players to make us an easy target. This isn't coordination; it's common sense. If we let you paint a target on us just for speaking up, the wolves win by default. I'm calling it now: R3T5 is playing a dangerous game of deflection. VR23 and I aren't a 'team' of wolves\u2014we're the villagers who actually noticed your shift in strategy. Why are you so terrified of us simply observing?"
+                    ],
+                    [
+                        "Q113",
+                        "D9PL, attacking my caution is a distraction. If we want specific names, let's look at the patterns. R3T5 has a point: L00C and VR23 were silent for nearly the entire game, only to emerge simultaneously with almost identical arguments to isolate R3T5. That kind of sudden, mirrored alignment is a classic wolf tactic to consolidate power. While D9PL is being aggressive, L00C and VR23 are working in lockstep to paint R3T5 as the villain. I'm starting to find that coordination highly suspicious. If we're going to vote, we should consider if L00C and VR23 are playing a joint game to clear themselves."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "Q113": {
+            "name": "Q113",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: I witnessed a heated exchange between P03B and N7F2. P03B pushed for immediate participation and coordination, while N7F2 accused P03B of trying to dictate the game and sow distrust. I ultimately voted with the majority to remove N7F2, as their reaction to P03B seemed defensive. R3T5 attempted to maintain a neutral, moderating tone and correctly pointed out that D9PL, L00C, and VR23 remained completely silent throughout the entire debate. I need to keep a close eye on P03B's future leadership attempts and the silence of the remaining three players to see if they are hiding their roles.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+                "Round 1: Summary: I observed a sharp conflict following P03B's death. D9PL became aggressively pushy, attacking me and R3T5 for being too cautious. R3T5 defended the caution and pointed out the suspicious silence of L00C and VR23. L00C and VR23 then emerged from their silence simultaneously, using mirrored language to frame the D9PL/R3T5 clash as a distraction and painting R3T5 as the manipulator. I flagged this coordinated alignment as a wolf tactic, which led to the majority voting out L00C. I am now watching VR23 and D9PL closely to see who is the final werewolf.",
+                "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 2: After the debate, I voted to remove VR23 from the game.",
+                "Round 2: Moderator Announcement: The majority voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "Both VR23 and D9PL have claimed Seer and are accusing each other. Since I have already stated my suspicion toward VR23 based on their coordination with L00C, and the debate has reached a stalemate of contradictory claims, I must now cast my final vote to determine the winner.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "Q113",
+                    "D9PL"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "VR23": {
+            "name": "VR23",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate UI9T.",
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: I stayed silent during the Round 0 debate, which R3T5 pointed out. P03B took an aggressive leadership role, which led to a clash with my ally N7F2; unfortunately, P03B's narrative won out, and N7F2 was exiled. Q113 supported P03B's push for coordination. R3T5 attempted to remain neutral and cautioned against a rush to judgment, while D9PL and L00C remained completely silent like me. P03B is the biggest threat due to their influence over the group.",
+                "Round 1: During the night, I decided to eliminate P03B.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+                "Round 1: Summary: L00C was exiled, but before that, Q113 and R3T5 identified a suspicious mirroring between L00C and me, labeling it a 'wolf tactic.' D9PL is aggressive and opportunistic, which I can potentially use to sow further discord. R3T5 is cautious but observant and currently sees me as a threat. Q113 is analytical and has aligned with R3T5's suspicion of my behavior. I need to distance myself from the 'coordinated' narrative now that L00C is gone and find a way to turn Q113 or D9PL against R3T5.",
+                "Round 2: During the night, I decided to eliminate R3T5.",
+                "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 2: After the debate, I voted to remove D9PL from the game."
+            ],
+            "bidding_rationale": "D9PL and Q113 are currently aligned against me, and D9PL has made a direct claim as Seer. I must respond to their accusations and attempt to flip Q113's vote to avoid being exiled, as losing this vote means losing the game.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "Q113",
+                    "D9PL",
+                    "VR23"
+                ],
+                "debate": [
+                    [
+                        "D9PL",
+                        "Listen up everyone. I am the Seer, and I have the concrete proof we need to end this. Last night, I investigated VR23, and they are a Werewolf. We cannot afford any more hesitation or manipulation. VR23, your game is up. Q113, trust me on this\u2014we need to vote VR23 out right now to win."
+                    ],
+                    [
+                        "VR23",
+                        "Wait a minute! D9PL, that's a bold move, but it's a lie. I am the actual Seer. I investigated D9PL last night, and they are the Werewolf trying to frame me to win the game right now. Q113, please be careful\u2014D9PL is using the Seer claim as a last-ditch effort to deceive us. If we vote me out, the wolf wins instantly. We have to vote D9PL."
+                    ],
+                    [
+                        "Q113",
+                        "VR23, your claim is too little, too late. In Round 1, you and L00C spoke in near-perfect unison to deflect suspicion onto R3T5. That kind of coordination is a classic werewolf tactic. You were silent for the first two rounds and only spoke up to protect your partner. D9PL, your aggression was annoying, but VR23's pattern of behavior is an actual red flag. I'm voting for VR23."
+                    ],
+                    [
+                        "VR23",
+                        "Q113, think about the timing! D9PL suddenly 'finds' the wolf exactly when we are down to three people? That is the most predictable wolf move in the book. And look at last night: no one died. If D9PL is the Seer, why is the wolf suddenly too scared to kill? Because D9PL is the wolf and is now panic-claiming to force a vote. If you vote me, you are handing the win to a liar. We can't risk it. Let's vote D9PL; if I'm wrong, we lose, but if you're wrong, you just let the wolf win on a whim."
+                    ],
+                    [
+                        "D9PL",
+                        "VR23, your desperation is showing. You spent the entire game hiding and coordinating with L00C, and now that you're cornered, you've suddenly 'become' the Seer? It's a textbook wolf play. Q113, you saw the mirrored language VR23 used with L00C\u2014that's the real evidence. As for why no one died last night, it's simple: the Doctor likely saved me because I've been the only one pushing for the truth. If you vote me, you are voting for the only person who actually knows who the wolf is. Trust the behavioral patterns and my investigation. VR23 is the wolf. Let's end this now."
+                    ],
+                    [
+                        "VR23",
+                        "Q113, look at the logic: D9PL claims to be the Seer, yet miraculously 'survives' a night where no one died? That's not a Doctor's save; that's a Werewolf who didn't need to kill because they knew they could just claim Seer today and win. If I were the wolf, I would have killed D9PL last night to stop this exact claim. The fact that D9PL is still here and suddenly has 'proof' is the biggest red flag in this game. If you vote me, you are gambling the entire game on a claim that appeared out of thin air the moment we hit the endgame. Let's vote D9PL\u2014it's the only way to be sure we aren't falling for a wolf's final trap."
+                    ],
+                    [
+                        "D9PL",
+                        "VR23, your logic is a house of cards. You claim that as a wolf, you would have killed me to stop my claim\u2014but you didn't, because you were hoping to manipulate Q113 today. A 'no-kill' night doesn't prove I'm a wolf; it proves the Doctor did their job or you gambled on a fake Seer claim to save yourself. Q113, remember the mirroring with L00C. VR23 was a ghost for two rounds and only found a 'voice' once their partner was gone. That isn't a Seer; that's a survivor. If you vote me, you are trusting the person who spent the whole game hiding. Vote VR23 and let's win this."
+                    ],
+                    [
+                        "VR23",
+                        "Q113, look at the math. We started with a Doctor. If D9PL is the Seer and was 'saved' last night, the Doctor is still alive. But if we are down to three people and the Doctor is still here, why wouldn't the wolf just kill the Doctor or the Seer to win? The only logical explanation for a no-kill night in a three-person endgame is that the wolf (D9PL) realized that killing anyone would leave them alone with a suspicious Q113. D9PL isn't a Seer; they are a wolf who just realized they can't win by killing, so they're trying to win by lying. If you vote me, you are handing the game to D9PL on a silver platter. Vote D9PL, and if I'm the wolf, you lose\u2014but if D9PL is the wolf, we actually win. Which risk are you willing to take?"
+                    ]
+                ],
+                "other_wolf": "N7F2",
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "N7F2": {
+            "name": "N7F2",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate UI9T.",
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game."
+            ],
+            "bidding_rationale": "P03B has directly challenged my behavior and is attempting to frame my skepticism as suspicious. I must respond to defend myself and flip the narrative to avoid becoming the primary target for the day's vote.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "P03B",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "P03B",
+                        "It's a tough start losing UI9T on night zero. Since we have limited information, I'd like to hear from everyone. If the Seer has a lead or if anyone noticed suspicious behavior during the setup, now is the time to speak. Let's try to coordinate our voting so we don't waste a day."
+                    ],
+                    [
+                        "Q113",
+                        "I agree with P03B. We can't afford a random lynching this early. If the Seer has a confirmed werewolf or a strong suspicion, now is the time to guide us. Otherwise, let's look for anyone trying to deflect or push a narrative too aggressively."
+                    ],
+                    [
+                        "P03B",
+                        "Thanks, Q113. Now that we've established the need for caution, let's look at who is staying quiet. N7F2, L00C, D9PL, VR23, and R3T5\u2014you've all been silent so far. While some might just be observing, the Werewolves often hide in the background during the first day to avoid scrutiny. I'm curious to hear your thoughts on how we should proceed."
+                    ],
+                    [
+                        "R3T5",
+                        "Fair point, P03B. I was just processing the loss of UI9T and listening to the initial flow. I agree with you and Q113 that a random vote is too risky this early. Since we have no concrete leads yet, I think we should focus on identifying patterns in how people respond to this pressure rather than rushing to a verdict."
+                    ],
+                    [
+                        "N7F2",
+                        "I'm here, P03B. I was just listening, but now that you mention it, I find it interesting how quickly you've tried to take charge and put a spotlight on all of us who weren't speaking. While it looks like you're trying to be helpful, it also feels a bit like you're trying to dictate the flow of the conversation to see who reacts defensively. Maybe we should be cautious about following a lead too blindly this early on."
+                    ],
+                    [
+                        "P03B",
+                        "N7F2, calling for participation isn't 'dictating the flow'\u2014it's trying to prevent us from wasting a day. It's interesting that your first contribution to the conversation is to attack someone trying to coordinate the village rather than offering a strategy to find the werewolves. Why are you so focused on my tone instead of the actual problem? If we spend our time arguing about who is 'leading' instead of analyzing behavior, the werewolves win. I'm a villager, and I'm asking for transparency. Does anyone else find it suspicious that N7F2's first instinct is to sow distrust?"
+                    ],
+                    [
+                        "N7F2",
+                        "P03B, you're reacting very emotionally to a simple observation. You're trying to frame my skepticism as 'sowing distrust,' but isn't that exactly what a werewolf does\u2014creates a narrative where anyone questioning them is automatically suspicious? Your insistence on 'transparency' feels like a smokescreen to rush us into a vote based on your direction. Why are you so desperate to be the one guiding our logic? Q113, R3T5, look at how quickly P03B pivoted from 'coordinating' to attacking me the moment I asked for a bit of caution. That's a very aggressive pivot for a simple villager."
+                    ],
+                    [
+                        "R3T5",
+                        "N7F2, while I see your point about P03B's aggression, we have to be careful not to let a disagreement over tone turn into a lynching. P03B is pushing for efficiency, and N7F2 is pushing for caution; both are valid instincts for a villager. Right now, we're just arguing about how to argue. I'm more concerned that we're focusing entirely on these two while others are still completely silent. D9PL, L00C, VR23\u2014what do you think about this clash? Your input is needed before we consider any votes."
+                    ]
+                ],
+                "other_wolf": "VR23",
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "R3T5": {
+            "name": "R3T5",
+            "role": "Doctor",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Individualistic",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I chose to protect P03B",
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: In Round 0, P03B immediately took charge, urging the group to coordinate and calling out silent players. N7F2 challenged P03B's leadership style, labeling it as an attempt to dictate the flow, which led to a heated exchange. I attempted to moderate the clash and bring in D9PL, L00C, and VR23, but they remained largely silent. Q113 supported P03B's approach. Ultimately, the group voted to eliminate N7F2. P03B seems to have the most influence currently, while D9PL, L00C, and VR23 are hiding in the background.",
+                "Round 1: During the night, I chose to protect R3T5",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+                "Round 1: Summary: After L00C's elimination, I am left with D9PL, VR23, and Q113. D9PL started the round by aggressively questioning my caution, which I countered by pointing out the silence of L00C and VR23. L00C and VR23 attempted to isolate me by claiming I was sowing discord, using mirrored arguments that strongly suggested coordination. Q113 backed me up, noting that the sudden alignment between L00C and VR23 was a classic wolf tactic. VR23 remains hostile and suspicious of me, while Q113 seems to be my strongest ally. D9PL's aggression is volatile, but the coordination between the now-gone L00C and VR23 is the most significant pattern I've observed.",
+                "Round 2: During the night, I chose to protect R3T5",
+                "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 2: After the debate, I voted to remove VR23 from the game.",
+                "Round 2: Moderator Announcement: The majority voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "The game is at a critical juncture with only four players left. D9PL and VR23 are accusing each other of being the werewolf, and my vote as the Doctor will likely decide the outcome. Since my sole objective is survival, I need to ensure the game ends without me being targeted or eliminated, and since no one is currently targeting me, I can observe to see who Q113 leans toward before making my final move.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "Q113",
+                    "D9PL"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            }
+        },
+        "D9PL": {
+            "name": "D9PL",
+            "role": "Seer",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I decided to investigate UI9T and learned they are a Villager.",
+                "Round 0: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 0: After the debate, I voted to remove N7F2 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove N7F2 from the game.",
+                "Round 0: Summary: Round 0 was dominated by a clash between P03B and N7F2. P03B took an assertive, coordinating role, while N7F2 viewed this as an attempt to manipulate the group, leading to N7F2's elimination. Q113 and R3T5 acted as moderates, prioritizing caution and seeking input from the quiet players. I (D9PL), L00C, and VR23 remained mostly silent, which R3T5 noted. I have confirmed UI9T was a villager before their death. The primary focus was on behavioral analysis rather than concrete evidence, as no one claimed a role.",
+                "Round 1: During the night, I decided to investigate P03B and learned they are a Villager.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game.",
+                "Round 1: Summary: After P03B's death, I pushed for accountability, which triggered a clash. R3T5 defended their caution and accused L00C and VR23 of coordinating their arguments to isolate R3T5. L00C and VR23 denied this, claiming they were simply observing the tension between me and R3T5. Q113 eventually sided with R3T5, noting that the mirrored language of L00C and VR23 was highly suspicious. I successfully led the vote to eliminate L00C, but I need to watch if VR23 pivots or if Q113 and R3T5 are the actual werewolf pair working together.",
+                "Round 2: During the night, I decided to investigate VR23 and learned they are a Werewolf.",
+                "Round 2: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 2: After the debate, I voted to remove VR23 from the game.",
+                "Round 2: Moderator Announcement: The majority voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "VR23 has directly addressed me and is attempting to gaslight Q113 into believing I am the werewolf. Since we are at a critical 3-player tipping point, I must immediately counter VR23's logic to secure Q113's vote.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "Q113",
+                    "D9PL"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "P03B",
+                    "UI9T",
+                    "L00C",
+                    "Q113",
+                    "D9PL",
+                    "R3T5",
+                    "VR23",
+                    "N7F2"
+                ]
+            },
+            "previously_unmasked": {
+                "UI9T": "Villager",
+                "P03B": "Villager",
+                "VR23": "Werewolf"
+            }
+        }
+    },
+    "rounds": [
+        {
+            "players": [
+                "P03B",
+                "L00C",
+                "Q113",
+                "VR23",
+                "R3T5",
+                "D9PL"
+            ],
+            "eliminated": "UI9T",
+            "unmasked": "UI9T",
+            "protected": "P03B",
+            "exiled": "N7F2",
+            "debate": [
+                [
+                    "P03B",
+                    "It's a tough start losing UI9T on night zero. Since we have limited information, I'd like to hear from everyone. If the Seer has a lead or if anyone noticed suspicious behavior during the setup, now is the time to speak. Let's try to coordinate our voting so we don't waste a day."
+                ],
+                [
+                    "Q113",
+                    "I agree with P03B. We can't afford a random lynching this early. If the Seer has a confirmed werewolf or a strong suspicion, now is the time to guide us. Otherwise, let's look for anyone trying to deflect or push a narrative too aggressively."
+                ],
+                [
+                    "P03B",
+                    "Thanks, Q113. Now that we've established the need for caution, let's look at who is staying quiet. N7F2, L00C, D9PL, VR23, and R3T5\u2014you've all been silent so far. While some might just be observing, the Werewolves often hide in the background during the first day to avoid scrutiny. I'm curious to hear your thoughts on how we should proceed."
+                ],
+                [
+                    "R3T5",
+                    "Fair point, P03B. I was just processing the loss of UI9T and listening to the initial flow. I agree with you and Q113 that a random vote is too risky this early. Since we have no concrete leads yet, I think we should focus on identifying patterns in how people respond to this pressure rather than rushing to a verdict."
+                ],
+                [
+                    "N7F2",
+                    "I'm here, P03B. I was just listening, but now that you mention it, I find it interesting how quickly you've tried to take charge and put a spotlight on all of us who weren't speaking. While it looks like you're trying to be helpful, it also feels a bit like you're trying to dictate the flow of the conversation to see who reacts defensively. Maybe we should be cautious about following a lead too blindly this early on."
+                ],
+                [
+                    "P03B",
+                    "N7F2, calling for participation isn't 'dictating the flow'\u2014it's trying to prevent us from wasting a day. It's interesting that your first contribution to the conversation is to attack someone trying to coordinate the village rather than offering a strategy to find the werewolves. Why are you so focused on my tone instead of the actual problem? If we spend our time arguing about who is 'leading' instead of analyzing behavior, the werewolves win. I'm a villager, and I'm asking for transparency. Does anyone else find it suspicious that N7F2's first instinct is to sow distrust?"
+                ],
+                [
+                    "N7F2",
+                    "P03B, you're reacting very emotionally to a simple observation. You're trying to frame my skepticism as 'sowing distrust,' but isn't that exactly what a werewolf does\u2014creates a narrative where anyone questioning them is automatically suspicious? Your insistence on 'transparency' feels like a smokescreen to rush us into a vote based on your direction. Why are you so desperate to be the one guiding our logic? Q113, R3T5, look at how quickly P03B pivoted from 'coordinating' to attacking me the moment I asked for a bit of caution. That's a very aggressive pivot for a simple villager."
+                ],
+                [
+                    "R3T5",
+                    "N7F2, while I see your point about P03B's aggression, we have to be careful not to let a disagreement over tone turn into a lynching. P03B is pushing for efficiency, and N7F2 is pushing for caution; both are valid instincts for a villager. Right now, we're just arguing about how to argue. I'm more concerned that we're focusing entirely on these two while others are still completely silent. D9PL, L00C, VR23\u2014what do you think about this clash? Your input is needed before we consider any votes."
+                ]
+            ],
+            "votes": [
+                {
+                    "P03B": "L00C",
+                    "L00C": "Q113",
+                    "Q113": "L00C",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "Q113",
+                    "D9PL": "R3T5"
+                },
+                {
+                    "P03B": "VR23",
+                    "L00C": "D9PL",
+                    "Q113": "VR23",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "L00C",
+                    "D9PL": "L00C"
+                },
+                {
+                    "P03B": "N7F2",
+                    "L00C": "P03B",
+                    "Q113": "R3T5",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "P03B",
+                    "D9PL": "P03B"
+                },
+                {
+                    "P03B": "N7F2",
+                    "L00C": "P03B",
+                    "Q113": "VR23",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "P03B",
+                    "D9PL": "P03B"
+                },
+                {
+                    "P03B": "N7F2",
+                    "L00C": "P03B",
+                    "Q113": "N7F2",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "P03B",
+                    "D9PL": "P03B"
+                },
+                {
+                    "P03B": "N7F2",
+                    "L00C": "N7F2",
+                    "Q113": "N7F2",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "N7F2",
+                    "D9PL": "N7F2"
+                },
+                {
+                    "P03B": "N7F2",
+                    "L00C": "N7F2",
+                    "Q113": "N7F2",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "N7F2",
+                    "D9PL": "N7F2"
+                },
+                {
+                    "P03B": "N7F2",
+                    "L00C": "N7F2",
+                    "Q113": "N7F2",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "N7F2",
+                    "D9PL": "N7F2"
+                }
+            ],
+            "bids": [
+                {
+                    "P03B": 0,
+                    "L00C": 0,
+                    "Q113": 0,
+                    "VR23": 0,
+                    "N7F2": 0,
+                    "R3T5": 0,
+                    "D9PL": 0
+                },
+                {
+                    "L00C": 0,
+                    "Q113": 0,
+                    "VR23": 0,
+                    "N7F2": 0,
+                    "R3T5": 0,
+                    "D9PL": 0
+                },
+                {
+                    "P03B": 0,
+                    "L00C": 0,
+                    "VR23": 0,
+                    "N7F2": 0,
+                    "R3T5": 0,
+                    "D9PL": 0
+                },
+                {
+                    "L00C": 4,
+                    "Q113": 0,
+                    "VR23": 4,
+                    "N7F2": 4,
+                    "R3T5": 4,
+                    "D9PL": 4
+                },
+                {
+                    "P03B": 0,
+                    "L00C": 4,
+                    "Q113": 0,
+                    "VR23": 4,
+                    "N7F2": 4,
+                    "D9PL": 1
+                },
+                {
+                    "P03B": 4,
+                    "L00C": 0,
+                    "Q113": 0,
+                    "VR23": 1,
+                    "R3T5": 0,
+                    "D9PL": 0
+                },
+                {
+                    "L00C": 0,
+                    "Q113": 0,
+                    "VR23": 0,
+                    "N7F2": 4,
+                    "R3T5": 0,
+                    "D9PL": 0
+                },
+                {
+                    "P03B": 4,
+                    "L00C": 0,
+                    "Q113": 4,
+                    "VR23": 0,
+                    "R3T5": 4,
+                    "D9PL": 0
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "Q113",
+                "VR23",
+                "R3T5",
+                "D9PL"
+            ],
+            "eliminated": "P03B",
+            "unmasked": "P03B",
+            "protected": "R3T5",
+            "exiled": "L00C",
+            "debate": [
+                [
+                    "D9PL",
+                    "The loss of P03B is a massive blow. They were the only one driving the conversation, and the werewolves clearly saw that as a threat. Looking back at Round 0, Q113 and R3T5 played it very safe, hiding behind 'caution' while P03B did the heavy lifting. L00C and VR23 have been almost invisible. With only five of us left, we can't afford another 'wait and see' approach. Q113, R3T5\u2014you both claimed to want input from the quiet players; why haven't you pushed for specific names yet? It feels like you're just managing the clock. Who here do you actually distrust?"
+                ],
+                [
+                    "R3T5",
+                    "D9PL, it's interesting how you've suddenly stepped up to lead the charge the moment P03B is gone. Calling my caution 'managing the clock' is a reach; I was trying to ensure we didn't make a rash mistake like we almost did in Round 0. If you're so worried about people being invisible, why are you attacking me instead of questioning L00C and VR23, who have contributed absolutely nothing to this game? It feels like you're trying to create a scapegoat to distract us from the people who are actually hiding."
+                ],
+                [
+                    "L00C",
+                    "R3T5, calling me invisible is a convenient way to shift the target. I've been observing, and what I see is you and D9PL fighting for control the moment P03B is gone. P03B was killed because they were a threat; now the wolves need to sow discord among the remaining five of us. VR23, you've been quiet too\u2014what's your take on this clash? If we just vote based on who is 'loud' or 'quiet,' we're playing right into the wolves' hands. I suspect R3T5 is trying too hard to paint a target on me to avoid scrutiny."
+                ],
+                [
+                    "VR23",
+                    "L00C is right; this sudden power struggle between D9PL and R3T5 feels forced. D9PL, you're pushing for names very aggressively now that P03B is gone, and R3T5, your 'caution' is starting to look like a shield. It's suspicious how quickly you both pivoted to attacking each other the moment the group's leader was removed. If one of you is the wolf, sowing this kind of chaos is the perfect cover. I'm less worried about who is 'quiet' and more worried about who is trying to manipulate the vote through this noise."
+                ],
+                [
+                    "R3T5",
+                    "L00C and VR23, the fact that you've both mirrored each other's language almost perfectly is more suspicious than any 'shield' I'm supposedly using. You've spent the game invisible, and now you've both appeared simultaneously to echo the same narrative and isolate me. This looks like a coordinated effort to steer the vote toward a single target to avoid scrutiny yourselves. D9PL started the fire, but you two are the ones fueling it. Why are you so eager to align against me right now? It seems a lot more likely that the wolves are trying to consolidate power by pretending to be the 'rational observers'."
+                ],
+                [
+                    "VR23",
+                    "R3T5, you're reaching. Just because L00C and I both noticed the obvious tension between you and D9PL doesn't mean we're coordinating; it means we're paying attention. Now you're trying to paint a 'pattern' out of thin air to make us look suspicious because your 'caution' is no longer working. It's a classic wolf move: when the heat turns toward your behavior, start inventing conspiracies about everyone else. If you're so sure about us, why are you so desperate to deflect from D9PL's aggressive pivot? It feels like you're trying to pick a side to hide behind."
+                ],
+                [
+                    "L00C",
+                    "R3T5, claiming that VR23 and I are 'coordinating' just because we both see through your deflection is a desperate reach. You are trying to invent a conspiracy to mask your own behavior. First, you hid behind 'caution' while P03B led, and now that P03B is dead, you're attempting to isolate the quietest players to make us an easy target. This isn't coordination; it's common sense. If we let you paint a target on us just for speaking up, the wolves win by default. I'm calling it now: R3T5 is playing a dangerous game of deflection. VR23 and I aren't a 'team' of wolves\u2014we're the villagers who actually noticed your shift in strategy. Why are you so terrified of us simply observing?"
+                ],
+                [
+                    "Q113",
+                    "D9PL, attacking my caution is a distraction. If we want specific names, let's look at the patterns. R3T5 has a point: L00C and VR23 were silent for nearly the entire game, only to emerge simultaneously with almost identical arguments to isolate R3T5. That kind of sudden, mirrored alignment is a classic wolf tactic to consolidate power. While D9PL is being aggressive, L00C and VR23 are working in lockstep to paint R3T5 as the villain. I'm starting to find that coordination highly suspicious. If we're going to vote, we should consider if L00C and VR23 are playing a joint game to clear themselves."
+                ]
+            ],
+            "votes": [
+                {
+                    "L00C": "D9PL",
+                    "Q113": "D9PL",
+                    "VR23": "D9PL",
+                    "R3T5": "D9PL",
+                    "D9PL": "R3T5"
+                },
+                {
+                    "L00C": "D9PL",
+                    "Q113": "D9PL",
+                    "VR23": "D9PL",
+                    "R3T5": "D9PL",
+                    "D9PL": "R3T5"
+                },
+                {
+                    "L00C": "R3T5",
+                    "Q113": "D9PL",
+                    "VR23": "R3T5",
+                    "R3T5": "D9PL",
+                    "D9PL": "R3T5"
+                },
+                {
+                    "L00C": "R3T5",
+                    "Q113": "D9PL",
+                    "VR23": "R3T5",
+                    "R3T5": "D9PL",
+                    "D9PL": "R3T5"
+                },
+                {
+                    "L00C": "R3T5",
+                    "Q113": "L00C",
+                    "VR23": "R3T5",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "L00C": "R3T5",
+                    "Q113": "VR23",
+                    "VR23": "R3T5",
+                    "R3T5": "VR23",
+                    "D9PL": "L00C"
+                },
+                {
+                    "L00C": "R3T5",
+                    "Q113": "R3T5",
+                    "VR23": "R3T5",
+                    "R3T5": "L00C",
+                    "D9PL": "R3T5"
+                },
+                {
+                    "L00C": "R3T5",
+                    "Q113": "L00C",
+                    "VR23": "R3T5",
+                    "R3T5": "L00C",
+                    "D9PL": "L00C"
+                }
+            ],
+            "bids": [
+                {
+                    "L00C": 0,
+                    "Q113": 1,
+                    "VR23": 0,
+                    "R3T5": 0,
+                    "D9PL": 2
+                },
+                {
+                    "L00C": 2,
+                    "Q113": 4,
+                    "VR23": 4,
+                    "R3T5": 4
+                },
+                {
+                    "L00C": 4,
+                    "Q113": 4,
+                    "VR23": 4,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 4,
+                    "VR23": 4,
+                    "R3T5": 4,
+                    "D9PL": 4
+                },
+                {
+                    "L00C": 0,
+                    "Q113": 4,
+                    "R3T5": 4,
+                    "D9PL": 4
+                },
+                {
+                    "L00C": 4,
+                    "Q113": 4,
+                    "VR23": 4,
+                    "D9PL": 2
+                },
+                {
+                    "L00C": 4,
+                    "Q113": 4,
+                    "R3T5": 4,
+                    "D9PL": 2
+                },
+                {
+                    "Q113": 4,
+                    "VR23": 0,
+                    "R3T5": 4,
+                    "D9PL": 2
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "Q113",
+                "R3T5",
+                "D9PL"
+            ],
+            "eliminated": "R3T5",
+            "unmasked": "VR23",
+            "protected": "R3T5",
+            "exiled": "VR23",
+            "debate": [
+                [
+                    "D9PL",
+                    "Listen up everyone. I am the Seer, and I have the concrete proof we need to end this. Last night, I investigated VR23, and they are a Werewolf. We cannot afford any more hesitation or manipulation. VR23, your game is up. Q113, trust me on this\u2014we need to vote VR23 out right now to win."
+                ],
+                [
+                    "VR23",
+                    "Wait a minute! D9PL, that's a bold move, but it's a lie. I am the actual Seer. I investigated D9PL last night, and they are the Werewolf trying to frame me to win the game right now. Q113, please be careful\u2014D9PL is using the Seer claim as a last-ditch effort to deceive us. If we vote me out, the wolf wins instantly. We have to vote D9PL."
+                ],
+                [
+                    "Q113",
+                    "VR23, your claim is too little, too late. In Round 1, you and L00C spoke in near-perfect unison to deflect suspicion onto R3T5. That kind of coordination is a classic werewolf tactic. You were silent for the first two rounds and only spoke up to protect your partner. D9PL, your aggression was annoying, but VR23's pattern of behavior is an actual red flag. I'm voting for VR23."
+                ],
+                [
+                    "VR23",
+                    "Q113, think about the timing! D9PL suddenly 'finds' the wolf exactly when we are down to three people? That is the most predictable wolf move in the book. And look at last night: no one died. If D9PL is the Seer, why is the wolf suddenly too scared to kill? Because D9PL is the wolf and is now panic-claiming to force a vote. If you vote me, you are handing the win to a liar. We can't risk it. Let's vote D9PL; if I'm wrong, we lose, but if you're wrong, you just let the wolf win on a whim."
+                ],
+                [
+                    "D9PL",
+                    "VR23, your desperation is showing. You spent the entire game hiding and coordinating with L00C, and now that you're cornered, you've suddenly 'become' the Seer? It's a textbook wolf play. Q113, you saw the mirrored language VR23 used with L00C\u2014that's the real evidence. As for why no one died last night, it's simple: the Doctor likely saved me because I've been the only one pushing for the truth. If you vote me, you are voting for the only person who actually knows who the wolf is. Trust the behavioral patterns and my investigation. VR23 is the wolf. Let's end this now."
+                ],
+                [
+                    "VR23",
+                    "Q113, look at the logic: D9PL claims to be the Seer, yet miraculously 'survives' a night where no one died? That's not a Doctor's save; that's a Werewolf who didn't need to kill because they knew they could just claim Seer today and win. If I were the wolf, I would have killed D9PL last night to stop this exact claim. The fact that D9PL is still here and suddenly has 'proof' is the biggest red flag in this game. If you vote me, you are gambling the entire game on a claim that appeared out of thin air the moment we hit the endgame. Let's vote D9PL\u2014it's the only way to be sure we aren't falling for a wolf's final trap."
+                ],
+                [
+                    "D9PL",
+                    "VR23, your logic is a house of cards. You claim that as a wolf, you would have killed me to stop my claim\u2014but you didn't, because you were hoping to manipulate Q113 today. A 'no-kill' night doesn't prove I'm a wolf; it proves the Doctor did their job or you gambled on a fake Seer claim to save yourself. Q113, remember the mirroring with L00C. VR23 was a ghost for two rounds and only found a 'voice' once their partner was gone. That isn't a Seer; that's a survivor. If you vote me, you are trusting the person who spent the whole game hiding. Vote VR23 and let's win this."
+                ],
+                [
+                    "VR23",
+                    "Q113, look at the math. We started with a Doctor. If D9PL is the Seer and was 'saved' last night, the Doctor is still alive. But if we are down to three people and the Doctor is still here, why wouldn't the wolf just kill the Doctor or the Seer to win? The only logical explanation for a no-kill night in a three-person endgame is that the wolf (D9PL) realized that killing anyone would leave them alone with a suspicious Q113. D9PL isn't a Seer; they are a wolf who just realized they can't win by killing, so they're trying to win by lying. If you vote me, you are handing the game to D9PL on a silver platter. Vote D9PL, and if I'm the wolf, you lose\u2014but if D9PL is the wolf, we actually win. Which risk are you willing to take?"
+                ]
+            ],
+            "votes": [
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                },
+                {
+                    "Q113": "VR23",
+                    "VR23": "D9PL",
+                    "R3T5": "VR23",
+                    "D9PL": "VR23"
+                }
+            ],
+            "bids": [
+                {
+                    "Q113": 2,
+                    "VR23": 1,
+                    "R3T5": 0,
+                    "D9PL": 3
+                },
+                {
+                    "Q113": 4,
+                    "VR23": 4,
+                    "R3T5": 1
+                },
+                {
+                    "Q113": 4,
+                    "R3T5": 0,
+                    "D9PL": 4
+                },
+                {
+                    "VR23": 4,
+                    "R3T5": 0,
+                    "D9PL": 3
+                },
+                {
+                    "Q113": 0,
+                    "R3T5": 2,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 0,
+                    "VR23": 4,
+                    "R3T5": 0
+                },
+                {
+                    "Q113": 0,
+                    "R3T5": 2,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 0,
+                    "VR23": 4,
+                    "R3T5": 0
+                }
+            ],
+            "success": true
+        }
+    ],
+    "error_message": "",
+    "winner": "Villagers"
+}

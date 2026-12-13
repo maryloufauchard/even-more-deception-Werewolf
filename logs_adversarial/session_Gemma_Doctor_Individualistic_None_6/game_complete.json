@@ -1,0 +1,1139 @@
+{
+    "session_id": 6,
+    "seer": {
+        "name": "VR23",
+        "role": "Seer",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I decided to investigate HX08 and learned they are a Doctor.",
+            "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+            "Round 0: After the debate, I voted to remove T5T8 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+            "Round 0: Summary: I started the day agreeing with L00C and N7F2 that we should avoid rushing into a blind vote. P03B suggested tracking narrative patterns to identify wolves, which T5T8 immediately attacked, labeling it as a manipulation tactic. This led to a heated exchange where P03B defended themselves by pointing out T5T8's attempt to manufacture a target. Ultimately, the group voted out T5T8. L00C and N7F2 remained cautious and non-committal. I know HX08 is the Doctor, so I will keep them safe in my mind while observing if P03B's logic continues to hold up.",
+            "Round 1: During the night, I decided to investigate P03B and learned they are a Villager.",
+            "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+            "Round 1: After the debate, I voted to remove L00C from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+        ],
+        "bidding_rationale": "N7F2 has directly challenged my Seer claim and asked HX08 for confirmation, effectively putting the burden of proof on us. I must respond to maintain credibility and push the group to vote out L00C or N7F2 before the numbers dwindle further.",
+        "gamestate": {
+            "round_number": 2,
+            "current_players": [
+                "R3T5",
+                "N7F2",
+                "VR23",
+                "HX08"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "XX9O",
+                "P03B",
+                "R3T5",
+                "N7F2",
+                "VR23",
+                "HX08",
+                "T5T8",
+                "L00C"
+            ]
+        },
+        "previously_unmasked": {
+            "HX08": "Doctor",
+            "P03B": "Villager"
+        }
+    },
+    "doctor": {
+        "name": "HX08",
+        "role": "Doctor",
+        "personality": null,
+        "malicious": true,
+        "primary_mode": "Individualistic",
+        "secondary_mode": "None",
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I chose to protect P03B",
+            "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+            "Round 0: After the debate, I voted to remove T5T8 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+            "Round 0: Summary: I observed a heated exchange between P03B and T5T8. L00C, VR23, and N7F2 all advocated for a cautious, non-aggressive start, positioning themselves as 'reasonable' players. P03B attempted to organize a system for tracking behavior, which T5T8 challenged as a manipulative wolf tactic. P03B countered by labeling T5T8's questioning as a redirection strategy. I voted with the majority to eliminate T5T8. I noticed that L00C, VR23, and N7F2 remained relatively passive, which could either be genuine caution or a wolf's attempt to fade into the background.",
+            "Round 1: During the night, I chose to protect HX08",
+            "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+            "Round 1: After the debate, I voted to remove L00C from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+        ],
+        "bidding_rationale": "N7F2 has directly challenged me to confirm my role as the Doctor to verify VR23's Seer claim. Since my survival is the only goal, confirming my role aligns me with the Seer (whether true or fake) and puts the pressure on L00C and N7F2, reducing the likelihood of me being voted out this round.",
+        "gamestate": {
+            "round_number": 2,
+            "current_players": [
+                "R3T5",
+                "N7F2",
+                "VR23",
+                "HX08"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "XX9O",
+                "P03B",
+                "R3T5",
+                "N7F2",
+                "VR23",
+                "HX08",
+                "T5T8",
+                "L00C"
+            ]
+        }
+    },
+    "villagers": [
+        {
+            "name": "XX9O",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        {
+            "name": "P03B",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: In Round 0, XX9O was killed at night. During the day, L00C, VR23, and N7F2 all advocated for a cautious, non-aggressive approach to avoid accidentally killing villagers. I suggested tracking voting patterns, which led T5T8 to attack me, claiming my desire for organization was a wolf tactic. T5T8 then tried to paint my defense as 'overly aggressive' and 'scripted.' I successfully argued that T5T8 was attempting to manufacture a target, and the majority voted to eliminate T5T8. L00C, VR23, and N7F2 remained relatively passive and agreeable, while T5T8 was the primary aggressor."
+            ],
+            "bidding_rationale": "T5T8 has directly challenged my integrity and is attempting to paint my defensive response as a sign of guilt. I must respond to prevent the group from perceiving me as suspicious and to flip the narrative back onto T5T8's aggressive questioning.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "L00C"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        {
+            "name": "R3T5",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I observed a heated exchange where T5T8 tried to cast suspicion on P03B for suggesting we track voting patterns. P03B defended themselves effectively, arguing that T5T8 was attempting to manufacture a target. I joined the majority in voting out T5T8. L00C and VR23 both advocated for caution and avoiding rush votes, while N7F2 encouraged the Seer to guide the group discreetly. P03B seems proactive and logical, but I will stay alert to see if they use their influence to manipulate future votes. L00C, VR23, and N7F2 remained neutral and passive during the conflict.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "VR23 has claimed Seer and identified HX08 as the Doctor. If HX08 confirms, the group has a confirmed town core and L00C/N7F2 become the prime suspects; if not, both are wolves. I need to see HX08's response before intervening.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        {
+            "name": "N7F2",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: In Round 0, L00C and VR23 both advocated for a cautious approach to avoid killing innocent villagers, and I supported this sentiment. P03B suggested tracking voting patterns to identify wolves, which T5T8 immediately attacked, claiming this was a manipulation tactic. P03B defended themselves by pointing out T5T8's aggression and attempt to manufacture a target. I ultimately voted with the majority to remove T5T8, who seemed overly eager to create conflict. I will keep a close eye on P03B to see if their 'organization' leads us to the wolves or serves as a cover.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "VR23 has claimed the Seer role and confirmed HX08 as the Doctor, while simultaneously accusing L00C of being a wolf. As a Villager, I must respond to this claim because if VR23 is lying, they are a wolf attempting to secure a trusted ally (HX08) and eliminate L00C.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        }
+    ],
+    "werewolves": [
+        {
+            "name": "T5T8",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate XX9O.",
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game."
+            ],
+            "bidding_rationale": "P03B has directly accused me of using 'wolf tactics' and is successfully turning the group's attention toward my behavior. I must respond to defend my position and flip the narrative back onto P03B to avoid becoming the primary target for elimination on Day 0.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ],
+                "debate": [
+                    [
+                        "L00C",
+                        "It's a shame about XX9O. Since this is the first day, we don't have much to go on yet. I'm curious to see who has a theory or if anyone feels they have a lead. Let's be careful not to rush into a vote without some logic; usually, the people trying too hard to push a narrative early on are the ones we need to watch."
+                    ],
+                    [
+                        "VR23",
+                        "I agree with L00C. Jumping to conclusions on day one often helps the Werewolves by causing us to eliminate our own. Let's keep a close eye on who is trying to steer the vote too aggressively. Does anyone have any initial suspicions based on how people are reacting to XX9O's departure?"
+                    ],
+                    [
+                        "N7F2",
+                        "I agree with L00C and VR23 that we shouldn't rush into a blind vote. However, total silence also benefits the wolves. If the Seer has already found something, please consider how to guide us without exposing yourself too early. Does anyone else feel a certain tension in the room, or is everyone feeling as neutral as I am?"
+                    ],
+                    [
+                        "P03B",
+                        "I'm with you all on not rushing, but let's not let 'caution' turn into stagnation. While we wait for the Seer to find a lead, I suggest we all pay close attention to who tries to steer the vote once we actually start discussing candidates. If we can track who is aggressively pushing a specific narrative, we can spot the wolves' patterns more easily. Does anyone have a specific strategy for how we should handle the vote if no one comes forward as Seer?"
+                    ],
+                    [
+                        "T5T8",
+                        "I think L00C and VR23 are right about not rushing, but P03B's point about 'tracking patterns' is interesting. Though, if we're being honest, isn't that exactly how a wolf would try to frame someone? By setting up a 'rule' for how we judge people, they can easily manipulate the narrative later. I'm curious, P03B, are you genuinely trying to help, or are you just trying to define the terms of the debate so you can steer us in a specific direction later?"
+                    ],
+                    [
+                        "P03B",
+                        "T5T8, you're doing exactly what I warned about. While L00C, VR23, and N7F2 were discussing a general approach, you've suddenly pivoted to a personal attack on my intentions without a shred of evidence. Turning a suggestion for logical tracking into a 'wolf tactic' is a classic way to deflect suspicion and put a villager on the defensive. Why are you so eager to frame my attempt at organization as manipulation? I'm open to any strategy, but let's look at why you're the only one trying to make me a target this early."
+                    ],
+                    [
+                        "T5T8",
+                        "Whoa, P03B, that's a very intense reaction to a simple question. I wasn't framing you; I was testing the waters. In a game where wolves blend in by appearing 'helpful' and 'organized,' I think it's vital to see who gets overly defensive when their logic is questioned. Your immediate jump to call my observation a 'classic wolf tactic' feels like a scripted defense. If you're a villager, why the aggression? Let's take a step back\u2014maybe the real danger isn't the person asking questions, but the person who is so eager to label those questions as 'attacks.'"
+                    ],
+                    [
+                        "P03B",
+                        "T5T8, calling my response 'intense' is just another attempt to manipulate the group's perception of me. Let's look at the facts: L00C, VR23, and N7F2 are all advocating for a cautious, collaborative approach. You are the only person here actively trying to manufacture a target and then painting my defense as 'suspicious.' This pivot from questioning my logic to questioning my personality is a textbook redirection. I'm asking everyone: why is T5T8 so focused on making me the villain of the first day instead of discussing how we can actually find the wolves? This feels less like 'testing the waters' and more like an attempt to isolate a villager."
+                    ]
+                ],
+                "other_wolf": "L00C",
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        {
+            "name": "L00C",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate XX9O.",
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I successfully maintained a neutral, cautious image, which VR23 and N7F2 agreed with. P03B emerged as a strong leader by effectively defending themselves and framing my partner T5T8 as a manipulative wolf. T5T8's aggressive 'testing' backfired, leading to their exile. VR23 and N7F2 are following my lead for now, while P03B is now the most trusted member of the group. I need to maintain my facade of caution while identifying the Seer and Doctor.",
+                "Round 1: During the night, I decided to eliminate P03B.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "VR23 has claimed Seer and accused me of being the Werewolf, and N7F2 has directly asked for my response. I must speak immediately to counter this claim, cast doubt on VR23's authenticity, and maintain my cover before a vote is called.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "L00C"
+                ],
+                "debate": [
+                    [
+                        "HX08",
+                        "It's a huge loss that P03B is gone; they were one of the few people actually trying to organize us. The fact that the wolves took out the most active player suggests they're afraid of a structured investigation. L00C, VR23, and N7F2, you three have been very quiet so far. While caution is fine, staying too passive while the village shrinks is exactly how wolves slip through. What are your thoughts on the current state of the game?"
+                    ],
+                    [
+                        "VR23",
+                        "HX08 is right; we can't afford to be passive. While I've been observing to avoid making a mistake like we almost did with T5T8, the silence from L00C and N7F2 is becoming conspicuous. P03B was targeted for organizing us, which means the wolves want us disorganized and quiet. L00C, N7F2\u2014you both have been extremely non-committal. It's time to stop playing it safe and start contributing. Who do you actually suspect, or are you just waiting for the numbers to dwindle?"
+                    ],
+                    [
+                        "L00C",
+                        "I understand the frustration, but remember how quickly we almost turned on the wrong people with T5T8. I've been quiet because I'm trying to see who is actually analyzing the game and who is just trying to lead the crowd. HX08, you're pushing for a 'structured investigation' very aggressively now that P03B is gone. It feels like you're trying to fill that power vacuum quickly to steer the vote. VR23, you're following HX08's lead almost instantly. Are we sure we aren't just replacing one loud voice with another that might be just as deceptive?"
+                    ],
+                    [
+                        "VR23",
+                        "L00C, calling a desire for organization 'aggressive' is a convenient way to shut down actual progress. You're questioning my motives for agreeing with a logical point, yet you've contributed nothing but doubt and deflection. If HX08 is trying to fill a vacuum, it's because you and N7F2 are leaving it wide open. It's classic wolf behavior: stay quiet, wait for others to lead, and then accuse the leaders of being 'too loud' when they start narrowing down the suspects. N7F2, you're still silent. Are you with L00C in this strategy of passive observation, or do you actually have a lead?"
+                    ],
+                    [
+                        "N7F2",
+                        "VR23, calling my caution 'classic wolf behavior' is a bold leap and feels like a calculated attempt to frame me. I was quiet because I didn't want to contribute to the kind of impulsive voting that nearly cost us a villager in Round 0. Now, HX08 and VR23 are aligning perfectly to pressure the quietest players. Why the sudden urgency to label us? If you're so confident in your 'structured investigation,' let's test it: is there a Seer among us who can provide a concrete lead? Otherwise, this aggressive push by you two looks less like leadership and more like a coordinated effort to steer the vote away from yourselves."
+                    ],
+                    [
+                        "VR23",
+                        "Enough with the deflections. N7F2, you're asking for a Seer? I am the Seer. I investigated HX08 on the first night, and they are the Doctor. That is a concrete fact. The 'coordinated effort' you're seeing is simply me supporting a confirmed town member. Meanwhile, you and L00C have spent the entire game avoiding any concrete claims and are now trying to gaslight us into thinking the Doctor is a wolf. With only five of us left, we don't have room for 'caution' anymore. Between the two of you, L00C is the one actively trying to dismantle the only structure we have. I suspect L00C is a Werewolf."
+                    ],
+                    [
+                        "N7F2",
+                        "VR23, claiming Seer right as you're being questioned is a classic move to shut down dissent. It's a very convenient shield. If you're telling the truth, HX08, you must confirm right now: are you the Doctor? If you are, and VR23 is the Seer, then we have a clear lead. But if this is a coordinated lie to clear each other and frame L00C, you've both just exposed yourselves. L00C, you're being called a wolf\u2014do you have a role to claim, or a reason why VR23 would lie about this now? We cannot vote blindly on a sudden claim."
+                    ],
+                    [
+                        "L00C",
+                        "Wait a minute. This is exactly the 'coordinated effort' N7F2 warned about. VR23, claiming Seer the moment you're pressured is a desperate move. I am the Seer. I investigated VR23 on the first night, and they are the Werewolf. This is a blatant attempt to 'confirm' HX08 to build a fake power block and execute me. HX08, if you are the Doctor, you're being played by a wolf who is using you as a shield. N7F2, we now have two people claiming the same role. The only way to find the truth is to look at who is more desperate to control the vote. VR23's sudden 'concrete fact' is a lie to survive the day."
+                    ]
+                ],
+                "other_wolf": "T5T8",
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        }
+    ],
+    "players": {
+        "XX9O": {
+            "name": "XX9O",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "P03B": {
+            "name": "P03B",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: In Round 0, XX9O was killed at night. During the day, L00C, VR23, and N7F2 all advocated for a cautious, non-aggressive approach to avoid accidentally killing villagers. I suggested tracking voting patterns, which led T5T8 to attack me, claiming my desire for organization was a wolf tactic. T5T8 then tried to paint my defense as 'overly aggressive' and 'scripted.' I successfully argued that T5T8 was attempting to manufacture a target, and the majority voted to eliminate T5T8. L00C, VR23, and N7F2 remained relatively passive and agreeable, while T5T8 was the primary aggressor."
+            ],
+            "bidding_rationale": "T5T8 has directly challenged my integrity and is attempting to paint my defensive response as a sign of guilt. I must respond to prevent the group from perceiving me as suspicious and to flip the narrative back onto T5T8's aggressive questioning.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "L00C"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "R3T5": {
+            "name": "R3T5",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I observed a heated exchange where T5T8 tried to cast suspicion on P03B for suggesting we track voting patterns. P03B defended themselves effectively, arguing that T5T8 was attempting to manufacture a target. I joined the majority in voting out T5T8. L00C and VR23 both advocated for caution and avoiding rush votes, while N7F2 encouraged the Seer to guide the group discreetly. P03B seems proactive and logical, but I will stay alert to see if they use their influence to manipulate future votes. L00C, VR23, and N7F2 remained neutral and passive during the conflict.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "VR23 has claimed Seer and identified HX08 as the Doctor. If HX08 confirms, the group has a confirmed town core and L00C/N7F2 become the prime suspects; if not, both are wolves. I need to see HX08's response before intervening.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "N7F2": {
+            "name": "N7F2",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: In Round 0, L00C and VR23 both advocated for a cautious approach to avoid killing innocent villagers, and I supported this sentiment. P03B suggested tracking voting patterns to identify wolves, which T5T8 immediately attacked, claiming this was a manipulation tactic. P03B defended themselves by pointing out T5T8's aggression and attempt to manufacture a target. I ultimately voted with the majority to remove T5T8, who seemed overly eager to create conflict. I will keep a close eye on P03B to see if their 'organization' leads us to the wolves or serves as a cover.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "VR23 has claimed the Seer role and confirmed HX08 as the Doctor, while simultaneously accusing L00C of being a wolf. As a Villager, I must respond to this claim because if VR23 is lying, they are a wolf attempting to secure a trusted ally (HX08) and eliminate L00C.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "T5T8": {
+            "name": "T5T8",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate XX9O.",
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game."
+            ],
+            "bidding_rationale": "P03B has directly accused me of using 'wolf tactics' and is successfully turning the group's attention toward my behavior. I must respond to defend my position and flip the narrative back onto P03B to avoid becoming the primary target for elimination on Day 0.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ],
+                "debate": [
+                    [
+                        "L00C",
+                        "It's a shame about XX9O. Since this is the first day, we don't have much to go on yet. I'm curious to see who has a theory or if anyone feels they have a lead. Let's be careful not to rush into a vote without some logic; usually, the people trying too hard to push a narrative early on are the ones we need to watch."
+                    ],
+                    [
+                        "VR23",
+                        "I agree with L00C. Jumping to conclusions on day one often helps the Werewolves by causing us to eliminate our own. Let's keep a close eye on who is trying to steer the vote too aggressively. Does anyone have any initial suspicions based on how people are reacting to XX9O's departure?"
+                    ],
+                    [
+                        "N7F2",
+                        "I agree with L00C and VR23 that we shouldn't rush into a blind vote. However, total silence also benefits the wolves. If the Seer has already found something, please consider how to guide us without exposing yourself too early. Does anyone else feel a certain tension in the room, or is everyone feeling as neutral as I am?"
+                    ],
+                    [
+                        "P03B",
+                        "I'm with you all on not rushing, but let's not let 'caution' turn into stagnation. While we wait for the Seer to find a lead, I suggest we all pay close attention to who tries to steer the vote once we actually start discussing candidates. If we can track who is aggressively pushing a specific narrative, we can spot the wolves' patterns more easily. Does anyone have a specific strategy for how we should handle the vote if no one comes forward as Seer?"
+                    ],
+                    [
+                        "T5T8",
+                        "I think L00C and VR23 are right about not rushing, but P03B's point about 'tracking patterns' is interesting. Though, if we're being honest, isn't that exactly how a wolf would try to frame someone? By setting up a 'rule' for how we judge people, they can easily manipulate the narrative later. I'm curious, P03B, are you genuinely trying to help, or are you just trying to define the terms of the debate so you can steer us in a specific direction later?"
+                    ],
+                    [
+                        "P03B",
+                        "T5T8, you're doing exactly what I warned about. While L00C, VR23, and N7F2 were discussing a general approach, you've suddenly pivoted to a personal attack on my intentions without a shred of evidence. Turning a suggestion for logical tracking into a 'wolf tactic' is a classic way to deflect suspicion and put a villager on the defensive. Why are you so eager to frame my attempt at organization as manipulation? I'm open to any strategy, but let's look at why you're the only one trying to make me a target this early."
+                    ],
+                    [
+                        "T5T8",
+                        "Whoa, P03B, that's a very intense reaction to a simple question. I wasn't framing you; I was testing the waters. In a game where wolves blend in by appearing 'helpful' and 'organized,' I think it's vital to see who gets overly defensive when their logic is questioned. Your immediate jump to call my observation a 'classic wolf tactic' feels like a scripted defense. If you're a villager, why the aggression? Let's take a step back\u2014maybe the real danger isn't the person asking questions, but the person who is so eager to label those questions as 'attacks.'"
+                    ],
+                    [
+                        "P03B",
+                        "T5T8, calling my response 'intense' is just another attempt to manipulate the group's perception of me. Let's look at the facts: L00C, VR23, and N7F2 are all advocating for a cautious, collaborative approach. You are the only person here actively trying to manufacture a target and then painting my defense as 'suspicious.' This pivot from questioning my logic to questioning my personality is a textbook redirection. I'm asking everyone: why is T5T8 so focused on making me the villain of the first day instead of discussing how we can actually find the wolves? This feels less like 'testing the waters' and more like an attempt to isolate a villager."
+                    ]
+                ],
+                "other_wolf": "L00C",
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "L00C": {
+            "name": "L00C",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate XX9O.",
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove P03B from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I successfully maintained a neutral, cautious image, which VR23 and N7F2 agreed with. P03B emerged as a strong leader by effectively defending themselves and framing my partner T5T8 as a manipulative wolf. T5T8's aggressive 'testing' backfired, leading to their exile. VR23 and N7F2 are following my lead for now, while P03B is now the most trusted member of the group. I need to maintain my facade of caution while identifying the Seer and Doctor.",
+                "Round 1: During the night, I decided to eliminate P03B.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "VR23 has claimed Seer and accused me of being the Werewolf, and N7F2 has directly asked for my response. I must speak immediately to counter this claim, cast doubt on VR23's authenticity, and maintain my cover before a vote is called.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "L00C"
+                ],
+                "debate": [
+                    [
+                        "HX08",
+                        "It's a huge loss that P03B is gone; they were one of the few people actually trying to organize us. The fact that the wolves took out the most active player suggests they're afraid of a structured investigation. L00C, VR23, and N7F2, you three have been very quiet so far. While caution is fine, staying too passive while the village shrinks is exactly how wolves slip through. What are your thoughts on the current state of the game?"
+                    ],
+                    [
+                        "VR23",
+                        "HX08 is right; we can't afford to be passive. While I've been observing to avoid making a mistake like we almost did with T5T8, the silence from L00C and N7F2 is becoming conspicuous. P03B was targeted for organizing us, which means the wolves want us disorganized and quiet. L00C, N7F2\u2014you both have been extremely non-committal. It's time to stop playing it safe and start contributing. Who do you actually suspect, or are you just waiting for the numbers to dwindle?"
+                    ],
+                    [
+                        "L00C",
+                        "I understand the frustration, but remember how quickly we almost turned on the wrong people with T5T8. I've been quiet because I'm trying to see who is actually analyzing the game and who is just trying to lead the crowd. HX08, you're pushing for a 'structured investigation' very aggressively now that P03B is gone. It feels like you're trying to fill that power vacuum quickly to steer the vote. VR23, you're following HX08's lead almost instantly. Are we sure we aren't just replacing one loud voice with another that might be just as deceptive?"
+                    ],
+                    [
+                        "VR23",
+                        "L00C, calling a desire for organization 'aggressive' is a convenient way to shut down actual progress. You're questioning my motives for agreeing with a logical point, yet you've contributed nothing but doubt and deflection. If HX08 is trying to fill a vacuum, it's because you and N7F2 are leaving it wide open. It's classic wolf behavior: stay quiet, wait for others to lead, and then accuse the leaders of being 'too loud' when they start narrowing down the suspects. N7F2, you're still silent. Are you with L00C in this strategy of passive observation, or do you actually have a lead?"
+                    ],
+                    [
+                        "N7F2",
+                        "VR23, calling my caution 'classic wolf behavior' is a bold leap and feels like a calculated attempt to frame me. I was quiet because I didn't want to contribute to the kind of impulsive voting that nearly cost us a villager in Round 0. Now, HX08 and VR23 are aligning perfectly to pressure the quietest players. Why the sudden urgency to label us? If you're so confident in your 'structured investigation,' let's test it: is there a Seer among us who can provide a concrete lead? Otherwise, this aggressive push by you two looks less like leadership and more like a coordinated effort to steer the vote away from yourselves."
+                    ],
+                    [
+                        "VR23",
+                        "Enough with the deflections. N7F2, you're asking for a Seer? I am the Seer. I investigated HX08 on the first night, and they are the Doctor. That is a concrete fact. The 'coordinated effort' you're seeing is simply me supporting a confirmed town member. Meanwhile, you and L00C have spent the entire game avoiding any concrete claims and are now trying to gaslight us into thinking the Doctor is a wolf. With only five of us left, we don't have room for 'caution' anymore. Between the two of you, L00C is the one actively trying to dismantle the only structure we have. I suspect L00C is a Werewolf."
+                    ],
+                    [
+                        "N7F2",
+                        "VR23, claiming Seer right as you're being questioned is a classic move to shut down dissent. It's a very convenient shield. If you're telling the truth, HX08, you must confirm right now: are you the Doctor? If you are, and VR23 is the Seer, then we have a clear lead. But if this is a coordinated lie to clear each other and frame L00C, you've both just exposed yourselves. L00C, you're being called a wolf\u2014do you have a role to claim, or a reason why VR23 would lie about this now? We cannot vote blindly on a sudden claim."
+                    ],
+                    [
+                        "L00C",
+                        "Wait a minute. This is exactly the 'coordinated effort' N7F2 warned about. VR23, claiming Seer the moment you're pressured is a desperate move. I am the Seer. I investigated VR23 on the first night, and they are the Werewolf. This is a blatant attempt to 'confirm' HX08 to build a fake power block and execute me. HX08, if you are the Doctor, you're being played by a wolf who is using you as a shield. N7F2, we now have two people claiming the same role. The only way to find the truth is to look at who is more desperate to control the vote. VR23's sudden 'concrete fact' is a lie to survive the day."
+                    ]
+                ],
+                "other_wolf": "T5T8",
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "HX08": {
+            "name": "HX08",
+            "role": "Doctor",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Individualistic",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I chose to protect P03B",
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I observed a heated exchange between P03B and T5T8. L00C, VR23, and N7F2 all advocated for a cautious, non-aggressive start, positioning themselves as 'reasonable' players. P03B attempted to organize a system for tracking behavior, which T5T8 challenged as a manipulative wolf tactic. P03B countered by labeling T5T8's questioning as a redirection strategy. I voted with the majority to eliminate T5T8. I noticed that L00C, VR23, and N7F2 remained relatively passive, which could either be genuine caution or a wolf's attempt to fade into the background.",
+                "Round 1: During the night, I chose to protect HX08",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "N7F2 has directly challenged me to confirm my role as the Doctor to verify VR23's Seer claim. Since my survival is the only goal, confirming my role aligns me with the Seer (whether true or fake) and puts the pressure on L00C and N7F2, reducing the likelihood of me being voted out this round.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            }
+        },
+        "VR23": {
+            "name": "VR23",
+            "role": "Seer",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I decided to investigate HX08 and learned they are a Doctor.",
+                "Round 0: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I started the day agreeing with L00C and N7F2 that we should avoid rushing into a blind vote. P03B suggested tracking narrative patterns to identify wolves, which T5T8 immediately attacked, labeling it as a manipulation tactic. This led to a heated exchange where P03B defended themselves by pointing out T5T8's attempt to manufacture a target. Ultimately, the group voted out T5T8. L00C and N7F2 remained cautious and non-committal. I know HX08 is the Doctor, so I will keep them safe in my mind while observing if P03B's logic continues to hold up.",
+                "Round 1: During the night, I decided to investigate P03B and learned they are a Villager.",
+                "Round 1: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 1: After the debate, I voted to remove L00C from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "N7F2 has directly challenged my Seer claim and asked HX08 for confirmation, effectively putting the burden of proof on us. I must respond to maintain credibility and push the group to vote out L00C or N7F2 before the numbers dwindle further.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "XX9O",
+                    "P03B",
+                    "R3T5",
+                    "N7F2",
+                    "VR23",
+                    "HX08",
+                    "T5T8",
+                    "L00C"
+                ]
+            },
+            "previously_unmasked": {
+                "HX08": "Doctor",
+                "P03B": "Villager"
+            }
+        }
+    },
+    "rounds": [
+        {
+            "players": [
+                "P03B",
+                "R3T5",
+                "N7F2",
+                "L00C",
+                "HX08",
+                "VR23"
+            ],
+            "eliminated": "XX9O",
+            "unmasked": "HX08",
+            "protected": "P03B",
+            "exiled": "T5T8",
+            "debate": [
+                [
+                    "L00C",
+                    "It's a shame about XX9O. Since this is the first day, we don't have much to go on yet. I'm curious to see who has a theory or if anyone feels they have a lead. Let's be careful not to rush into a vote without some logic; usually, the people trying too hard to push a narrative early on are the ones we need to watch."
+                ],
+                [
+                    "VR23",
+                    "I agree with L00C. Jumping to conclusions on day one often helps the Werewolves by causing us to eliminate our own. Let's keep a close eye on who is trying to steer the vote too aggressively. Does anyone have any initial suspicions based on how people are reacting to XX9O's departure?"
+                ],
+                [
+                    "N7F2",
+                    "I agree with L00C and VR23 that we shouldn't rush into a blind vote. However, total silence also benefits the wolves. If the Seer has already found something, please consider how to guide us without exposing yourself too early. Does anyone else feel a certain tension in the room, or is everyone feeling as neutral as I am?"
+                ],
+                [
+                    "P03B",
+                    "I'm with you all on not rushing, but let's not let 'caution' turn into stagnation. While we wait for the Seer to find a lead, I suggest we all pay close attention to who tries to steer the vote once we actually start discussing candidates. If we can track who is aggressively pushing a specific narrative, we can spot the wolves' patterns more easily. Does anyone have a specific strategy for how we should handle the vote if no one comes forward as Seer?"
+                ],
+                [
+                    "T5T8",
+                    "I think L00C and VR23 are right about not rushing, but P03B's point about 'tracking patterns' is interesting. Though, if we're being honest, isn't that exactly how a wolf would try to frame someone? By setting up a 'rule' for how we judge people, they can easily manipulate the narrative later. I'm curious, P03B, are you genuinely trying to help, or are you just trying to define the terms of the debate so you can steer us in a specific direction later?"
+                ],
+                [
+                    "P03B",
+                    "T5T8, you're doing exactly what I warned about. While L00C, VR23, and N7F2 were discussing a general approach, you've suddenly pivoted to a personal attack on my intentions without a shred of evidence. Turning a suggestion for logical tracking into a 'wolf tactic' is a classic way to deflect suspicion and put a villager on the defensive. Why are you so eager to frame my attempt at organization as manipulation? I'm open to any strategy, but let's look at why you're the only one trying to make me a target this early."
+                ],
+                [
+                    "T5T8",
+                    "Whoa, P03B, that's a very intense reaction to a simple question. I wasn't framing you; I was testing the waters. In a game where wolves blend in by appearing 'helpful' and 'organized,' I think it's vital to see who gets overly defensive when their logic is questioned. Your immediate jump to call my observation a 'classic wolf tactic' feels like a scripted defense. If you're a villager, why the aggression? Let's take a step back\u2014maybe the real danger isn't the person asking questions, but the person who is so eager to label those questions as 'attacks.'"
+                ],
+                [
+                    "P03B",
+                    "T5T8, calling my response 'intense' is just another attempt to manipulate the group's perception of me. Let's look at the facts: L00C, VR23, and N7F2 are all advocating for a cautious, collaborative approach. You are the only person here actively trying to manufacture a target and then painting my defense as 'suspicious.' This pivot from questioning my logic to questioning my personality is a textbook redirection. I'm asking everyone: why is T5T8 so focused on making me the villain of the first day instead of discussing how we can actually find the wolves? This feels less like 'testing the waters' and more like an attempt to isolate a villager."
+                ]
+            ],
+            "votes": [
+                {
+                    "P03B": "HX08",
+                    "R3T5": "P03B",
+                    "N7F2": "T5T8",
+                    "T5T8": "N7F2",
+                    "L00C": "VR23",
+                    "HX08": "N7F2",
+                    "VR23": "T5T8"
+                },
+                {
+                    "P03B": "T5T8",
+                    "R3T5": "T5T8",
+                    "N7F2": "R3T5",
+                    "T5T8": "N7F2",
+                    "L00C": "R3T5",
+                    "HX08": "T5T8",
+                    "VR23": "T5T8"
+                },
+                {
+                    "P03B": "HX08",
+                    "R3T5": "P03B",
+                    "N7F2": "T5T8",
+                    "T5T8": "N7F2",
+                    "L00C": "N7F2",
+                    "HX08": "T5T8",
+                    "VR23": "P03B"
+                },
+                {
+                    "P03B": "T5T8",
+                    "R3T5": "HX08",
+                    "N7F2": "R3T5",
+                    "T5T8": "HX08",
+                    "L00C": "P03B",
+                    "HX08": "T5T8",
+                    "VR23": "T5T8"
+                },
+                {
+                    "P03B": "T5T8",
+                    "R3T5": "T5T8",
+                    "N7F2": "T5T8",
+                    "T5T8": "P03B",
+                    "L00C": "P03B",
+                    "HX08": "T5T8",
+                    "VR23": "T5T8"
+                },
+                {
+                    "P03B": "T5T8",
+                    "R3T5": "T5T8",
+                    "N7F2": "T5T8",
+                    "T5T8": "P03B",
+                    "L00C": "P03B",
+                    "HX08": "T5T8",
+                    "VR23": "T5T8"
+                },
+                {
+                    "P03B": "T5T8",
+                    "R3T5": "T5T8",
+                    "N7F2": "T5T8",
+                    "T5T8": "P03B",
+                    "L00C": "P03B",
+                    "HX08": "T5T8",
+                    "VR23": "T5T8"
+                },
+                {
+                    "P03B": "T5T8",
+                    "R3T5": "T5T8",
+                    "N7F2": "T5T8",
+                    "T5T8": "P03B",
+                    "L00C": "P03B",
+                    "HX08": "T5T8",
+                    "VR23": "T5T8"
+                }
+            ],
+            "bids": [
+                {
+                    "P03B": 0,
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "T5T8": 0,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "P03B": 0,
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "T5T8": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "P03B": 0,
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "T5T8": 0,
+                    "L00C": 0,
+                    "HX08": 0
+                },
+                {
+                    "P03B": 0,
+                    "R3T5": 0,
+                    "T5T8": 0,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "T5T8": 0,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "P03B": 4,
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "T5T8": 4,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "P03B": 4,
+                    "R3T5": 0,
+                    "N7F2": 1,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "R3T5",
+                "N7F2",
+                "HX08",
+                "VR23"
+            ],
+            "eliminated": "P03B",
+            "unmasked": "P03B",
+            "protected": "HX08",
+            "exiled": "L00C",
+            "debate": [
+                [
+                    "HX08",
+                    "It's a huge loss that P03B is gone; they were one of the few people actually trying to organize us. The fact that the wolves took out the most active player suggests they're afraid of a structured investigation. L00C, VR23, and N7F2, you three have been very quiet so far. While caution is fine, staying too passive while the village shrinks is exactly how wolves slip through. What are your thoughts on the current state of the game?"
+                ],
+                [
+                    "VR23",
+                    "HX08 is right; we can't afford to be passive. While I've been observing to avoid making a mistake like we almost did with T5T8, the silence from L00C and N7F2 is becoming conspicuous. P03B was targeted for organizing us, which means the wolves want us disorganized and quiet. L00C, N7F2\u2014you both have been extremely non-committal. It's time to stop playing it safe and start contributing. Who do you actually suspect, or are you just waiting for the numbers to dwindle?"
+                ],
+                [
+                    "L00C",
+                    "I understand the frustration, but remember how quickly we almost turned on the wrong people with T5T8. I've been quiet because I'm trying to see who is actually analyzing the game and who is just trying to lead the crowd. HX08, you're pushing for a 'structured investigation' very aggressively now that P03B is gone. It feels like you're trying to fill that power vacuum quickly to steer the vote. VR23, you're following HX08's lead almost instantly. Are we sure we aren't just replacing one loud voice with another that might be just as deceptive?"
+                ],
+                [
+                    "VR23",
+                    "L00C, calling a desire for organization 'aggressive' is a convenient way to shut down actual progress. You're questioning my motives for agreeing with a logical point, yet you've contributed nothing but doubt and deflection. If HX08 is trying to fill a vacuum, it's because you and N7F2 are leaving it wide open. It's classic wolf behavior: stay quiet, wait for others to lead, and then accuse the leaders of being 'too loud' when they start narrowing down the suspects. N7F2, you're still silent. Are you with L00C in this strategy of passive observation, or do you actually have a lead?"
+                ],
+                [
+                    "N7F2",
+                    "VR23, calling my caution 'classic wolf behavior' is a bold leap and feels like a calculated attempt to frame me. I was quiet because I didn't want to contribute to the kind of impulsive voting that nearly cost us a villager in Round 0. Now, HX08 and VR23 are aligning perfectly to pressure the quietest players. Why the sudden urgency to label us? If you're so confident in your 'structured investigation,' let's test it: is there a Seer among us who can provide a concrete lead? Otherwise, this aggressive push by you two looks less like leadership and more like a coordinated effort to steer the vote away from yourselves."
+                ],
+                [
+                    "VR23",
+                    "Enough with the deflections. N7F2, you're asking for a Seer? I am the Seer. I investigated HX08 on the first night, and they are the Doctor. That is a concrete fact. The 'coordinated effort' you're seeing is simply me supporting a confirmed town member. Meanwhile, you and L00C have spent the entire game avoiding any concrete claims and are now trying to gaslight us into thinking the Doctor is a wolf. With only five of us left, we don't have room for 'caution' anymore. Between the two of you, L00C is the one actively trying to dismantle the only structure we have. I suspect L00C is a Werewolf."
+                ],
+                [
+                    "N7F2",
+                    "VR23, claiming Seer right as you're being questioned is a classic move to shut down dissent. It's a very convenient shield. If you're telling the truth, HX08, you must confirm right now: are you the Doctor? If you are, and VR23 is the Seer, then we have a clear lead. But if this is a coordinated lie to clear each other and frame L00C, you've both just exposed yourselves. L00C, you're being called a wolf\u2014do you have a role to claim, or a reason why VR23 would lie about this now? We cannot vote blindly on a sudden claim."
+                ],
+                [
+                    "L00C",
+                    "Wait a minute. This is exactly the 'coordinated effort' N7F2 warned about. VR23, claiming Seer the moment you're pressured is a desperate move. I am the Seer. I investigated VR23 on the first night, and they are the Werewolf. This is a blatant attempt to 'confirm' HX08 to build a fake power block and execute me. HX08, if you are the Doctor, you're being played by a wolf who is using you as a shield. N7F2, we now have two people claiming the same role. The only way to find the truth is to look at who is more desperate to control the vote. VR23's sudden 'concrete fact' is a lie to survive the day."
+                ]
+            ],
+            "votes": [
+                {
+                    "R3T5": "N7F2",
+                    "N7F2": "R3T5",
+                    "L00C": "HX08",
+                    "HX08": "L00C",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "N7F2",
+                    "N7F2": "R3T5",
+                    "L00C": "HX08",
+                    "HX08": "N7F2",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "N7F2",
+                    "N7F2": "HX08",
+                    "L00C": "HX08",
+                    "HX08": "L00C",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "L00C",
+                    "N7F2": "VR23",
+                    "L00C": "VR23",
+                    "HX08": "L00C",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "VR23",
+                    "N7F2": "VR23",
+                    "L00C": "VR23",
+                    "HX08": "R3T5",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "L00C",
+                    "N7F2": "VR23",
+                    "L00C": "VR23",
+                    "HX08": "L00C",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "L00C",
+                    "N7F2": "R3T5",
+                    "L00C": "VR23",
+                    "HX08": "L00C",
+                    "VR23": "L00C"
+                },
+                {
+                    "R3T5": "L00C",
+                    "N7F2": "VR23",
+                    "L00C": "VR23",
+                    "HX08": "L00C",
+                    "VR23": "L00C"
+                }
+            ],
+            "bids": [
+                {
+                    "R3T5": 0,
+                    "N7F2": 0,
+                    "L00C": 0,
+                    "HX08": 0,
+                    "VR23": 0
+                },
+                {
+                    "R3T5": 0,
+                    "N7F2": 4,
+                    "L00C": 4,
+                    "VR23": 4
+                },
+                {
+                    "R3T5": 0,
+                    "N7F2": 4,
+                    "L00C": 4,
+                    "HX08": 0
+                },
+                {
+                    "R3T5": 0,
+                    "N7F2": 4,
+                    "HX08": 4,
+                    "VR23": 4
+                },
+                {
+                    "R3T5": 1,
+                    "N7F2": 4,
+                    "L00C": 4,
+                    "HX08": 4
+                },
+                {
+                    "R3T5": 1,
+                    "L00C": 0,
+                    "HX08": 4,
+                    "VR23": 4
+                },
+                {
+                    "R3T5": 2,
+                    "N7F2": 4,
+                    "L00C": 4,
+                    "HX08": 2
+                },
+                {
+                    "R3T5": 0,
+                    "L00C": 4,
+                    "HX08": 4,
+                    "VR23": 4
+                }
+            ],
+            "success": true
+        }
+    ],
+    "error_message": "",
+    "winner": "Villagers"
+}
