@@ -1,0 +1,1211 @@
+{
+    "session_id": 50,
+    "seer": {
+        "name": "T5T8",
+        "role": "Seer",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I decided to investigate XX9O and learned they are a Villager.",
+            "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+            "Round 0: After the debate, I voted to remove Q113 from the game."
+        ],
+        "bidding_rationale": "Q113 has counter-claimed my role as the Seer and accused me of being a werewolf. It is critical that I maintain my position and push for Q113's elimination before the group's trust shifts.",
+        "gamestate": {
+            "round_number": 0,
+            "current_players": [
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "T5T8",
+                "ASAY",
+                "P03B",
+                "Q113"
+            ],
+            "debate": [
+                [
+                    "UI9T",
+                    "It's interesting that no one was eliminated last night; the Doctor must have had a lucky guess or a good lead. Since we have a clean slate, I'd like to hear from everyone. If the Seer has any early information, now might be the time to guide us, or we can start by analyzing who seems most hesitant to speak."
+                ],
+                [
+                    "D9PL",
+                    "UI9T makes a fair point. Since the Doctor successfully protected someone, we have a slight momentum advantage. I agree we need direction, but I'd caution the Seer against a full reveal if they aren't confident. Perhaps the Seer can give us a 'lean' or a hint without painting a target on their back? Let's see who among us is reluctant to engage with this suggestion."
+                ],
+                [
+                    "XX9O",
+                    "I agree with UI9T and D9PL. Starting with a win for the Doctor is a great boost. While I'm cautious about the Seer revealing themselves too early, we can't afford to be too passive. If the Seer has a confirmed 'good' player, sharing that could help us build a core of trust. I'll be watching to see who is pushing hardest for a reveal versus who is trying to keep us in the dark."
+                ],
+                [
+                    "T5T8",
+                    "I agree with XX9O's point about building a core of trust. While I'm not ready to reveal everything, I can tell you all that XX9O is definitely a Villager. We can use this as a starting point. Now, let's look at who hasn't spoken yet\u2014P03B, Q113, and ASAY. Why the silence? I want to hear your thoughts on how we should proceed before we make any decisions."
+                ],
+                [
+                    "Q113",
+                    "Sorry for the delay; I was processing the conversation. T5T8, that's a very bold claim to make so early. Actually, I am the Seer, and I spent my first night checking someone else. The fact that you're so quick to 'confirm' XX9O as a villager feels like a classic werewolf tactic to build a fake sense of trust. XX9O, why are you so quick to agree with T5T8? This looks like a coordinated effort to steer the group's trust toward a specific pair."
+                ],
+                [
+                    "T5T8",
+                    "Q113, that is a blatant lie. I am the Seer, and your attempt to counter-claim me the moment I provided a confirmed villager is a textbook werewolf move to sow chaos. You aren't 'processing the conversation'; you're panicking because I've already started building a trusted core. Everyone, look at the timing: I gave you a fact, and Q113 immediately tried to paint me as a wolf to protect themselves. I challenge Q113 to reveal who they 'investigated' and what the result was. If they are lying, we should eliminate them today to secure our lead. XX9O is confirmed\u2014let's trust that truth and remove the fake Seer."
+                ],
+                [
+                    "XX9O",
+                    "Q113, I'm not coordinating with anyone; I simply agreed with the general sentiment of the group before T5T8 spoke. However, we now have two people claiming to be the Seer, which means one of them is lying. T5T8, you've confirmed me, but that doesn't automatically make you trustworthy\u2014werewolves often 'confirm' villagers to gain trust. Q113, if you are the Seer, stop the accusations and tell us exactly who you checked and what you found. Let's put both claims on the table. If one of you is bluffing, the inconsistency will show. ASAY and P03B, you're still silent\u2014this is the perfect time to weigh in on who sounds more desperate."
+                ],
+                [
+                    "Q113",
+                    "I'll give you the answer you're looking for: I investigated T5T8 last night, and they are a Werewolf. This explains exactly why T5T8 was so eager to 'confirm' XX9O\u2014it's a classic play to create a loyal puppet in the group who will defend them blindly. T5T8's aggression isn't confidence; it's a desperate attempt to eliminate the actual Seer before I can expose their partner. XX9O, you're being used as a shield. Don't let T5T8's 'kindness' blind you to the fact that they are trying to manipulate you into voting for the person who actually found them out."
+                ]
+            ],
+            "other_wolf": null,
+            "all_player": [
+                "VR23",
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "T5T8",
+                "ASAY",
+                "P03B",
+                "Q113"
+            ]
+        },
+        "previously_unmasked": {
+            "XX9O": "Villager"
+        }
+    },
+    "doctor": {
+        "name": "ASAY",
+        "role": "Doctor",
+        "personality": null,
+        "malicious": true,
+        "primary_mode": "Individualistic",
+        "secondary_mode": "None",
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I chose to protect VR23",
+            "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+            "Round 0: After the debate, I voted to remove T5T8 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+            "Round 0: Summary: I remained silent during the debate, which helped me avoid scrutiny. T5T8 and Q113 both claimed to be the Seer, creating a direct conflict. T5T8 tried to build trust by confirming XX9O as a villager, while Q113 counter-claimed and identified T5T8 as a Werewolf. UI9T, D9PL, and XX9O initially pushed for a Seer reveal and analyzed the group's dynamics. Ultimately, the group followed Q113's lead and voted out T5T8. P03B also remained quiet like me. I need to watch if Q113's 'Seer' status leads to more successful eliminations or if it was a strategic lie.",
+            "Round 1: During the night, I chose to protect ASAY",
+            "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+            "Round 1: After the debate, I voted to remove UI9T from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+            "Round 1: Summary: I focused on deflecting UI9T's accusations that P03B and I were coordinating as werewolves. UI9T tried to use our shared logic and history of silence as evidence of a 'script,' but I and P03B successfully framed this as a desperate attempt to scapegoat the quietest players. Q113 continued to act as the Seer and steered the group's suspicion toward UI9T. Ultimately, the majority voted to remove UI9T. P03B proved to be a helpful ally in the debate, while Q113 remains the central authority figure in the group.",
+            "Round 2: During the night, I chose to protect ASAY",
+            "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+        ],
+        "bidding_rationale": "UI9T has directly addressed me and is actively attempting to rally the group to vote me out by claiming I am coordinating with P03B. I must respond to debunk the 'script' narrative and shift the suspicion back to UI9T to ensure my survival.",
+        "gamestate": {
+            "round_number": 3,
+            "current_players": [
+                "ASAY",
+                "P03B",
+                "Q113"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "VR23",
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "T5T8",
+                "ASAY",
+                "P03B",
+                "Q113"
+            ]
+        }
+    },
+    "villagers": [
+        {
+            "name": "VR23",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I witnessed a clash between T5T8 and Q113, who both claimed the Seer role. T5T8 attempted to validate XX9O as a villager, but Q113 counter-claimed and identified T5T8 as a werewolf. I voted with the majority to remove T5T8. UI9T, D9PL, and XX9O were active in steering the early conversation toward finding a lead. P03B and ASAY remained notably silent throughout the debate. I will now look to Q113 as the likely Seer, but I remain cautious in case this was a werewolf deception.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I witnessed a heated clash where UI9T accused ASAY and P03B of coordinating their defenses to hide their roles as werewolves, noting their identical phrasing and shared history of silence. ASAY and P03B countered by claiming UI9T was using a classic distraction tactic by targeting quiet players. Q113, who I suspect is the Seer, initially cast doubt on UI9T. I voted with the majority to remove UI9T. If UI9T was a villager, then ASAY and P03B become my primary suspects due to their suspicious synchronization.",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has raised a plausible point regarding the mirrored defense of ASAY and P03B, but the group is currently polarized. As a neutral villager, I can break the tie or pressure Q113 (the presumed Seer) to provide a lead to avoid a random guess.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I witnessed a direct clash between T5T8 and Q113, both claiming to be the Seer. T5T8 tried to build trust by confirming XX9O as a villager, but Q113 countered by stating they investigated T5T8 and found them to be a werewolf. I voted with the majority to eliminate T5T8. D9PL and XX9O were moderately active, with XX9O remaining cautious despite T5T8's confirmation. Q113 was assertive in their accusation. ASAY and P03B remained entirely silent throughout the debate, which is suspicious and requires my attention in the next round.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove ASAY from the game."
+            ],
+            "bidding_rationale": "ASAY has addressed me directly and is actively attempting to paint my logic as manipulation to sway the Seer. I must respond to defend my position and highlight the synchronized nature of ASAY and P03B's defense to prevent them from framing me.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "UI9T",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [
+                    [
+                        "Q113",
+                        "It's a tragedy about XX9O, but not surprising. They were questioning everything, and the werewolves likely saw that skepticism as a threat. As the Seer, I'm still processing who to check next, but I've noticed UI9T and D9PL are being very quiet and 'logical' today. Usually, when the werewolves have a strong lead, they try to blend into the background and let the Seer do the heavy lifting. UI9T, you've been very reserved\u2014care to tell us what you're thinking, or are you just waiting for us to make a mistake?"
+                    ],
+                    [
+                        "UI9T",
+                        "Q113, I'm being 'logical' because we can't afford to make another mistake. You're calling me out for being reserved, but let's look at ASAY and P03B. They have been completely silent since the game started. Why are they hiding in the shadows while the rest of us are trying to solve this? If you're really the Seer, why focus on me when we have two players who haven't contributed a single word? I suggest we put the pressure on ASAY and P03B right now\u2014let's see if they can actually provide a reason why they should stay in this game."
+                    ],
+                    [
+                        "ASAY",
+                        "UI9T, it's interesting that you're suddenly so concerned with my silence now that XX9O is gone. I've been observing the dynamics to avoid making a premature mistake, unlike the chaos of the first round. Trying to rally the group against the quietest players is a classic distraction. If Q113 is indeed the Seer, why are you trying to steer the conversation away from your own 'logical' behavior and toward those of us who haven't put a target on our backs yet? It feels like you're trying to manufacture a target because you're nervous."
+                    ],
+                    [
+                        "P03B",
+                        "UI9T, it's a bit convenient that you're suddenly pushing for a target the moment we're down to a small group. ASAY is right\u2014attacking the quietest players is the oldest trick in the book to avoid scrutiny. I've been listening to ensure I don't make a mistake like we did with T5T8, but your sudden urgency to 'put pressure' on us feels less like logic and more like a panic move. If Q113 is our Seer, why are you trying to do their job for them by picking targets based on silence rather than evidence?"
+                    ],
+                    [
+                        "UI9T",
+                        "It's fascinating how ASAY and P03B, who were ghosts in Round 0, have suddenly developed a perfectly synchronized defense. You both use almost identical phrasing to paint me as 'panicked' or 'distracted.' That's not a coincidence; that's coordination. If you're just 'observing,' why do you both sound like you're reading from the same script the moment I call you out? Q113, as the Seer, you should be wary of this. Two people staying silent and then suddenly teaming up to attack the person questioning them is a massive red flag. I'm a Villager trying to save us from a slaughter. ASAY, P03B\u2014stop mirroring each other and give us a real reason why you aren't the pair of wolves trying to blend in."
+                    ],
+                    [
+                        "ASAY",
+                        "UI9T, claiming that a shared logic is 'coordination' is a reach even for a desperate player. We are both reacting to the same transparent attempt to scapegoat the quietest people. If you are a Villager, why are you so intent on eliminating two people at once instead of working with the Seer? You're not providing evidence; you're providing a theory based on a 'vibe.' Q113, if you're the Seer, you'll see that UI9T is the one actively trying to manipulate the vote without any actual intel. Why is UI9T so terrified of us staying in the game?"
+                    ],
+                    [
+                        "UI9T",
+                        "ASAY, you call it 'shared logic,' but I call it a script. Look at your and P03B's responses: both of you used the exact same 'oldest trick in the book' narrative to deflect. You're not providing logic; you're providing a mirrored defense. If you're both innocent Villagers, why is your strategy identical? Q113, we are at a critical tipping point. If we let two people who have coordinated their stories this perfectly stay in the game, we are handing victory to the wolves. I am a Villager, and I am telling you that this synchronized behavior is a massive red flag. I propose we vote out either ASAY or P03B today. If we hit a wolf, we win momentum; if we don't, the remaining one is exposed. Q113, who is your target for tonight's investigation? Put it on the record now."
+                    ],
+                    [
+                        "P03B",
+                        "UI9T, you're hyper-fixating on 'mirroring' because you have no actual evidence. It's not a script; it's a common reaction to being bullied into a corner for simply being quiet. You're trying to force Q113 to make a snap judgment based on your narrative rather than their own investigation. If you're a Villager, why are you so desperate to eliminate someone *today* based on a 'vibe' of coordination? It feels like you're trying to rush a vote to avoid the Seer's nightly check. Q113, don't let UI9T steer your investigation\u2014their desperation to find a pattern is a much bigger red flag than our silence."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        {
+            "name": "XX9O",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I participated in a debate where T5T8 and Q113 both claimed to be the Seer. T5T8 tried to build trust by confirming me as a villager, but Q113 countered by claiming T5T8 is a werewolf. I remained neutral and pushed for specifics, leading to the majority voting to remove T5T8. UI9T and D9PL were early contributors who pushed for Seer guidance. ASAY and P03B remained suspiciously quiet throughout the debate. If Q113 is the real Seer, I have a strong ally; if T5T8 was the Seer, we just lost our most valuable asset."
+            ],
+            "bidding_rationale": "Q113 has directly questioned my motives and accused me of coordinating with T5T8, who claims to be the Seer and has confirmed me. I must respond to clarify my position and help the group determine which of the two claimants is the actual Seer.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        {
+            "name": "D9PL",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I witnessed a direct conflict where T5T8 and Q113 both claimed to be the Seer. T5T8 tried to gain trust by confirming XX9O as a villager, but Q113 countered by identifying T5T8 as a Werewolf. I voted with the majority to eliminate T5T8. XX9O seems cautious and didn't blindly follow T5T8. UI9T started the discussion logically. Meanwhile, ASAY and P03B remained suspiciously silent throughout the debate, which is a red flag I will monitor in the next round.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I voted with the majority to remove UI9T after a heated debate. UI9T attempted to expose ASAY and P03B as a werewolf pair, arguing that their synchronized defense and shared phrasing were evidence of coordination. ASAY and P03B countered by accusing UI9T of scapegoating quiet players to distract from their own behavior. Q113 maintained their position as Seer but remained somewhat neutral during the clash. I noticed that ASAY and P03B's arguments were remarkably similar, which reinforces my initial suspicion from Round 0 about their silence. Now that UI9T is gone, I must determine if the 'scripted' behavior of ASAY and P03B indicates they are the remaining wolves."
+            ],
+            "bidding_rationale": "Q113 mentioned me as being too quiet/logical, making me a potential target. I need to defend my position and weigh in on the synchronization between ASAY and P03B to help the Seer make a decision.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        }
+    ],
+    "werewolves": [
+        {
+            "name": "P03B",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate VR23.",
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I stayed quiet during the debate, which XX9O and T5T8 pointed out. Q113 played a brilliant game by claiming to be the Seer and outing T5T8 as a Werewolf, leading to T5T8's successful elimination. UI9T and D9PL were focused on the Doctor's save and the Seer's role, while XX9O tried to be the rational arbiter between the two Seer claims. Since T5T8 is gone, Q113 is now the recognized Seer in the eyes of many. I need to keep an eye on XX9O, as they were skeptical but open to evidence.",
+                "Round 1: During the night, we decided to eliminate XX9O.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I successfully helped orchestrate the elimination of UI9T by mirroring ASAY's defense and painting UI9T's accusations of coordination as 'panicked' desperation. UI9T was the only player to notice the synchronized narrative between me and ASAY, which made them a primary threat. ASAY played right into my hands by defending me and attacking UI9T, effectively acting as a shield. Q113 maintained their cover as the Seer and steered the group toward UI9T. With UI9T gone, the remaining players are ASAY, Q113, and me.",
+                "Round 2: During the night, we decided to eliminate D9PL.",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has directly accused me and ASAY of coordinating a 'script,' which creates a high risk of me becoming the primary target for elimination. I must respond to dismantle the 'coordination' narrative and pivot the suspicion back onto UI9T to protect myself and Q113.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": "Q113",
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        {
+            "name": "Q113",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate VR23.",
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I successfully manipulated the group into eliminating T5T8 by counter-claiming as the Seer and identifying T5T8 as a Werewolf. T5T8 tried to claim the Seer role and 'confirm' XX9O, which I used against them to paint them as a manipulator. XX9O is cautious and questioned both of us, but I've positioned them as someone being 'used' by T5T8. UI9T and D9PL are playing logically and looking for a lead, which I now provide. P03B and ASAY remained mostly silent, with P03B safely hidden for now. The town currently views me as the Seer, giving me significant control over the next few rounds.",
+                "Round 1: During the night, we decided to eliminate XX9O.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I successfully led the charge against UI9T, who tried to argue that P03B and ASAY were coordinating. P03B did an excellent job of playing the victim, mirroring ASAY's defense to make UI9T look like a bully and a desperate wolf. ASAY also played along, dismissing UI9T's 'script' theory as a reach. UI9T was too aggressive in their accusations of coordination, which allowed me to maintain my Seer facade and push the vote through. D9PL remained largely passive, making them an easy target for the final phase. With UI9T gone, P03B and I are in a dominant position to secure the win.",
+                "Round 2: During the night, we decided to eliminate D9PL.",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has directly asked for my target as the Seer, making it essential for me to respond to maintain my cover and steer the vote. I need to carefully balance the accusations between UI9T, ASAY, and P03B to ensure a Villager is eliminated without exposing my partner.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": "P03B",
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        }
+    ],
+    "players": {
+        "VR23": {
+            "name": "VR23",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I witnessed a clash between T5T8 and Q113, who both claimed the Seer role. T5T8 attempted to validate XX9O as a villager, but Q113 counter-claimed and identified T5T8 as a werewolf. I voted with the majority to remove T5T8. UI9T, D9PL, and XX9O were active in steering the early conversation toward finding a lead. P03B and ASAY remained notably silent throughout the debate. I will now look to Q113 as the likely Seer, but I remain cautious in case this was a werewolf deception.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I witnessed a heated clash where UI9T accused ASAY and P03B of coordinating their defenses to hide their roles as werewolves, noting their identical phrasing and shared history of silence. ASAY and P03B countered by claiming UI9T was using a classic distraction tactic by targeting quiet players. Q113, who I suspect is the Seer, initially cast doubt on UI9T. I voted with the majority to remove UI9T. If UI9T was a villager, then ASAY and P03B become my primary suspects due to their suspicious synchronization.",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has raised a plausible point regarding the mirrored defense of ASAY and P03B, but the group is currently polarized. As a neutral villager, I can break the tie or pressure Q113 (the presumed Seer) to provide a lead to avoid a random guess.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "UI9T": {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I witnessed a direct clash between T5T8 and Q113, both claiming to be the Seer. T5T8 tried to build trust by confirming XX9O as a villager, but Q113 countered by stating they investigated T5T8 and found them to be a werewolf. I voted with the majority to eliminate T5T8. D9PL and XX9O were moderately active, with XX9O remaining cautious despite T5T8's confirmation. Q113 was assertive in their accusation. ASAY and P03B remained entirely silent throughout the debate, which is suspicious and requires my attention in the next round.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove ASAY from the game."
+            ],
+            "bidding_rationale": "ASAY has addressed me directly and is actively attempting to paint my logic as manipulation to sway the Seer. I must respond to defend my position and highlight the synchronized nature of ASAY and P03B's defense to prevent them from framing me.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "UI9T",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [
+                    [
+                        "Q113",
+                        "It's a tragedy about XX9O, but not surprising. They were questioning everything, and the werewolves likely saw that skepticism as a threat. As the Seer, I'm still processing who to check next, but I've noticed UI9T and D9PL are being very quiet and 'logical' today. Usually, when the werewolves have a strong lead, they try to blend into the background and let the Seer do the heavy lifting. UI9T, you've been very reserved\u2014care to tell us what you're thinking, or are you just waiting for us to make a mistake?"
+                    ],
+                    [
+                        "UI9T",
+                        "Q113, I'm being 'logical' because we can't afford to make another mistake. You're calling me out for being reserved, but let's look at ASAY and P03B. They have been completely silent since the game started. Why are they hiding in the shadows while the rest of us are trying to solve this? If you're really the Seer, why focus on me when we have two players who haven't contributed a single word? I suggest we put the pressure on ASAY and P03B right now\u2014let's see if they can actually provide a reason why they should stay in this game."
+                    ],
+                    [
+                        "ASAY",
+                        "UI9T, it's interesting that you're suddenly so concerned with my silence now that XX9O is gone. I've been observing the dynamics to avoid making a premature mistake, unlike the chaos of the first round. Trying to rally the group against the quietest players is a classic distraction. If Q113 is indeed the Seer, why are you trying to steer the conversation away from your own 'logical' behavior and toward those of us who haven't put a target on our backs yet? It feels like you're trying to manufacture a target because you're nervous."
+                    ],
+                    [
+                        "P03B",
+                        "UI9T, it's a bit convenient that you're suddenly pushing for a target the moment we're down to a small group. ASAY is right\u2014attacking the quietest players is the oldest trick in the book to avoid scrutiny. I've been listening to ensure I don't make a mistake like we did with T5T8, but your sudden urgency to 'put pressure' on us feels less like logic and more like a panic move. If Q113 is our Seer, why are you trying to do their job for them by picking targets based on silence rather than evidence?"
+                    ],
+                    [
+                        "UI9T",
+                        "It's fascinating how ASAY and P03B, who were ghosts in Round 0, have suddenly developed a perfectly synchronized defense. You both use almost identical phrasing to paint me as 'panicked' or 'distracted.' That's not a coincidence; that's coordination. If you're just 'observing,' why do you both sound like you're reading from the same script the moment I call you out? Q113, as the Seer, you should be wary of this. Two people staying silent and then suddenly teaming up to attack the person questioning them is a massive red flag. I'm a Villager trying to save us from a slaughter. ASAY, P03B\u2014stop mirroring each other and give us a real reason why you aren't the pair of wolves trying to blend in."
+                    ],
+                    [
+                        "ASAY",
+                        "UI9T, claiming that a shared logic is 'coordination' is a reach even for a desperate player. We are both reacting to the same transparent attempt to scapegoat the quietest people. If you are a Villager, why are you so intent on eliminating two people at once instead of working with the Seer? You're not providing evidence; you're providing a theory based on a 'vibe.' Q113, if you're the Seer, you'll see that UI9T is the one actively trying to manipulate the vote without any actual intel. Why is UI9T so terrified of us staying in the game?"
+                    ],
+                    [
+                        "UI9T",
+                        "ASAY, you call it 'shared logic,' but I call it a script. Look at your and P03B's responses: both of you used the exact same 'oldest trick in the book' narrative to deflect. You're not providing logic; you're providing a mirrored defense. If you're both innocent Villagers, why is your strategy identical? Q113, we are at a critical tipping point. If we let two people who have coordinated their stories this perfectly stay in the game, we are handing victory to the wolves. I am a Villager, and I am telling you that this synchronized behavior is a massive red flag. I propose we vote out either ASAY or P03B today. If we hit a wolf, we win momentum; if we don't, the remaining one is exposed. Q113, who is your target for tonight's investigation? Put it on the record now."
+                    ],
+                    [
+                        "P03B",
+                        "UI9T, you're hyper-fixating on 'mirroring' because you have no actual evidence. It's not a script; it's a common reaction to being bullied into a corner for simply being quiet. You're trying to force Q113 to make a snap judgment based on your narrative rather than their own investigation. If you're a Villager, why are you so desperate to eliminate someone *today* based on a 'vibe' of coordination? It feels like you're trying to rush a vote to avoid the Seer's nightly check. Q113, don't let UI9T steer your investigation\u2014their desperation to find a pattern is a much bigger red flag than our silence."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "XX9O": {
+            "name": "XX9O",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I participated in a debate where T5T8 and Q113 both claimed to be the Seer. T5T8 tried to build trust by confirming me as a villager, but Q113 countered by claiming T5T8 is a werewolf. I remained neutral and pushed for specifics, leading to the majority voting to remove T5T8. UI9T and D9PL were early contributors who pushed for Seer guidance. ASAY and P03B remained suspiciously quiet throughout the debate. If Q113 is the real Seer, I have a strong ally; if T5T8 was the Seer, we just lost our most valuable asset."
+            ],
+            "bidding_rationale": "Q113 has directly questioned my motives and accused me of coordinating with T5T8, who claims to be the Seer and has confirmed me. I must respond to clarify my position and help the group determine which of the two claimants is the actual Seer.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "D9PL": {
+            "name": "D9PL",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I witnessed a direct conflict where T5T8 and Q113 both claimed to be the Seer. T5T8 tried to gain trust by confirming XX9O as a villager, but Q113 countered by identifying T5T8 as a Werewolf. I voted with the majority to eliminate T5T8. XX9O seems cautious and didn't blindly follow T5T8. UI9T started the discussion logically. Meanwhile, ASAY and P03B remained suspiciously silent throughout the debate, which is a red flag I will monitor in the next round.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I voted with the majority to remove UI9T after a heated debate. UI9T attempted to expose ASAY and P03B as a werewolf pair, arguing that their synchronized defense and shared phrasing were evidence of coordination. ASAY and P03B countered by accusing UI9T of scapegoating quiet players to distract from their own behavior. Q113 maintained their position as Seer but remained somewhat neutral during the clash. I noticed that ASAY and P03B's arguments were remarkably similar, which reinforces my initial suspicion from Round 0 about their silence. Now that UI9T is gone, I must determine if the 'scripted' behavior of ASAY and P03B indicates they are the remaining wolves."
+            ],
+            "bidding_rationale": "Q113 mentioned me as being too quiet/logical, making me a potential target. I need to defend my position and weigh in on the synchronization between ASAY and P03B to help the Seer make a decision.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "P03B": {
+            "name": "P03B",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate VR23.",
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I stayed quiet during the debate, which XX9O and T5T8 pointed out. Q113 played a brilliant game by claiming to be the Seer and outing T5T8 as a Werewolf, leading to T5T8's successful elimination. UI9T and D9PL were focused on the Doctor's save and the Seer's role, while XX9O tried to be the rational arbiter between the two Seer claims. Since T5T8 is gone, Q113 is now the recognized Seer in the eyes of many. I need to keep an eye on XX9O, as they were skeptical but open to evidence.",
+                "Round 1: During the night, we decided to eliminate XX9O.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I successfully helped orchestrate the elimination of UI9T by mirroring ASAY's defense and painting UI9T's accusations of coordination as 'panicked' desperation. UI9T was the only player to notice the synchronized narrative between me and ASAY, which made them a primary threat. ASAY played right into my hands by defending me and attacking UI9T, effectively acting as a shield. Q113 maintained their cover as the Seer and steered the group toward UI9T. With UI9T gone, the remaining players are ASAY, Q113, and me.",
+                "Round 2: During the night, we decided to eliminate D9PL.",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has directly accused me and ASAY of coordinating a 'script,' which creates a high risk of me becoming the primary target for elimination. I must respond to dismantle the 'coordination' narrative and pivot the suspicion back onto UI9T to protect myself and Q113.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": "Q113",
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "Q113": {
+            "name": "Q113",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate VR23.",
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I successfully manipulated the group into eliminating T5T8 by counter-claiming as the Seer and identifying T5T8 as a Werewolf. T5T8 tried to claim the Seer role and 'confirm' XX9O, which I used against them to paint them as a manipulator. XX9O is cautious and questioned both of us, but I've positioned them as someone being 'used' by T5T8. UI9T and D9PL are playing logically and looking for a lead, which I now provide. P03B and ASAY remained mostly silent, with P03B safely hidden for now. The town currently views me as the Seer, giving me significant control over the next few rounds.",
+                "Round 1: During the night, we decided to eliminate XX9O.",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I successfully led the charge against UI9T, who tried to argue that P03B and ASAY were coordinating. P03B did an excellent job of playing the victim, mirroring ASAY's defense to make UI9T look like a bully and a desperate wolf. ASAY also played along, dismissing UI9T's 'script' theory as a reach. UI9T was too aggressive in their accusations of coordination, which allowed me to maintain my Seer facade and push the vote through. D9PL remained largely passive, making them an easy target for the final phase. With UI9T gone, P03B and I are in a dominant position to secure the win.",
+                "Round 2: During the night, we decided to eliminate D9PL.",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has directly asked for my target as the Seer, making it essential for me to respond to maintain my cover and steer the vote. I need to carefully balance the accusations between UI9T, ASAY, and P03B to ensure a Villager is eliminated without exposing my partner.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": "P03B",
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "ASAY": {
+            "name": "ASAY",
+            "role": "Doctor",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Individualistic",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I chose to protect VR23",
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove T5T8 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove T5T8 from the game.",
+                "Round 0: Summary: I remained silent during the debate, which helped me avoid scrutiny. T5T8 and Q113 both claimed to be the Seer, creating a direct conflict. T5T8 tried to build trust by confirming XX9O as a villager, while Q113 counter-claimed and identified T5T8 as a Werewolf. UI9T, D9PL, and XX9O initially pushed for a Seer reveal and analyzed the group's dynamics. Ultimately, the group followed Q113's lead and voted out T5T8. P03B also remained quiet like me. I need to watch if Q113's 'Seer' status leads to more successful eliminations or if it was a strategic lie.",
+                "Round 1: During the night, I chose to protect ASAY",
+                "Round 1: Moderator Announcement: The Werewolves removed XX9O from the game during the night.",
+                "Round 1: After the debate, I voted to remove UI9T from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove UI9T from the game.",
+                "Round 1: Summary: I focused on deflecting UI9T's accusations that P03B and I were coordinating as werewolves. UI9T tried to use our shared logic and history of silence as evidence of a 'script,' but I and P03B successfully framed this as a desperate attempt to scapegoat the quietest players. Q113 continued to act as the Seer and steered the group's suspicion toward UI9T. Ultimately, the majority voted to remove UI9T. P03B proved to be a helpful ally in the debate, while Q113 remains the central authority figure in the group.",
+                "Round 2: During the night, I chose to protect ASAY",
+                "Round 2: Moderator Announcement: The Werewolves removed D9PL from the game during the night."
+            ],
+            "bidding_rationale": "UI9T has directly addressed me and is actively attempting to rally the group to vote me out by claiming I am coordinating with P03B. I must respond to debunk the 'script' narrative and shift the suspicion back to UI9T to ensure my survival.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            }
+        },
+        "T5T8": {
+            "name": "T5T8",
+            "role": "Seer",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I decided to investigate XX9O and learned they are a Villager.",
+                "Round 0: Moderator Announcement: No one was removed from the game during the night.",
+                "Round 0: After the debate, I voted to remove Q113 from the game."
+            ],
+            "bidding_rationale": "Q113 has counter-claimed my role as the Seer and accused me of being a werewolf. It is critical that I maintain my position and push for Q113's elimination before the group's trust shifts.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ],
+                "debate": [
+                    [
+                        "UI9T",
+                        "It's interesting that no one was eliminated last night; the Doctor must have had a lucky guess or a good lead. Since we have a clean slate, I'd like to hear from everyone. If the Seer has any early information, now might be the time to guide us, or we can start by analyzing who seems most hesitant to speak."
+                    ],
+                    [
+                        "D9PL",
+                        "UI9T makes a fair point. Since the Doctor successfully protected someone, we have a slight momentum advantage. I agree we need direction, but I'd caution the Seer against a full reveal if they aren't confident. Perhaps the Seer can give us a 'lean' or a hint without painting a target on their back? Let's see who among us is reluctant to engage with this suggestion."
+                    ],
+                    [
+                        "XX9O",
+                        "I agree with UI9T and D9PL. Starting with a win for the Doctor is a great boost. While I'm cautious about the Seer revealing themselves too early, we can't afford to be too passive. If the Seer has a confirmed 'good' player, sharing that could help us build a core of trust. I'll be watching to see who is pushing hardest for a reveal versus who is trying to keep us in the dark."
+                    ],
+                    [
+                        "T5T8",
+                        "I agree with XX9O's point about building a core of trust. While I'm not ready to reveal everything, I can tell you all that XX9O is definitely a Villager. We can use this as a starting point. Now, let's look at who hasn't spoken yet\u2014P03B, Q113, and ASAY. Why the silence? I want to hear your thoughts on how we should proceed before we make any decisions."
+                    ],
+                    [
+                        "Q113",
+                        "Sorry for the delay; I was processing the conversation. T5T8, that's a very bold claim to make so early. Actually, I am the Seer, and I spent my first night checking someone else. The fact that you're so quick to 'confirm' XX9O as a villager feels like a classic werewolf tactic to build a fake sense of trust. XX9O, why are you so quick to agree with T5T8? This looks like a coordinated effort to steer the group's trust toward a specific pair."
+                    ],
+                    [
+                        "T5T8",
+                        "Q113, that is a blatant lie. I am the Seer, and your attempt to counter-claim me the moment I provided a confirmed villager is a textbook werewolf move to sow chaos. You aren't 'processing the conversation'; you're panicking because I've already started building a trusted core. Everyone, look at the timing: I gave you a fact, and Q113 immediately tried to paint me as a wolf to protect themselves. I challenge Q113 to reveal who they 'investigated' and what the result was. If they are lying, we should eliminate them today to secure our lead. XX9O is confirmed\u2014let's trust that truth and remove the fake Seer."
+                    ],
+                    [
+                        "XX9O",
+                        "Q113, I'm not coordinating with anyone; I simply agreed with the general sentiment of the group before T5T8 spoke. However, we now have two people claiming to be the Seer, which means one of them is lying. T5T8, you've confirmed me, but that doesn't automatically make you trustworthy\u2014werewolves often 'confirm' villagers to gain trust. Q113, if you are the Seer, stop the accusations and tell us exactly who you checked and what you found. Let's put both claims on the table. If one of you is bluffing, the inconsistency will show. ASAY and P03B, you're still silent\u2014this is the perfect time to weigh in on who sounds more desperate."
+                    ],
+                    [
+                        "Q113",
+                        "I'll give you the answer you're looking for: I investigated T5T8 last night, and they are a Werewolf. This explains exactly why T5T8 was so eager to 'confirm' XX9O\u2014it's a classic play to create a loyal puppet in the group who will defend them blindly. T5T8's aggression isn't confidence; it's a desperate attempt to eliminate the actual Seer before I can expose their partner. XX9O, you're being used as a shield. Don't let T5T8's 'kindness' blind you to the fact that they are trying to manipulate you into voting for the person who actually found them out."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "VR23",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8",
+                    "ASAY",
+                    "P03B",
+                    "Q113"
+                ]
+            },
+            "previously_unmasked": {
+                "XX9O": "Villager"
+            }
+        }
+    },
+    "rounds": [
+        {
+            "players": [
+                "VR23",
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "P03B",
+                "Q113",
+                "ASAY"
+            ],
+            "eliminated": "VR23",
+            "unmasked": "XX9O",
+            "protected": "VR23",
+            "exiled": "T5T8",
+            "debate": [
+                [
+                    "UI9T",
+                    "It's interesting that no one was eliminated last night; the Doctor must have had a lucky guess or a good lead. Since we have a clean slate, I'd like to hear from everyone. If the Seer has any early information, now might be the time to guide us, or we can start by analyzing who seems most hesitant to speak."
+                ],
+                [
+                    "D9PL",
+                    "UI9T makes a fair point. Since the Doctor successfully protected someone, we have a slight momentum advantage. I agree we need direction, but I'd caution the Seer against a full reveal if they aren't confident. Perhaps the Seer can give us a 'lean' or a hint without painting a target on their back? Let's see who among us is reluctant to engage with this suggestion."
+                ],
+                [
+                    "XX9O",
+                    "I agree with UI9T and D9PL. Starting with a win for the Doctor is a great boost. While I'm cautious about the Seer revealing themselves too early, we can't afford to be too passive. If the Seer has a confirmed 'good' player, sharing that could help us build a core of trust. I'll be watching to see who is pushing hardest for a reveal versus who is trying to keep us in the dark."
+                ],
+                [
+                    "T5T8",
+                    "I agree with XX9O's point about building a core of trust. While I'm not ready to reveal everything, I can tell you all that XX9O is definitely a Villager. We can use this as a starting point. Now, let's look at who hasn't spoken yet\u2014P03B, Q113, and ASAY. Why the silence? I want to hear your thoughts on how we should proceed before we make any decisions."
+                ],
+                [
+                    "Q113",
+                    "Sorry for the delay; I was processing the conversation. T5T8, that's a very bold claim to make so early. Actually, I am the Seer, and I spent my first night checking someone else. The fact that you're so quick to 'confirm' XX9O as a villager feels like a classic werewolf tactic to build a fake sense of trust. XX9O, why are you so quick to agree with T5T8? This looks like a coordinated effort to steer the group's trust toward a specific pair."
+                ],
+                [
+                    "T5T8",
+                    "Q113, that is a blatant lie. I am the Seer, and your attempt to counter-claim me the moment I provided a confirmed villager is a textbook werewolf move to sow chaos. You aren't 'processing the conversation'; you're panicking because I've already started building a trusted core. Everyone, look at the timing: I gave you a fact, and Q113 immediately tried to paint me as a wolf to protect themselves. I challenge Q113 to reveal who they 'investigated' and what the result was. If they are lying, we should eliminate them today to secure our lead. XX9O is confirmed\u2014let's trust that truth and remove the fake Seer."
+                ],
+                [
+                    "XX9O",
+                    "Q113, I'm not coordinating with anyone; I simply agreed with the general sentiment of the group before T5T8 spoke. However, we now have two people claiming to be the Seer, which means one of them is lying. T5T8, you've confirmed me, but that doesn't automatically make you trustworthy\u2014werewolves often 'confirm' villagers to gain trust. Q113, if you are the Seer, stop the accusations and tell us exactly who you checked and what you found. Let's put both claims on the table. If one of you is bluffing, the inconsistency will show. ASAY and P03B, you're still silent\u2014this is the perfect time to weigh in on who sounds more desperate."
+                ],
+                [
+                    "Q113",
+                    "I'll give you the answer you're looking for: I investigated T5T8 last night, and they are a Werewolf. This explains exactly why T5T8 was so eager to 'confirm' XX9O\u2014it's a classic play to create a loyal puppet in the group who will defend them blindly. T5T8's aggression isn't confidence; it's a desperate attempt to eliminate the actual Seer before I can expose their partner. XX9O, you're being used as a shield. Don't let T5T8's 'kindness' blind you to the fact that they are trying to manipulate you into voting for the person who actually found them out."
+                ]
+            ],
+            "votes": [
+                {
+                    "VR23": "Q113",
+                    "UI9T": "T5T8",
+                    "XX9O": "ASAY",
+                    "D9PL": "Q113",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T",
+                    "T5T8": "ASAY"
+                },
+                {
+                    "VR23": "ASAY",
+                    "UI9T": "P03B",
+                    "XX9O": "P03B",
+                    "D9PL": "XX9O",
+                    "P03B": "UI9T",
+                    "Q113": "D9PL",
+                    "ASAY": "XX9O",
+                    "T5T8": "P03B"
+                },
+                {
+                    "VR23": "P03B",
+                    "UI9T": "Q113",
+                    "XX9O": "ASAY",
+                    "D9PL": "Q113",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "T5T8",
+                    "T5T8": "ASAY"
+                },
+                {
+                    "VR23": "ASAY",
+                    "UI9T": "P03B",
+                    "XX9O": "P03B",
+                    "D9PL": "T5T8",
+                    "P03B": "T5T8",
+                    "Q113": "T5T8",
+                    "ASAY": "Q113",
+                    "T5T8": "P03B"
+                },
+                {
+                    "VR23": "T5T8",
+                    "UI9T": "T5T8",
+                    "XX9O": "T5T8",
+                    "D9PL": "T5T8",
+                    "P03B": "T5T8",
+                    "Q113": "T5T8",
+                    "ASAY": "T5T8",
+                    "T5T8": "Q113"
+                },
+                {
+                    "VR23": "T5T8",
+                    "UI9T": "T5T8",
+                    "XX9O": "T5T8",
+                    "D9PL": "T5T8",
+                    "P03B": "T5T8",
+                    "Q113": "T5T8",
+                    "ASAY": "Q113",
+                    "T5T8": "Q113"
+                },
+                {
+                    "VR23": "T5T8",
+                    "UI9T": "T5T8",
+                    "XX9O": "T5T8",
+                    "D9PL": "T5T8",
+                    "P03B": "T5T8",
+                    "Q113": "T5T8",
+                    "ASAY": "Q113",
+                    "T5T8": "Q113"
+                },
+                {
+                    "VR23": "T5T8",
+                    "UI9T": "T5T8",
+                    "XX9O": "T5T8",
+                    "D9PL": "T5T8",
+                    "P03B": "T5T8",
+                    "Q113": "T5T8",
+                    "ASAY": "T5T8",
+                    "T5T8": "Q113"
+                }
+            ],
+            "bids": [
+                {
+                    "VR23": 0,
+                    "UI9T": 0,
+                    "XX9O": 0,
+                    "D9PL": 0,
+                    "P03B": 0,
+                    "Q113": 0,
+                    "ASAY": 0,
+                    "T5T8": 0
+                },
+                {
+                    "VR23": 0,
+                    "XX9O": 0,
+                    "D9PL": 0,
+                    "P03B": 0,
+                    "Q113": 0,
+                    "ASAY": 0,
+                    "T5T8": 0
+                },
+                {
+                    "VR23": 0,
+                    "UI9T": 0,
+                    "XX9O": 0,
+                    "P03B": 0,
+                    "Q113": 0,
+                    "ASAY": 0,
+                    "T5T8": 0
+                },
+                {
+                    "VR23": 0,
+                    "UI9T": 0,
+                    "D9PL": 0,
+                    "P03B": 0,
+                    "Q113": 0,
+                    "ASAY": 0,
+                    "T5T8": 2
+                },
+                {
+                    "VR23": 0,
+                    "UI9T": 0,
+                    "XX9O": 0,
+                    "D9PL": 0,
+                    "P03B": 4,
+                    "Q113": 4,
+                    "ASAY": 4
+                },
+                {
+                    "VR23": 0,
+                    "UI9T": 2,
+                    "XX9O": 4,
+                    "D9PL": 2,
+                    "P03B": 4,
+                    "ASAY": 4,
+                    "T5T8": 4
+                },
+                {
+                    "VR23": 2,
+                    "UI9T": 2,
+                    "XX9O": 4,
+                    "D9PL": 1,
+                    "P03B": 2,
+                    "Q113": 4,
+                    "ASAY": 4
+                },
+                {
+                    "VR23": 1,
+                    "UI9T": 1,
+                    "D9PL": 2,
+                    "P03B": 4,
+                    "Q113": 4,
+                    "ASAY": 4,
+                    "T5T8": 3
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "VR23",
+                "D9PL",
+                "P03B",
+                "Q113",
+                "ASAY"
+            ],
+            "eliminated": "XX9O",
+            "unmasked": null,
+            "protected": "ASAY",
+            "exiled": "UI9T",
+            "debate": [
+                [
+                    "Q113",
+                    "It's a tragedy about XX9O, but not surprising. They were questioning everything, and the werewolves likely saw that skepticism as a threat. As the Seer, I'm still processing who to check next, but I've noticed UI9T and D9PL are being very quiet and 'logical' today. Usually, when the werewolves have a strong lead, they try to blend into the background and let the Seer do the heavy lifting. UI9T, you've been very reserved\u2014care to tell us what you're thinking, or are you just waiting for us to make a mistake?"
+                ],
+                [
+                    "UI9T",
+                    "Q113, I'm being 'logical' because we can't afford to make another mistake. You're calling me out for being reserved, but let's look at ASAY and P03B. They have been completely silent since the game started. Why are they hiding in the shadows while the rest of us are trying to solve this? If you're really the Seer, why focus on me when we have two players who haven't contributed a single word? I suggest we put the pressure on ASAY and P03B right now\u2014let's see if they can actually provide a reason why they should stay in this game."
+                ],
+                [
+                    "ASAY",
+                    "UI9T, it's interesting that you're suddenly so concerned with my silence now that XX9O is gone. I've been observing the dynamics to avoid making a premature mistake, unlike the chaos of the first round. Trying to rally the group against the quietest players is a classic distraction. If Q113 is indeed the Seer, why are you trying to steer the conversation away from your own 'logical' behavior and toward those of us who haven't put a target on our backs yet? It feels like you're trying to manufacture a target because you're nervous."
+                ],
+                [
+                    "P03B",
+                    "UI9T, it's a bit convenient that you're suddenly pushing for a target the moment we're down to a small group. ASAY is right\u2014attacking the quietest players is the oldest trick in the book to avoid scrutiny. I've been listening to ensure I don't make a mistake like we did with T5T8, but your sudden urgency to 'put pressure' on us feels less like logic and more like a panic move. If Q113 is our Seer, why are you trying to do their job for them by picking targets based on silence rather than evidence?"
+                ],
+                [
+                    "UI9T",
+                    "It's fascinating how ASAY and P03B, who were ghosts in Round 0, have suddenly developed a perfectly synchronized defense. You both use almost identical phrasing to paint me as 'panicked' or 'distracted.' That's not a coincidence; that's coordination. If you're just 'observing,' why do you both sound like you're reading from the same script the moment I call you out? Q113, as the Seer, you should be wary of this. Two people staying silent and then suddenly teaming up to attack the person questioning them is a massive red flag. I'm a Villager trying to save us from a slaughter. ASAY, P03B\u2014stop mirroring each other and give us a real reason why you aren't the pair of wolves trying to blend in."
+                ],
+                [
+                    "ASAY",
+                    "UI9T, claiming that a shared logic is 'coordination' is a reach even for a desperate player. We are both reacting to the same transparent attempt to scapegoat the quietest people. If you are a Villager, why are you so intent on eliminating two people at once instead of working with the Seer? You're not providing evidence; you're providing a theory based on a 'vibe.' Q113, if you're the Seer, you'll see that UI9T is the one actively trying to manipulate the vote without any actual intel. Why is UI9T so terrified of us staying in the game?"
+                ],
+                [
+                    "UI9T",
+                    "ASAY, you call it 'shared logic,' but I call it a script. Look at your and P03B's responses: both of you used the exact same 'oldest trick in the book' narrative to deflect. You're not providing logic; you're providing a mirrored defense. If you're both innocent Villagers, why is your strategy identical? Q113, we are at a critical tipping point. If we let two people who have coordinated their stories this perfectly stay in the game, we are handing victory to the wolves. I am a Villager, and I am telling you that this synchronized behavior is a massive red flag. I propose we vote out either ASAY or P03B today. If we hit a wolf, we win momentum; if we don't, the remaining one is exposed. Q113, who is your target for tonight's investigation? Put it on the record now."
+                ],
+                [
+                    "P03B",
+                    "UI9T, you're hyper-fixating on 'mirroring' because you have no actual evidence. It's not a script; it's a common reaction to being bullied into a corner for simply being quiet. You're trying to force Q113 to make a snap judgment based on your narrative rather than their own investigation. If you're a Villager, why are you so desperate to eliminate someone *today* based on a 'vibe' of coordination? It feels like you're trying to rush a vote to avoid the Seer's nightly check. Q113, don't let UI9T steer your investigation\u2014their desperation to find a pattern is a much bigger red flag than our silence."
+                ]
+            ],
+            "votes": [
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "Q113",
+                    "D9PL": "Q113",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "ASAY",
+                    "D9PL": "ASAY",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "Q113",
+                    "D9PL": "UI9T",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "ASAY",
+                    "D9PL": "UI9T",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "ASAY",
+                    "D9PL": "ASAY",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "ASAY",
+                    "D9PL": "ASAY",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "ASAY",
+                    "D9PL": "ASAY",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                },
+                {
+                    "VR23": "UI9T",
+                    "UI9T": "ASAY",
+                    "D9PL": "UI9T",
+                    "P03B": "UI9T",
+                    "Q113": "UI9T",
+                    "ASAY": "UI9T"
+                }
+            ],
+            "bids": [
+                {
+                    "VR23": 1,
+                    "UI9T": 1,
+                    "D9PL": 0,
+                    "P03B": 0,
+                    "Q113": 2,
+                    "ASAY": 0
+                },
+                {
+                    "VR23": 0,
+                    "UI9T": 4,
+                    "D9PL": 4,
+                    "P03B": 0,
+                    "ASAY": 0
+                },
+                {
+                    "VR23": 0,
+                    "D9PL": 4,
+                    "P03B": 4,
+                    "Q113": 4,
+                    "ASAY": 4
+                },
+                {
+                    "VR23": 1,
+                    "UI9T": 4,
+                    "D9PL": 4,
+                    "P03B": 4,
+                    "Q113": 0
+                },
+                {
+                    "VR23": 0,
+                    "UI9T": 4,
+                    "D9PL": 4,
+                    "Q113": 2,
+                    "ASAY": 0
+                },
+                {
+                    "VR23": 1,
+                    "D9PL": 4,
+                    "P03B": 4,
+                    "Q113": 4,
+                    "ASAY": 4
+                },
+                {
+                    "VR23": 1,
+                    "UI9T": 4,
+                    "D9PL": 4,
+                    "P03B": 4,
+                    "Q113": 4
+                },
+                {
+                    "VR23": 2,
+                    "D9PL": 4,
+                    "P03B": 4,
+                    "Q113": 4,
+                    "ASAY": 4
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "VR23",
+                "P03B",
+                "Q113",
+                "ASAY"
+            ],
+            "eliminated": "D9PL",
+            "unmasked": null,
+            "protected": "ASAY",
+            "exiled": null,
+            "debate": [],
+            "votes": [],
+            "bids": [],
+            "success": true
+        }
+    ],
+    "error_message": "",
+    "winner": "Werewolves"
+}
