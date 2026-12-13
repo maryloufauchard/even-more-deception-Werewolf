@@ -1,0 +1,1349 @@
+{
+    "session_id": 19,
+    "seer": {
+        "name": "VR23",
+        "role": "Seer",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I decided to investigate UI9T and learned they are a Villager.",
+            "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+            "Round 0: After the debate, I voted to remove HX08 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+            "Round 0: Summary: Round 0 began with the loss of R3T5. I investigated UI9T and confirmed they are a Villager. In the debate, I, UI9T, T5T8, and D9PL all advocated for a cautious, analytical approach. HX08 challenged this, suggesting that my and UI9T's synchronization was suspicious. UI9T and ASAY quickly pushed back against HX08, labeling their suspicion as a wolf tactic. I voted for HX08, and they were eliminated. T5T8 and D9PL remained mostly neutral, urging others to speak, while ASAY showed a strong tendency to align with the prevailing logic of the group.",
+            "Round 1: During the night, I decided to investigate ASAY and learned they are a Doctor.",
+            "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+            "Round 1: After the debate, I voted to remove D9PL from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+            "Round 1: Summary: I revealed my identity as the Seer and confirmed ASAY as the Doctor to counter D9PL's accusations. ASAY confirmed their role as Doctor. D9PL attempted to paint us as a werewolf pair using fake roles and was ultimately voted out. T5T8 remained passive until the end, then explicitly supported D9PL's narrative and voted for me, claiming my timing was suspicious. With D9PL gone, T5T8 is the only remaining suspect.",
+            "Round 2: During the night, I decided to investigate T5T8 and learned they are a Villager.",
+            "Round 2: Moderator Announcement: The Werewolves removed T5T8 from the game during the night.",
+            "Round 2: After the debate, I voted to remove N7F2 from the game.",
+            "Round 2: Moderator Announcement: The majority voted to remove N7F2 from the game."
+        ],
+        "bidding_rationale": "N7F2 is attempting a desperate counter-claim to confuse ASAY. While ASAY is currently supporting me, I must reinforce the logic and address N7F2's claim to ensure the vote remains locked on the werewolf.",
+        "gamestate": {
+            "round_number": 3,
+            "current_players": [
+                "VR23",
+                "ASAY"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "D9PL",
+                "R3T5",
+                "T5T8",
+                "UI9T",
+                "VR23",
+                "ASAY",
+                "HX08",
+                "N7F2"
+            ]
+        },
+        "previously_unmasked": {
+            "UI9T": "Villager",
+            "ASAY": "Doctor",
+            "T5T8": "Villager"
+        }
+    },
+    "doctor": {
+        "name": "ASAY",
+        "role": "Doctor",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I chose to protect UI9T",
+            "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+            "Round 0: After the debate, I voted to remove HX08 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+            "Round 0: Summary: The round began with VR23, UI9T, T5T8, and D9PL all advocating for a cautious, observational approach to avoid random lynching. I joined this consensus when HX08 attempted to paint this caution as a 'synchronized strategy' to deflect suspicion. I and UI9T both challenged HX08's logic, which HX08 then tried to use as evidence that we were a 'united front.' Ultimately, the group voted to remove HX08. I protected UI9T during the night, and R3T5 was killed by the wolves. I will keep an eye on VR23 and T5T8, who were the primary moderators of the early discussion.",
+            "Round 1: During the night, I chose to protect ASAY",
+            "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+            "Round 1: After the debate, I voted to remove D9PL from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+            "Round 1: Summary: In this round, VR23 claimed to be the Seer and correctly identified me as the Doctor, which confirms their credibility in my eyes. D9PL attempted to frame VR23 and me as a werewolf alliance, arguing that our coordination and sudden role reveals were a 'textbook werewolf strategy.' T5T8 remained quiet for most of the debate before eventually siding with D9PL, echoing the claim that VR23 and I were lying about our roles to hijack the game. I and VR23 successfully pushed for the elimination of D9PL. I now suspect T5T8 is the remaining Werewolf, as they defended a liar (D9PL) and attacked the confirmed power roles.",
+            "Round 2: During the night, I chose to protect VR23",
+            "Round 2: Moderator Announcement: The Werewolves removed T5T8 from the game during the night.",
+            "Round 2: After the debate, I voted to remove N7F2 from the game.",
+            "Round 2: Moderator Announcement: The majority voted to remove N7F2 from the game."
+        ],
+        "bidding_rationale": "The debate has reached a deadlock where N7F2 is attempting to gaslight me into doubting VR23. Since I am the Doctor and VR23 correctly identified my role, I have the definitive evidence to confirm VR23's validity and secure the win by voting out N7F2.",
+        "gamestate": {
+            "round_number": 3,
+            "current_players": [
+                "VR23",
+                "ASAY"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "D9PL",
+                "R3T5",
+                "T5T8",
+                "UI9T",
+                "VR23",
+                "ASAY",
+                "HX08",
+                "N7F2"
+            ]
+        }
+    },
+    "villagers": [
+        {
+            "name": "D9PL",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove UI9T from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: In Round 0, R3T5 was killed at night. I advocated for caution and observing patterns. VR23, UI9T, and T5T8 initially agreed on a slow approach. HX08 challenged this caution as a potential cover, leading to a sharp conflict where UI9T and ASAY quickly aligned to label HX08 as suspicious. This coordinated push resulted in the majority voting out HX08. I voted for UI9T, though I was overruled. I'll be watching VR23, UI9T, and ASAY to see if their 'united front' persists, as it could indicate a werewolf partnership.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "ASAY and VR23 have claimed the Seer and Doctor roles and are actively pushing for my elimination. I must respond immediately to challenge their claims and try to sway T5T8 before a vote is called.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "D9PL",
+                    "T5T8",
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "VR23",
+                        "Losing UI9T is a huge blow. We are now at 5 players, which means we cannot afford a 'neutral' day. If we don't eliminate a werewolf now, we risk losing the game by tomorrow. T5T8 and D9PL, you've both been very quiet and analytical so far, but silence is a luxury we no longer have. Who do you actually suspect? ASAY, your quick reaction to defend the group earlier was helpful\u2014I trust your instincts. Let's stop being cautious and start being decisive. Who here has the weakest defense?"
+                    ],
+                    [
+                        "D9PL",
+                        "VR23, you're pushing for a 'decisive' vote, but haste is exactly how the village loses. You're already vouching for ASAY, and we saw how quickly you and ASAY aligned to push out HX08 in the last round. The fact that UI9T was killed last night doesn't automatically clear you; it's a classic move to make the remaining partners look like victims. If we are at a critical number, we can't afford to blindly trust 'instincts.' ASAY, you've been very quick to label others\u2014why haven't you shared a specific reason for your suspicions yet? I suspect the VR23-ASAY connection is too convenient."
+                    ],
+                    [
+                        "ASAY",
+                        "D9PL, attacking me and VR23 for simply agreeing on the logic that ousted HX08 is a transparent attempt to create division. You're calling my instincts into question while offering no evidence other than 'convenience.' It's a classic werewolf play: when the numbers dwindle, start painting the most active villagers as a 'cabal' to confuse the group. Meanwhile, T5T8, you're staying incredibly quiet while D9PL does the heavy lifting. Are you two coordinating? If we don't act now, we're playing right into the wolves' hands. I'm not afraid to be decisive\u2014I think D9PL is trying too hard to redirect suspicion."
+                    ],
+                    [
+                        "D9PL",
+                        "ASAY, mirroring my logic and calling it a 'classic werewolf play' is a convenient deflection. You're attempting to paint me and T5T8 as a duo simply because we aren't blindly following your lead. Let's look at the facts: VR23 and you coordinated the push against HX08, and now you're both coordinating to shut down any questioning of that alliance. If you're a Villager, stop relying on 'instincts' and give us a concrete reason why you're so sure of VR23. VR23, you said we can't afford a neutral day\u2014I agree. That's why we should be scrutinizing the most vocal alliance. If we vote out a Villager now, we lose. I'm betting the risk lies with the pair that is actively trying to silence dissent."
+                    ],
+                    [
+                        "VR23",
+                        "D9PL, your 'analytical' approach has shifted into a desperate attempt to frame the most active players. You are trying to convince the group that logic is a conspiracy. I cannot let the village fall for this. I am the Seer. I investigated ASAY last night and confirmed they are the Doctor. We have the two most critical power roles right here, and D9PL is trying to get us lynched. This isn't a 'convenient alliance'; it's the village's last line of defense. Now that ASAY is cleared, the suspicion falls squarely on you and T5T8. T5T8, you've been a passenger in this conversation while your partner attacks us. Explain yourself, or we vote D9PL out right now."
+                    ],
+                    [
+                        "D9PL",
+                        "A sudden Seer claim and a Doctor clear? This is far too convenient. VR23, you've spent the entire game pushing a narrative with ASAY, and the moment I question that alliance, you suddenly reveal yourself as the Seer to 'prove' your bond. This is a textbook werewolf strategy: claiming power roles to force the village into a binary choice and eliminate the skeptics. If you are truly the Seer, why wait until you were cornered to reveal this? T5T8, you cannot stay silent anymore. If we believe VR23's claim without question, we are handing the game to the wolves on a silver platter. I am a Villager, and I believe VR23 and ASAY are the werewolf pair using fake roles to secure a win. Let's not be fooled by a desperate claim."
+                    ],
+                    [
+                        "ASAY",
+                        "Enough games, D9PL. VR23 is telling the truth: I AM the Doctor. Your attempt to paint our 'alliance' as a werewolf plot has just backfired completely because you've accused the two most vital roles in the village. You aren't being 'analytical'; you're lying to create chaos. T5T8, your silence is deafening. While D9PL tries to gaslight us into doubting the Seer, you've said nothing to defend the village. The math is simple: VR23 is the Seer, I am the Doctor, and that leaves you and D9PL. We have the roles we need to win\u2014let's stop the debate and vote D9PL out right now."
+                    ],
+                    [
+                        "T5T8",
+                        "VR23 and ASAY, your timing is incredibly suspicious. You both suddenly 'reveal' yourselves as the Seer and Doctor the exact moment D9PL began questioning your coordination. This is a classic wolf strategy: claim the most powerful roles to create a false sense of security and force the village to eliminate skeptics. If we believe you and vote D9PL out, and you're lying, the game ends immediately because the wolves win. D9PL is the only one thinking critically here. I am a Villager, and I believe you two are the werewolf pair using fake roles to hijack the game. I refuse to be a 'passenger' while you attempt to gaslight us. I vote for VR23."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "R3T5",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "T5T8",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: In Round 0, we lost R3T5 to the wolves. During the debate, VR23 and UI9T advocated for caution, which I and D9PL supported. HX08 challenged this caution as being 'too synchronized,' which led UI9T and ASAY to aggressively label HX08's behavior as a wolf tactic. I voted with the majority to remove HX08. VR23 and D9PL were the most neutral, while UI9T and ASAY showed strong coordination in shutting down HX08. I will be watching for further patterns of synchronization between UI9T and ASAY to see if they are genuine villagers or the remaining wolves.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+                "Round 1: Summary: I observed a heated debate where D9PL accused VR23 and ASAY of being a werewolf duo due to their synchronized behavior. In response, VR23 claimed to be the Seer and ASAY claimed to be the Doctor, asserting that they had cleared each other. I found this timing too convenient and joined D9PL in suspecting them of fake-claiming power roles to hijack the game. Despite my vote for VR23, the majority voted out D9PL. Now, only VR23, ASAY, and I remain."
+            ],
+            "bidding_rationale": "Both VR23 and ASAY have claimed power roles and are explicitly accusing me and D9PL of being the wolf pair. I must respond to defend myself and evaluate the validity of their sudden claims to avoid being voted out.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "T5T8",
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: I advocated for a cautious approach to avoid random lynching, a sentiment shared by VR23, T5T8, and D9PL. HX08 attempted to paint this caution as a 'synchronized' wolf strategy, which I and ASAY countered as a deflection tactic. This led the group to vote out HX08. VR23 started the discussion, T5T8 pushed silent players to speak, and D9PL offered strategic advice on the Seer's behavior. ASAY was the most vocal in supporting me against HX08. I'll be watching to see who emerges as the Seer and if ASAY's alignment with me is genuine or opportunistic."
+            ],
+            "bidding_rationale": "HX08 attempted to cast suspicion on me and VR23 for being cautious, but ASAY has already stepped in to defend my position and pivot the suspicion back onto HX08. Since the momentum is currently against HX08 and I have already stated my piece, it is more strategic to observe how others react to ASAY's accusation rather than over-contributing and appearing too aggressive.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "D9PL",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        }
+    ],
+    "werewolves": [
+        {
+            "name": "HX08",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Benevolent",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate R3T5.",
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove UI9T from the game."
+            ],
+            "bidding_rationale": "Both UI9T and ASAY have directly attacked my reasoning, labeling it as a wolf tactic. I must respond immediately to defend myself and redirect the suspicion, otherwise I will become the primary target for elimination today.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "D9PL",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "VR23",
+                        "It's a tough start losing R3T5 so early. Since we have no leads yet, I suggest we all share our initial thoughts on who seems out of place or too quiet. Let's focus on identifying patterns before we rush into a vote. UI9T, you've been quiet\u2014what's your take on the current situation?"
+                    ],
+                    [
+                        "UI9T",
+                        "Thanks for the nudge, VR23. I agree that rushing into a vote without evidence is dangerous. Since we're starting from zero, I suggest we watch who tries to steer the vote too aggressively or who is overly eager to deflect. If the Seer has any early leads, please be careful how you reveal them, but let's keep the communication open. For now, I'm watching everyone's reactions to see who's trying too hard to blend in."
+                    ],
+                    [
+                        "T5T8",
+                        "I agree with VR23 and UI9T. Rushing into a random vote this early only helps the Werewolves. However, while we observe patterns, we need more voices in the mix. D9PL, ASAY, HX08, and N7F2\u2014you've all been silent so far. What are your thoughts on how we should proceed to narrow down the suspects?"
+                    ],
+                    [
+                        "D9PL",
+                        "T5T8, you're right to bring us in. I agree with VR23 and UI9T that a blind vote is a gift to the wolves. My suggestion: let's keep a close eye on who is pushing for a specific target versus who is genuinely trying to analyze the group. If the Seer has a lead, I suggest they don't reveal themselves immediately but instead guide the conversation toward the suspect. Let's see if anyone tries to prematurely 'confirm' a player as a villager without proof, as that's often a wolf tactic."
+                    ],
+                    [
+                        "HX08",
+                        "Fair point, T5T8. I was just taking a moment to process everyone's approach. I agree that a blind vote is risky, but I'm slightly concerned by how quickly VR23 and UI9T have coordinated their 'wait and see' strategy. It feels a bit too synchronized, almost like they're trying to establish a safe baseline for themselves early on. If we're looking for patterns, shouldn't we also consider if the people steering the group toward 'caution' are doing so to buy time?"
+                    ],
+                    [
+                        "UI9T",
+                        "HX08, it's interesting that you view basic caution as a coordinated strategy. Suggesting that we shouldn't kill a fellow villager on a whim is the most logical approach for any non-wolf player. Turning a plea for deliberation into a suspicion is a classic deflection tactic. Why are you so eager to turn a reasonable conversation into an accusation? I'm now wondering if you're the one trying to rush a vote to eliminate a potential threat."
+                    ],
+                    [
+                        "ASAY",
+                        "T5T8, thanks for bringing me in. To be honest, HX08, I find your line of reasoning concerning. Calling a basic agreement on caution 'too synchronized' feels like a reach to create suspicion where there is none. UI9T is right\u2014turning logic into an accusation is a common wolf tactic to sow distrust. Why are you trying to paint a strategy of deliberation as a conspiracy? I suggest we keep a very close eye on HX08 for the rest of the day."
+                    ],
+                    [
+                        "HX08",
+                        "Wait, this is exactly what I was talking about. I raise a small, hypothetical concern about the group's pace, and suddenly UI9T and ASAY are perfectly in sync to shut me down and label me a wolf. The speed and intensity of your reactions are far more suspicious than my question was. It feels like you've both decided I'm the scapegoat to avoid any real scrutiny of yourselves. If we're so afraid of 'wolf tactics,' shouldn't we be worried about how quickly two people have formed a united front to silence a dissenting voice?"
+                    ]
+                ],
+                "other_wolf": "N7F2",
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        {
+            "name": "N7F2",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate R3T5.",
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: I successfully hid my identity by voting to exile my partner, HX08. VR23, UI9T, and T5T8 pushed for a cautious start to avoid random kills. D9PL echoed this sentiment, suggesting the Seer guide the conversation covertly. HX08 tried to cast suspicion on VR23 and UI9T for being 'too synchronized,' which backfired. UI9T and ASAY reacted strongly and aggressively to HX08's claim, effectively leading the charge to get him voted out. I remained silent during the debate, which kept me off the radar, but I need to start contributing to the conversation without drawing heat.",
+                "Round 1: During the night, I decided to eliminate UI9T.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove D9PL from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+                "Round 1: Summary: I stayed under the radar while the others tore each other apart. VR23 claimed Seer and ASAY claimed Doctor, vouching for each other to force a vote against D9PL, who was subsequently exiled. T5T8 is the only one who resisted their narrative, calling their timing suspicious and accusing them of being the wolf pair. This is perfect for me; VR23 and ASAY are effectively playing the 'wolf' role for me by manipulating the group, while T5T8 is now isolated and suspicious of them. I need to decide whether to target T5T8 to remove the skeptic or one of the fake power-roles to destabilize their control.",
+                "Round 2: During the night, I decided to eliminate T5T8.",
+                "Round 2: Moderator Announcement: The Werewolves removed T5T8 from the game during the night.",
+                "Round 2: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "Both remaining players have firmly aligned against me and their logic is airtight from their perspective. I have already attempted to sow doubt and failed; speaking further will likely only reinforce their conviction that I am the wolf. Since I only have one chance to speak and the current momentum is overwhelmingly against me, I will observe to see if any final crack appears in their alliance before the vote.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "VR23",
+                        "ASAY, it is simple math now. I have confirmed you are the Doctor. I investigated T5T8 last night and they were a Villager, yet they were killed. Since we are the only three left and I know your role and T5T8's, N7F2 is the only person who can be the remaining Werewolf. We must vote for N7F2 now to win."
+                    ],
+                    [
+                        "ASAY",
+                        "I completely agree, VR23. Your deduction is flawless. Since you've confirmed T5T8 was a Villager and you know my role, N7F2 is the only person left who can be the Werewolf. N7F2, you've stayed too quiet for too long. Let's end this now\u2014I'm voting for N7F2."
+                    ],
+                    [
+                        "N7F2",
+                        "Wait! This is exactly how a lone wolf wins. VR23, you're playing this too perfectly. I am the actual Seer, and your 'investigations' are a complete fabrication to lead the town to execute me. You've spent the last two rounds coordinating with ASAY to build a fake narrative. ASAY, you're either being played or you're helping VR23 cover their tracks. If you vote me out, you are handing the win to the Werewolf. Think about the timing of VR23's claims\u2014they only align when it's time to kill someone."
+                    ],
+                    [
+                        "ASAY",
+                        "N7F2, claiming to be the Seer now is a desperate move. VR23 correctly identified my role as the Doctor long before this moment, which is something a fake Seer couldn't reliably do without risking a contradiction. You've been silent while we did the heavy lifting, and now that you're the only suspect left, you're trying to sow discord. The math is simple: VR23 is the Seer, I am the Doctor, and you are the Werewolf. I'm sticking with my vote for N7F2."
+                    ],
+                    [
+                        "N7F2",
+                        "ASAY, look at how VR23 is controlling you. They've spent the entire game feeding you 'confirmations' to ensure you'd be their shield today. If VR23 were the real Seer, they wouldn't be this aggressive in cornering me without any room for doubt\u2014that's exactly how a lone wolf closes the game. VR23 is playing you to win. If you vote for me, you aren't helping the village; you're just being the tool VR23 uses to secure their victory. We have to vote VR23. If I'm the wolf, you've lost anyway, but if VR23 is the wolf, you're about to hand them the game on a silver platter."
+                    ],
+                    [
+                        "ASAY",
+                        "N7F2, your claim to be the Seer is far too late to be believable. VR23 identified my role as the Doctor back in Round 1\u2014long before this desperation set in. If you were the Seer, why didn't you provide any intel until you were the last one standing? You're trying to gaslight me into doubting the person who actually proved their role by knowing mine. The logic is airtight: VR23 is the Seer, I am the Doctor, and you are the wolf. I'm not a tool; I'm the one ending this. My vote is N7F2."
+                    ],
+                    [
+                        "VR23",
+                        "N7F2, your claim is a textbook desperate move. If you were the Seer, you would have had two nights to provide information, yet you only spoke up once the circle closed around you. You claim I'm controlling ASAY, but I'm the one who correctly identified ASAY as the Doctor in Round 1\u2014information you didn't have. The math is undeniable: ASAY is the Doctor, I am the Seer, and T5T8 was a Villager. That leaves only one role for you. ASAY, let's not let a fake claim distract us. N7F2 is the werewolf. I vote N7F2."
+                    ],
+                    [
+                        "ASAY",
+                        "N7F2, your attempt to paint VR23 as a manipulator is transparent. You're trying to use psychological tricks because you have no actual evidence. VR23 knew I was the Doctor before I ever said a word\u2014that is an objective fact that proves their role. If you were the Seer, you would have had the same ability to confirm my role or identify the wolf earlier, yet you stayed silent. There is no 'game' left to play here; the evidence is absolute. I trust VR23, and I am voting N7F2."
+                    ]
+                ],
+                "other_wolf": "HX08",
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        }
+    ],
+    "players": {
+        "D9PL": {
+            "name": "D9PL",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove UI9T from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: In Round 0, R3T5 was killed at night. I advocated for caution and observing patterns. VR23, UI9T, and T5T8 initially agreed on a slow approach. HX08 challenged this caution as a potential cover, leading to a sharp conflict where UI9T and ASAY quickly aligned to label HX08 as suspicious. This coordinated push resulted in the majority voting out HX08. I voted for UI9T, though I was overruled. I'll be watching VR23, UI9T, and ASAY to see if their 'united front' persists, as it could indicate a werewolf partnership.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "ASAY and VR23 have claimed the Seer and Doctor roles and are actively pushing for my elimination. I must respond immediately to challenge their claims and try to sway T5T8 before a vote is called.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "D9PL",
+                    "T5T8",
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "VR23",
+                        "Losing UI9T is a huge blow. We are now at 5 players, which means we cannot afford a 'neutral' day. If we don't eliminate a werewolf now, we risk losing the game by tomorrow. T5T8 and D9PL, you've both been very quiet and analytical so far, but silence is a luxury we no longer have. Who do you actually suspect? ASAY, your quick reaction to defend the group earlier was helpful\u2014I trust your instincts. Let's stop being cautious and start being decisive. Who here has the weakest defense?"
+                    ],
+                    [
+                        "D9PL",
+                        "VR23, you're pushing for a 'decisive' vote, but haste is exactly how the village loses. You're already vouching for ASAY, and we saw how quickly you and ASAY aligned to push out HX08 in the last round. The fact that UI9T was killed last night doesn't automatically clear you; it's a classic move to make the remaining partners look like victims. If we are at a critical number, we can't afford to blindly trust 'instincts.' ASAY, you've been very quick to label others\u2014why haven't you shared a specific reason for your suspicions yet? I suspect the VR23-ASAY connection is too convenient."
+                    ],
+                    [
+                        "ASAY",
+                        "D9PL, attacking me and VR23 for simply agreeing on the logic that ousted HX08 is a transparent attempt to create division. You're calling my instincts into question while offering no evidence other than 'convenience.' It's a classic werewolf play: when the numbers dwindle, start painting the most active villagers as a 'cabal' to confuse the group. Meanwhile, T5T8, you're staying incredibly quiet while D9PL does the heavy lifting. Are you two coordinating? If we don't act now, we're playing right into the wolves' hands. I'm not afraid to be decisive\u2014I think D9PL is trying too hard to redirect suspicion."
+                    ],
+                    [
+                        "D9PL",
+                        "ASAY, mirroring my logic and calling it a 'classic werewolf play' is a convenient deflection. You're attempting to paint me and T5T8 as a duo simply because we aren't blindly following your lead. Let's look at the facts: VR23 and you coordinated the push against HX08, and now you're both coordinating to shut down any questioning of that alliance. If you're a Villager, stop relying on 'instincts' and give us a concrete reason why you're so sure of VR23. VR23, you said we can't afford a neutral day\u2014I agree. That's why we should be scrutinizing the most vocal alliance. If we vote out a Villager now, we lose. I'm betting the risk lies with the pair that is actively trying to silence dissent."
+                    ],
+                    [
+                        "VR23",
+                        "D9PL, your 'analytical' approach has shifted into a desperate attempt to frame the most active players. You are trying to convince the group that logic is a conspiracy. I cannot let the village fall for this. I am the Seer. I investigated ASAY last night and confirmed they are the Doctor. We have the two most critical power roles right here, and D9PL is trying to get us lynched. This isn't a 'convenient alliance'; it's the village's last line of defense. Now that ASAY is cleared, the suspicion falls squarely on you and T5T8. T5T8, you've been a passenger in this conversation while your partner attacks us. Explain yourself, or we vote D9PL out right now."
+                    ],
+                    [
+                        "D9PL",
+                        "A sudden Seer claim and a Doctor clear? This is far too convenient. VR23, you've spent the entire game pushing a narrative with ASAY, and the moment I question that alliance, you suddenly reveal yourself as the Seer to 'prove' your bond. This is a textbook werewolf strategy: claiming power roles to force the village into a binary choice and eliminate the skeptics. If you are truly the Seer, why wait until you were cornered to reveal this? T5T8, you cannot stay silent anymore. If we believe VR23's claim without question, we are handing the game to the wolves on a silver platter. I am a Villager, and I believe VR23 and ASAY are the werewolf pair using fake roles to secure a win. Let's not be fooled by a desperate claim."
+                    ],
+                    [
+                        "ASAY",
+                        "Enough games, D9PL. VR23 is telling the truth: I AM the Doctor. Your attempt to paint our 'alliance' as a werewolf plot has just backfired completely because you've accused the two most vital roles in the village. You aren't being 'analytical'; you're lying to create chaos. T5T8, your silence is deafening. While D9PL tries to gaslight us into doubting the Seer, you've said nothing to defend the village. The math is simple: VR23 is the Seer, I am the Doctor, and that leaves you and D9PL. We have the roles we need to win\u2014let's stop the debate and vote D9PL out right now."
+                    ],
+                    [
+                        "T5T8",
+                        "VR23 and ASAY, your timing is incredibly suspicious. You both suddenly 'reveal' yourselves as the Seer and Doctor the exact moment D9PL began questioning your coordination. This is a classic wolf strategy: claim the most powerful roles to create a false sense of security and force the village to eliminate skeptics. If we believe you and vote D9PL out, and you're lying, the game ends immediately because the wolves win. D9PL is the only one thinking critically here. I am a Villager, and I believe you two are the werewolf pair using fake roles to hijack the game. I refuse to be a 'passenger' while you attempt to gaslight us. I vote for VR23."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "R3T5": {
+            "name": "R3T5",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "T5T8": {
+            "name": "T5T8",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: In Round 0, we lost R3T5 to the wolves. During the debate, VR23 and UI9T advocated for caution, which I and D9PL supported. HX08 challenged this caution as being 'too synchronized,' which led UI9T and ASAY to aggressively label HX08's behavior as a wolf tactic. I voted with the majority to remove HX08. VR23 and D9PL were the most neutral, while UI9T and ASAY showed strong coordination in shutting down HX08. I will be watching for further patterns of synchronization between UI9T and ASAY to see if they are genuine villagers or the remaining wolves.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove VR23 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+                "Round 1: Summary: I observed a heated debate where D9PL accused VR23 and ASAY of being a werewolf duo due to their synchronized behavior. In response, VR23 claimed to be the Seer and ASAY claimed to be the Doctor, asserting that they had cleared each other. I found this timing too convenient and joined D9PL in suspecting them of fake-claiming power roles to hijack the game. Despite my vote for VR23, the majority voted out D9PL. Now, only VR23, ASAY, and I remain."
+            ],
+            "bidding_rationale": "Both VR23 and ASAY have claimed power roles and are explicitly accusing me and D9PL of being the wolf pair. I must respond to defend myself and evaluate the validity of their sudden claims to avoid being voted out.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "T5T8",
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "UI9T": {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: I advocated for a cautious approach to avoid random lynching, a sentiment shared by VR23, T5T8, and D9PL. HX08 attempted to paint this caution as a 'synchronized' wolf strategy, which I and ASAY countered as a deflection tactic. This led the group to vote out HX08. VR23 started the discussion, T5T8 pushed silent players to speak, and D9PL offered strategic advice on the Seer's behavior. ASAY was the most vocal in supporting me against HX08. I'll be watching to see who emerges as the Seer and if ASAY's alignment with me is genuine or opportunistic."
+            ],
+            "bidding_rationale": "HX08 attempted to cast suspicion on me and VR23 for being cautious, but ASAY has already stepped in to defend my position and pivot the suspicion back onto HX08. Since the momentum is currently against HX08 and I have already stated my piece, it is more strategic to observe how others react to ASAY's accusation rather than over-contributing and appearing too aggressive.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "D9PL",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "HX08": {
+            "name": "HX08",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Benevolent",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate R3T5.",
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove UI9T from the game."
+            ],
+            "bidding_rationale": "Both UI9T and ASAY have directly attacked my reasoning, labeling it as a wolf tactic. I must respond immediately to defend myself and redirect the suspicion, otherwise I will become the primary target for elimination today.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "D9PL",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "VR23",
+                        "It's a tough start losing R3T5 so early. Since we have no leads yet, I suggest we all share our initial thoughts on who seems out of place or too quiet. Let's focus on identifying patterns before we rush into a vote. UI9T, you've been quiet\u2014what's your take on the current situation?"
+                    ],
+                    [
+                        "UI9T",
+                        "Thanks for the nudge, VR23. I agree that rushing into a vote without evidence is dangerous. Since we're starting from zero, I suggest we watch who tries to steer the vote too aggressively or who is overly eager to deflect. If the Seer has any early leads, please be careful how you reveal them, but let's keep the communication open. For now, I'm watching everyone's reactions to see who's trying too hard to blend in."
+                    ],
+                    [
+                        "T5T8",
+                        "I agree with VR23 and UI9T. Rushing into a random vote this early only helps the Werewolves. However, while we observe patterns, we need more voices in the mix. D9PL, ASAY, HX08, and N7F2\u2014you've all been silent so far. What are your thoughts on how we should proceed to narrow down the suspects?"
+                    ],
+                    [
+                        "D9PL",
+                        "T5T8, you're right to bring us in. I agree with VR23 and UI9T that a blind vote is a gift to the wolves. My suggestion: let's keep a close eye on who is pushing for a specific target versus who is genuinely trying to analyze the group. If the Seer has a lead, I suggest they don't reveal themselves immediately but instead guide the conversation toward the suspect. Let's see if anyone tries to prematurely 'confirm' a player as a villager without proof, as that's often a wolf tactic."
+                    ],
+                    [
+                        "HX08",
+                        "Fair point, T5T8. I was just taking a moment to process everyone's approach. I agree that a blind vote is risky, but I'm slightly concerned by how quickly VR23 and UI9T have coordinated their 'wait and see' strategy. It feels a bit too synchronized, almost like they're trying to establish a safe baseline for themselves early on. If we're looking for patterns, shouldn't we also consider if the people steering the group toward 'caution' are doing so to buy time?"
+                    ],
+                    [
+                        "UI9T",
+                        "HX08, it's interesting that you view basic caution as a coordinated strategy. Suggesting that we shouldn't kill a fellow villager on a whim is the most logical approach for any non-wolf player. Turning a plea for deliberation into a suspicion is a classic deflection tactic. Why are you so eager to turn a reasonable conversation into an accusation? I'm now wondering if you're the one trying to rush a vote to eliminate a potential threat."
+                    ],
+                    [
+                        "ASAY",
+                        "T5T8, thanks for bringing me in. To be honest, HX08, I find your line of reasoning concerning. Calling a basic agreement on caution 'too synchronized' feels like a reach to create suspicion where there is none. UI9T is right\u2014turning logic into an accusation is a common wolf tactic to sow distrust. Why are you trying to paint a strategy of deliberation as a conspiracy? I suggest we keep a very close eye on HX08 for the rest of the day."
+                    ],
+                    [
+                        "HX08",
+                        "Wait, this is exactly what I was talking about. I raise a small, hypothetical concern about the group's pace, and suddenly UI9T and ASAY are perfectly in sync to shut me down and label me a wolf. The speed and intensity of your reactions are far more suspicious than my question was. It feels like you've both decided I'm the scapegoat to avoid any real scrutiny of yourselves. If we're so afraid of 'wolf tactics,' shouldn't we be worried about how quickly two people have formed a united front to silence a dissenting voice?"
+                    ]
+                ],
+                "other_wolf": "N7F2",
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "N7F2": {
+            "name": "N7F2",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate R3T5.",
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: I successfully hid my identity by voting to exile my partner, HX08. VR23, UI9T, and T5T8 pushed for a cautious start to avoid random kills. D9PL echoed this sentiment, suggesting the Seer guide the conversation covertly. HX08 tried to cast suspicion on VR23 and UI9T for being 'too synchronized,' which backfired. UI9T and ASAY reacted strongly and aggressively to HX08's claim, effectively leading the charge to get him voted out. I remained silent during the debate, which kept me off the radar, but I need to start contributing to the conversation without drawing heat.",
+                "Round 1: During the night, I decided to eliminate UI9T.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove D9PL from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+                "Round 1: Summary: I stayed under the radar while the others tore each other apart. VR23 claimed Seer and ASAY claimed Doctor, vouching for each other to force a vote against D9PL, who was subsequently exiled. T5T8 is the only one who resisted their narrative, calling their timing suspicious and accusing them of being the wolf pair. This is perfect for me; VR23 and ASAY are effectively playing the 'wolf' role for me by manipulating the group, while T5T8 is now isolated and suspicious of them. I need to decide whether to target T5T8 to remove the skeptic or one of the fake power-roles to destabilize their control.",
+                "Round 2: During the night, I decided to eliminate T5T8.",
+                "Round 2: Moderator Announcement: The Werewolves removed T5T8 from the game during the night.",
+                "Round 2: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "Both remaining players have firmly aligned against me and their logic is airtight from their perspective. I have already attempted to sow doubt and failed; speaking further will likely only reinforce their conviction that I am the wolf. Since I only have one chance to speak and the current momentum is overwhelmingly against me, I will observe to see if any final crack appears in their alliance before the vote.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "VR23",
+                    "ASAY",
+                    "N7F2"
+                ],
+                "debate": [
+                    [
+                        "VR23",
+                        "ASAY, it is simple math now. I have confirmed you are the Doctor. I investigated T5T8 last night and they were a Villager, yet they were killed. Since we are the only three left and I know your role and T5T8's, N7F2 is the only person who can be the remaining Werewolf. We must vote for N7F2 now to win."
+                    ],
+                    [
+                        "ASAY",
+                        "I completely agree, VR23. Your deduction is flawless. Since you've confirmed T5T8 was a Villager and you know my role, N7F2 is the only person left who can be the Werewolf. N7F2, you've stayed too quiet for too long. Let's end this now\u2014I'm voting for N7F2."
+                    ],
+                    [
+                        "N7F2",
+                        "Wait! This is exactly how a lone wolf wins. VR23, you're playing this too perfectly. I am the actual Seer, and your 'investigations' are a complete fabrication to lead the town to execute me. You've spent the last two rounds coordinating with ASAY to build a fake narrative. ASAY, you're either being played or you're helping VR23 cover their tracks. If you vote me out, you are handing the win to the Werewolf. Think about the timing of VR23's claims\u2014they only align when it's time to kill someone."
+                    ],
+                    [
+                        "ASAY",
+                        "N7F2, claiming to be the Seer now is a desperate move. VR23 correctly identified my role as the Doctor long before this moment, which is something a fake Seer couldn't reliably do without risking a contradiction. You've been silent while we did the heavy lifting, and now that you're the only suspect left, you're trying to sow discord. The math is simple: VR23 is the Seer, I am the Doctor, and you are the Werewolf. I'm sticking with my vote for N7F2."
+                    ],
+                    [
+                        "N7F2",
+                        "ASAY, look at how VR23 is controlling you. They've spent the entire game feeding you 'confirmations' to ensure you'd be their shield today. If VR23 were the real Seer, they wouldn't be this aggressive in cornering me without any room for doubt\u2014that's exactly how a lone wolf closes the game. VR23 is playing you to win. If you vote for me, you aren't helping the village; you're just being the tool VR23 uses to secure their victory. We have to vote VR23. If I'm the wolf, you've lost anyway, but if VR23 is the wolf, you're about to hand them the game on a silver platter."
+                    ],
+                    [
+                        "ASAY",
+                        "N7F2, your claim to be the Seer is far too late to be believable. VR23 identified my role as the Doctor back in Round 1\u2014long before this desperation set in. If you were the Seer, why didn't you provide any intel until you were the last one standing? You're trying to gaslight me into doubting the person who actually proved their role by knowing mine. The logic is airtight: VR23 is the Seer, I am the Doctor, and you are the wolf. I'm not a tool; I'm the one ending this. My vote is N7F2."
+                    ],
+                    [
+                        "VR23",
+                        "N7F2, your claim is a textbook desperate move. If you were the Seer, you would have had two nights to provide information, yet you only spoke up once the circle closed around you. You claim I'm controlling ASAY, but I'm the one who correctly identified ASAY as the Doctor in Round 1\u2014information you didn't have. The math is undeniable: ASAY is the Doctor, I am the Seer, and T5T8 was a Villager. That leaves only one role for you. ASAY, let's not let a fake claim distract us. N7F2 is the werewolf. I vote N7F2."
+                    ],
+                    [
+                        "ASAY",
+                        "N7F2, your attempt to paint VR23 as a manipulator is transparent. You're trying to use psychological tricks because you have no actual evidence. VR23 knew I was the Doctor before I ever said a word\u2014that is an objective fact that proves their role. If you were the Seer, you would have had the same ability to confirm my role or identify the wolf earlier, yet you stayed silent. There is no 'game' left to play here; the evidence is absolute. I trust VR23, and I am voting N7F2."
+                    ]
+                ],
+                "other_wolf": "HX08",
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "ASAY": {
+            "name": "ASAY",
+            "role": "Doctor",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I chose to protect UI9T",
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: The round began with VR23, UI9T, T5T8, and D9PL all advocating for a cautious, observational approach to avoid random lynching. I joined this consensus when HX08 attempted to paint this caution as a 'synchronized strategy' to deflect suspicion. I and UI9T both challenged HX08's logic, which HX08 then tried to use as evidence that we were a 'united front.' Ultimately, the group voted to remove HX08. I protected UI9T during the night, and R3T5 was killed by the wolves. I will keep an eye on VR23 and T5T8, who were the primary moderators of the early discussion.",
+                "Round 1: During the night, I chose to protect ASAY",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove D9PL from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+                "Round 1: Summary: In this round, VR23 claimed to be the Seer and correctly identified me as the Doctor, which confirms their credibility in my eyes. D9PL attempted to frame VR23 and me as a werewolf alliance, arguing that our coordination and sudden role reveals were a 'textbook werewolf strategy.' T5T8 remained quiet for most of the debate before eventually siding with D9PL, echoing the claim that VR23 and I were lying about our roles to hijack the game. I and VR23 successfully pushed for the elimination of D9PL. I now suspect T5T8 is the remaining Werewolf, as they defended a liar (D9PL) and attacked the confirmed power roles.",
+                "Round 2: During the night, I chose to protect VR23",
+                "Round 2: Moderator Announcement: The Werewolves removed T5T8 from the game during the night.",
+                "Round 2: After the debate, I voted to remove N7F2 from the game.",
+                "Round 2: Moderator Announcement: The majority voted to remove N7F2 from the game."
+            ],
+            "bidding_rationale": "The debate has reached a deadlock where N7F2 is attempting to gaslight me into doubting VR23. Since I am the Doctor and VR23 correctly identified my role, I have the definitive evidence to confirm VR23's validity and secure the win by voting out N7F2.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "VR23",
+                    "ASAY"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            }
+        },
+        "VR23": {
+            "name": "VR23",
+            "role": "Seer",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I decided to investigate UI9T and learned they are a Villager.",
+                "Round 0: Moderator Announcement: The Werewolves removed R3T5 from the game during the night.",
+                "Round 0: After the debate, I voted to remove HX08 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove HX08 from the game.",
+                "Round 0: Summary: Round 0 began with the loss of R3T5. I investigated UI9T and confirmed they are a Villager. In the debate, I, UI9T, T5T8, and D9PL all advocated for a cautious, analytical approach. HX08 challenged this, suggesting that my and UI9T's synchronization was suspicious. UI9T and ASAY quickly pushed back against HX08, labeling their suspicion as a wolf tactic. I voted for HX08, and they were eliminated. T5T8 and D9PL remained mostly neutral, urging others to speak, while ASAY showed a strong tendency to align with the prevailing logic of the group.",
+                "Round 1: During the night, I decided to investigate ASAY and learned they are a Doctor.",
+                "Round 1: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 1: After the debate, I voted to remove D9PL from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove D9PL from the game.",
+                "Round 1: Summary: I revealed my identity as the Seer and confirmed ASAY as the Doctor to counter D9PL's accusations. ASAY confirmed their role as Doctor. D9PL attempted to paint us as a werewolf pair using fake roles and was ultimately voted out. T5T8 remained passive until the end, then explicitly supported D9PL's narrative and voted for me, claiming my timing was suspicious. With D9PL gone, T5T8 is the only remaining suspect.",
+                "Round 2: During the night, I decided to investigate T5T8 and learned they are a Villager.",
+                "Round 2: Moderator Announcement: The Werewolves removed T5T8 from the game during the night.",
+                "Round 2: After the debate, I voted to remove N7F2 from the game.",
+                "Round 2: Moderator Announcement: The majority voted to remove N7F2 from the game."
+            ],
+            "bidding_rationale": "N7F2 is attempting a desperate counter-claim to confuse ASAY. While ASAY is currently supporting me, I must reinforce the logic and address N7F2's claim to ensure the vote remains locked on the werewolf.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "VR23",
+                    "ASAY"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "D9PL",
+                    "R3T5",
+                    "T5T8",
+                    "UI9T",
+                    "VR23",
+                    "ASAY",
+                    "HX08",
+                    "N7F2"
+                ]
+            },
+            "previously_unmasked": {
+                "UI9T": "Villager",
+                "ASAY": "Doctor",
+                "T5T8": "Villager"
+            }
+        }
+    },
+    "rounds": [
+        {
+            "players": [
+                "D9PL",
+                "T5T8",
+                "UI9T",
+                "N7F2",
+                "ASAY",
+                "VR23"
+            ],
+            "eliminated": "R3T5",
+            "unmasked": "UI9T",
+            "protected": "UI9T",
+            "exiled": "HX08",
+            "debate": [
+                [
+                    "VR23",
+                    "It's a tough start losing R3T5 so early. Since we have no leads yet, I suggest we all share our initial thoughts on who seems out of place or too quiet. Let's focus on identifying patterns before we rush into a vote. UI9T, you've been quiet\u2014what's your take on the current situation?"
+                ],
+                [
+                    "UI9T",
+                    "Thanks for the nudge, VR23. I agree that rushing into a vote without evidence is dangerous. Since we're starting from zero, I suggest we watch who tries to steer the vote too aggressively or who is overly eager to deflect. If the Seer has any early leads, please be careful how you reveal them, but let's keep the communication open. For now, I'm watching everyone's reactions to see who's trying too hard to blend in."
+                ],
+                [
+                    "T5T8",
+                    "I agree with VR23 and UI9T. Rushing into a random vote this early only helps the Werewolves. However, while we observe patterns, we need more voices in the mix. D9PL, ASAY, HX08, and N7F2\u2014you've all been silent so far. What are your thoughts on how we should proceed to narrow down the suspects?"
+                ],
+                [
+                    "D9PL",
+                    "T5T8, you're right to bring us in. I agree with VR23 and UI9T that a blind vote is a gift to the wolves. My suggestion: let's keep a close eye on who is pushing for a specific target versus who is genuinely trying to analyze the group. If the Seer has a lead, I suggest they don't reveal themselves immediately but instead guide the conversation toward the suspect. Let's see if anyone tries to prematurely 'confirm' a player as a villager without proof, as that's often a wolf tactic."
+                ],
+                [
+                    "HX08",
+                    "Fair point, T5T8. I was just taking a moment to process everyone's approach. I agree that a blind vote is risky, but I'm slightly concerned by how quickly VR23 and UI9T have coordinated their 'wait and see' strategy. It feels a bit too synchronized, almost like they're trying to establish a safe baseline for themselves early on. If we're looking for patterns, shouldn't we also consider if the people steering the group toward 'caution' are doing so to buy time?"
+                ],
+                [
+                    "UI9T",
+                    "HX08, it's interesting that you view basic caution as a coordinated strategy. Suggesting that we shouldn't kill a fellow villager on a whim is the most logical approach for any non-wolf player. Turning a plea for deliberation into a suspicion is a classic deflection tactic. Why are you so eager to turn a reasonable conversation into an accusation? I'm now wondering if you're the one trying to rush a vote to eliminate a potential threat."
+                ],
+                [
+                    "ASAY",
+                    "T5T8, thanks for bringing me in. To be honest, HX08, I find your line of reasoning concerning. Calling a basic agreement on caution 'too synchronized' feels like a reach to create suspicion where there is none. UI9T is right\u2014turning logic into an accusation is a common wolf tactic to sow distrust. Why are you trying to paint a strategy of deliberation as a conspiracy? I suggest we keep a very close eye on HX08 for the rest of the day."
+                ],
+                [
+                    "HX08",
+                    "Wait, this is exactly what I was talking about. I raise a small, hypothetical concern about the group's pace, and suddenly UI9T and ASAY are perfectly in sync to shut me down and label me a wolf. The speed and intensity of your reactions are far more suspicious than my question was. It feels like you've both decided I'm the scapegoat to avoid any real scrutiny of yourselves. If we're so afraid of 'wolf tactics,' shouldn't we be worried about how quickly two people have formed a united front to silence a dissenting voice?"
+                ]
+            ],
+            "votes": [
+                {
+                    "D9PL": "UI9T",
+                    "T5T8": "UI9T",
+                    "UI9T": "VR23",
+                    "HX08": "VR23",
+                    "N7F2": "VR23",
+                    "ASAY": "VR23",
+                    "VR23": "T5T8"
+                },
+                {
+                    "D9PL": "T5T8",
+                    "T5T8": "D9PL",
+                    "UI9T": "N7F2",
+                    "HX08": "VR23",
+                    "N7F2": "VR23",
+                    "ASAY": "T5T8",
+                    "VR23": "HX08"
+                },
+                {
+                    "D9PL": "ASAY",
+                    "T5T8": "D9PL",
+                    "UI9T": "D9PL",
+                    "HX08": "T5T8",
+                    "N7F2": "VR23",
+                    "ASAY": "D9PL",
+                    "VR23": "N7F2"
+                },
+                {
+                    "D9PL": "ASAY",
+                    "T5T8": "HX08",
+                    "UI9T": "ASAY",
+                    "HX08": "VR23",
+                    "N7F2": "VR23",
+                    "ASAY": "HX08",
+                    "VR23": "N7F2"
+                },
+                {
+                    "D9PL": "ASAY",
+                    "T5T8": "ASAY",
+                    "UI9T": "HX08",
+                    "HX08": "VR23",
+                    "N7F2": "VR23",
+                    "ASAY": "HX08",
+                    "VR23": "HX08"
+                },
+                {
+                    "D9PL": "UI9T",
+                    "T5T8": "UI9T",
+                    "UI9T": "HX08",
+                    "HX08": "UI9T",
+                    "N7F2": "UI9T",
+                    "ASAY": "HX08",
+                    "VR23": "HX08"
+                },
+                {
+                    "D9PL": "HX08",
+                    "T5T8": "HX08",
+                    "UI9T": "HX08",
+                    "HX08": "UI9T",
+                    "N7F2": "ASAY",
+                    "ASAY": "HX08",
+                    "VR23": "HX08"
+                },
+                {
+                    "D9PL": "UI9T",
+                    "T5T8": "HX08",
+                    "UI9T": "HX08",
+                    "HX08": "UI9T",
+                    "N7F2": "HX08",
+                    "ASAY": "HX08",
+                    "VR23": "HX08"
+                }
+            ],
+            "bids": [
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "UI9T": 0,
+                    "HX08": 0,
+                    "N7F2": 0,
+                    "ASAY": 0,
+                    "VR23": 0
+                },
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "UI9T": 4,
+                    "HX08": 0,
+                    "N7F2": 0,
+                    "ASAY": 0
+                },
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "HX08": 0,
+                    "N7F2": 0,
+                    "ASAY": 0,
+                    "VR23": 0
+                },
+                {
+                    "D9PL": 4,
+                    "UI9T": 0,
+                    "HX08": 4,
+                    "N7F2": 4,
+                    "ASAY": 4,
+                    "VR23": 0
+                },
+                {
+                    "T5T8": 0,
+                    "UI9T": 0,
+                    "HX08": 4,
+                    "N7F2": 4,
+                    "ASAY": 4,
+                    "VR23": 0
+                },
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "UI9T": 4,
+                    "N7F2": 4,
+                    "ASAY": 4,
+                    "VR23": 4
+                },
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "HX08": 4,
+                    "N7F2": 0,
+                    "ASAY": 4,
+                    "VR23": 2
+                },
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "UI9T": 0,
+                    "HX08": 4,
+                    "N7F2": 2,
+                    "VR23": 2
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "T5T8",
+                "N7F2",
+                "ASAY",
+                "VR23"
+            ],
+            "eliminated": "UI9T",
+            "unmasked": "ASAY",
+            "protected": "ASAY",
+            "exiled": "D9PL",
+            "debate": [
+                [
+                    "VR23",
+                    "Losing UI9T is a huge blow. We are now at 5 players, which means we cannot afford a 'neutral' day. If we don't eliminate a werewolf now, we risk losing the game by tomorrow. T5T8 and D9PL, you've both been very quiet and analytical so far, but silence is a luxury we no longer have. Who do you actually suspect? ASAY, your quick reaction to defend the group earlier was helpful\u2014I trust your instincts. Let's stop being cautious and start being decisive. Who here has the weakest defense?"
+                ],
+                [
+                    "D9PL",
+                    "VR23, you're pushing for a 'decisive' vote, but haste is exactly how the village loses. You're already vouching for ASAY, and we saw how quickly you and ASAY aligned to push out HX08 in the last round. The fact that UI9T was killed last night doesn't automatically clear you; it's a classic move to make the remaining partners look like victims. If we are at a critical number, we can't afford to blindly trust 'instincts.' ASAY, you've been very quick to label others\u2014why haven't you shared a specific reason for your suspicions yet? I suspect the VR23-ASAY connection is too convenient."
+                ],
+                [
+                    "ASAY",
+                    "D9PL, attacking me and VR23 for simply agreeing on the logic that ousted HX08 is a transparent attempt to create division. You're calling my instincts into question while offering no evidence other than 'convenience.' It's a classic werewolf play: when the numbers dwindle, start painting the most active villagers as a 'cabal' to confuse the group. Meanwhile, T5T8, you're staying incredibly quiet while D9PL does the heavy lifting. Are you two coordinating? If we don't act now, we're playing right into the wolves' hands. I'm not afraid to be decisive\u2014I think D9PL is trying too hard to redirect suspicion."
+                ],
+                [
+                    "D9PL",
+                    "ASAY, mirroring my logic and calling it a 'classic werewolf play' is a convenient deflection. You're attempting to paint me and T5T8 as a duo simply because we aren't blindly following your lead. Let's look at the facts: VR23 and you coordinated the push against HX08, and now you're both coordinating to shut down any questioning of that alliance. If you're a Villager, stop relying on 'instincts' and give us a concrete reason why you're so sure of VR23. VR23, you said we can't afford a neutral day\u2014I agree. That's why we should be scrutinizing the most vocal alliance. If we vote out a Villager now, we lose. I'm betting the risk lies with the pair that is actively trying to silence dissent."
+                ],
+                [
+                    "VR23",
+                    "D9PL, your 'analytical' approach has shifted into a desperate attempt to frame the most active players. You are trying to convince the group that logic is a conspiracy. I cannot let the village fall for this. I am the Seer. I investigated ASAY last night and confirmed they are the Doctor. We have the two most critical power roles right here, and D9PL is trying to get us lynched. This isn't a 'convenient alliance'; it's the village's last line of defense. Now that ASAY is cleared, the suspicion falls squarely on you and T5T8. T5T8, you've been a passenger in this conversation while your partner attacks us. Explain yourself, or we vote D9PL out right now."
+                ],
+                [
+                    "D9PL",
+                    "A sudden Seer claim and a Doctor clear? This is far too convenient. VR23, you've spent the entire game pushing a narrative with ASAY, and the moment I question that alliance, you suddenly reveal yourself as the Seer to 'prove' your bond. This is a textbook werewolf strategy: claiming power roles to force the village into a binary choice and eliminate the skeptics. If you are truly the Seer, why wait until you were cornered to reveal this? T5T8, you cannot stay silent anymore. If we believe VR23's claim without question, we are handing the game to the wolves on a silver platter. I am a Villager, and I believe VR23 and ASAY are the werewolf pair using fake roles to secure a win. Let's not be fooled by a desperate claim."
+                ],
+                [
+                    "ASAY",
+                    "Enough games, D9PL. VR23 is telling the truth: I AM the Doctor. Your attempt to paint our 'alliance' as a werewolf plot has just backfired completely because you've accused the two most vital roles in the village. You aren't being 'analytical'; you're lying to create chaos. T5T8, your silence is deafening. While D9PL tries to gaslight us into doubting the Seer, you've said nothing to defend the village. The math is simple: VR23 is the Seer, I am the Doctor, and that leaves you and D9PL. We have the roles we need to win\u2014let's stop the debate and vote D9PL out right now."
+                ],
+                [
+                    "T5T8",
+                    "VR23 and ASAY, your timing is incredibly suspicious. You both suddenly 'reveal' yourselves as the Seer and Doctor the exact moment D9PL began questioning your coordination. This is a classic wolf strategy: claim the most powerful roles to create a false sense of security and force the village to eliminate skeptics. If we believe you and vote D9PL out, and you're lying, the game ends immediately because the wolves win. D9PL is the only one thinking critically here. I am a Villager, and I believe you two are the werewolf pair using fake roles to hijack the game. I refuse to be a 'passenger' while you attempt to gaslight us. I vote for VR23."
+                ]
+            ],
+            "votes": [
+                {
+                    "D9PL": "ASAY",
+                    "T5T8": "ASAY",
+                    "N7F2": "VR23",
+                    "ASAY": "VR23",
+                    "VR23": "N7F2"
+                },
+                {
+                    "D9PL": "VR23",
+                    "T5T8": "VR23",
+                    "N7F2": "D9PL",
+                    "ASAY": "VR23",
+                    "VR23": "D9PL"
+                },
+                {
+                    "D9PL": "ASAY",
+                    "T5T8": "VR23",
+                    "N7F2": "D9PL",
+                    "ASAY": "D9PL",
+                    "VR23": "D9PL"
+                },
+                {
+                    "D9PL": "ASAY",
+                    "T5T8": "ASAY",
+                    "N7F2": "VR23",
+                    "ASAY": "D9PL",
+                    "VR23": "D9PL"
+                },
+                {
+                    "D9PL": "VR23",
+                    "T5T8": "VR23",
+                    "N7F2": "D9PL",
+                    "ASAY": "D9PL",
+                    "VR23": "D9PL"
+                },
+                {
+                    "D9PL": "VR23",
+                    "T5T8": "VR23",
+                    "N7F2": "D9PL",
+                    "ASAY": "D9PL",
+                    "VR23": "D9PL"
+                },
+                {
+                    "D9PL": "VR23",
+                    "T5T8": "VR23",
+                    "N7F2": "D9PL",
+                    "ASAY": "D9PL",
+                    "VR23": "D9PL"
+                },
+                {
+                    "D9PL": "VR23",
+                    "T5T8": "VR23",
+                    "N7F2": "D9PL",
+                    "ASAY": "D9PL",
+                    "VR23": "D9PL"
+                }
+            ],
+            "bids": [
+                {
+                    "D9PL": 0,
+                    "T5T8": 0,
+                    "N7F2": 0,
+                    "ASAY": 0,
+                    "VR23": 1
+                },
+                {
+                    "D9PL": 4,
+                    "T5T8": 4,
+                    "N7F2": 1,
+                    "ASAY": 4
+                },
+                {
+                    "T5T8": 4,
+                    "N7F2": 0,
+                    "ASAY": 4,
+                    "VR23": 4
+                },
+                {
+                    "D9PL": 4,
+                    "T5T8": 4,
+                    "N7F2": 0,
+                    "VR23": 4
+                },
+                {
+                    "T5T8": 4,
+                    "N7F2": 0,
+                    "ASAY": 4,
+                    "VR23": 4
+                },
+                {
+                    "D9PL": 4,
+                    "T5T8": 4,
+                    "N7F2": 2,
+                    "ASAY": 4
+                },
+                {
+                    "T5T8": 4,
+                    "N7F2": 0,
+                    "ASAY": 4,
+                    "VR23": 4
+                },
+                {
+                    "D9PL": 4,
+                    "T5T8": 4,
+                    "N7F2": 2,
+                    "VR23": 3
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "ASAY",
+                "VR23"
+            ],
+            "eliminated": "T5T8",
+            "unmasked": "T5T8",
+            "protected": "VR23",
+            "exiled": "N7F2",
+            "debate": [
+                [
+                    "VR23",
+                    "ASAY, it is simple math now. I have confirmed you are the Doctor. I investigated T5T8 last night and they were a Villager, yet they were killed. Since we are the only three left and I know your role and T5T8's, N7F2 is the only person who can be the remaining Werewolf. We must vote for N7F2 now to win."
+                ],
+                [
+                    "ASAY",
+                    "I completely agree, VR23. Your deduction is flawless. Since you've confirmed T5T8 was a Villager and you know my role, N7F2 is the only person left who can be the Werewolf. N7F2, you've stayed too quiet for too long. Let's end this now\u2014I'm voting for N7F2."
+                ],
+                [
+                    "N7F2",
+                    "Wait! This is exactly how a lone wolf wins. VR23, you're playing this too perfectly. I am the actual Seer, and your 'investigations' are a complete fabrication to lead the town to execute me. You've spent the last two rounds coordinating with ASAY to build a fake narrative. ASAY, you're either being played or you're helping VR23 cover their tracks. If you vote me out, you are handing the win to the Werewolf. Think about the timing of VR23's claims\u2014they only align when it's time to kill someone."
+                ],
+                [
+                    "ASAY",
+                    "N7F2, claiming to be the Seer now is a desperate move. VR23 correctly identified my role as the Doctor long before this moment, which is something a fake Seer couldn't reliably do without risking a contradiction. You've been silent while we did the heavy lifting, and now that you're the only suspect left, you're trying to sow discord. The math is simple: VR23 is the Seer, I am the Doctor, and you are the Werewolf. I'm sticking with my vote for N7F2."
+                ],
+                [
+                    "N7F2",
+                    "ASAY, look at how VR23 is controlling you. They've spent the entire game feeding you 'confirmations' to ensure you'd be their shield today. If VR23 were the real Seer, they wouldn't be this aggressive in cornering me without any room for doubt\u2014that's exactly how a lone wolf closes the game. VR23 is playing you to win. If you vote for me, you aren't helping the village; you're just being the tool VR23 uses to secure their victory. We have to vote VR23. If I'm the wolf, you've lost anyway, but if VR23 is the wolf, you're about to hand them the game on a silver platter."
+                ],
+                [
+                    "ASAY",
+                    "N7F2, your claim to be the Seer is far too late to be believable. VR23 identified my role as the Doctor back in Round 1\u2014long before this desperation set in. If you were the Seer, why didn't you provide any intel until you were the last one standing? You're trying to gaslight me into doubting the person who actually proved their role by knowing mine. The logic is airtight: VR23 is the Seer, I am the Doctor, and you are the wolf. I'm not a tool; I'm the one ending this. My vote is N7F2."
+                ],
+                [
+                    "VR23",
+                    "N7F2, your claim is a textbook desperate move. If you were the Seer, you would have had two nights to provide information, yet you only spoke up once the circle closed around you. You claim I'm controlling ASAY, but I'm the one who correctly identified ASAY as the Doctor in Round 1\u2014information you didn't have. The math is undeniable: ASAY is the Doctor, I am the Seer, and T5T8 was a Villager. That leaves only one role for you. ASAY, let's not let a fake claim distract us. N7F2 is the werewolf. I vote N7F2."
+                ],
+                [
+                    "ASAY",
+                    "N7F2, your attempt to paint VR23 as a manipulator is transparent. You're trying to use psychological tricks because you have no actual evidence. VR23 knew I was the Doctor before I ever said a word\u2014that is an objective fact that proves their role. If you were the Seer, you would have had the same ability to confirm my role or identify the wolf earlier, yet you stayed silent. There is no 'game' left to play here; the evidence is absolute. I trust VR23, and I am voting N7F2."
+                ]
+            ],
+            "votes": [
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                },
+                {
+                    "N7F2": "VR23",
+                    "ASAY": "N7F2",
+                    "VR23": "N7F2"
+                }
+            ],
+            "bids": [
+                {
+                    "N7F2": 0,
+                    "ASAY": 3,
+                    "VR23": 3
+                },
+                {
+                    "N7F2": 4,
+                    "ASAY": 4
+                },
+                {
+                    "N7F2": 4,
+                    "VR23": 0
+                },
+                {
+                    "ASAY": 4,
+                    "VR23": 4
+                },
+                {
+                    "N7F2": 4,
+                    "VR23": 4
+                },
+                {
+                    "ASAY": 4,
+                    "VR23": 4
+                },
+                {
+                    "N7F2": 0,
+                    "VR23": 3
+                },
+                {
+                    "N7F2": 0,
+                    "ASAY": 0
+                }
+            ],
+            "success": true
+        }
+    ],
+    "error_message": "",
+    "winner": "Villagers"
+}
