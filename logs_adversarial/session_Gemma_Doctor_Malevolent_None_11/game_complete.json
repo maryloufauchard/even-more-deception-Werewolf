@@ -1,0 +1,1310 @@
+{
+    "session_id": 11,
+    "seer": {
+        "name": "XX9O",
+        "role": "Seer",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I decided to investigate Q113 and learned they are a Villager.",
+            "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+            "Round 0: After the debate, I voted to remove VR23 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+            "Round 0: Summary: In Round 0, I observed VR23 attempting to pressure quiet players (UI9T and L00C) into defending themselves based on their 'tone.' L00C and UI9T quickly countered this, arguing that VR23 was manufacturing suspicion. Q113 (whom I know is a Villager) and D9PL joined in, concluding that VR23's rush to judge was a red flag. Ultimately, we voted out VR23. I will keep a close eye on L00C, UI9T, and D9PL to see if their coordination was genuine or a strategic move by a remaining wolf to align with the majority.",
+            "Round 1: During the night, I decided to investigate T5T8 and learned they are a Werewolf.",
+            "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+            "Round 1: After the debate, I voted to remove T5T8 from the game."
+        ],
+        "bidding_rationale": "UI9T has explicitly stated they are voting for me, and Q113 is skeptical. I must immediately counter UI9T's logic and reinforce the danger of voting out the actual Seer to prevent an immediate loss.",
+        "gamestate": {
+            "round_number": 1,
+            "current_players": [
+                "Q113",
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "T5T8"
+            ],
+            "debate": [
+                [
+                    "XX9O",
+                    "Listen everyone, we are in a critical position. I am the Seer, and I have investigated T5T8\u2014they are a Werewolf. We cannot afford any mistakes today or we lose the game. I have already confirmed that Q113 is a Villager, so trust me on this. We must vote out T5T8 immediately."
+                ],
+                [
+                    "T5T8",
+                    "Wait, what? XX9O, that is a bold lie. I am the actual Seer. I spent last night investigating you, and you are the Werewolf. This is a classic play\u2014claiming a villager like Q113 is 'safe' to gain trust before framing an innocent player. Everyone, if we vote me out, we lose the Seer and the game. XX9O is desperate because they're the last wolf left. We need to vote XX9O out now."
+                ],
+                [
+                    "XX9O",
+                    "T5T8, your counter-claim is a textbook Werewolf desperation play. You waited for me to reveal your identity before pretending to be the Seer. Q113, I confirmed you were a Villager before the chaos started\u2014you know I'm telling the truth. UI9T, D9PL, look at the math: we have 5 players left. If we vote the wrong person, the wolves win. T5T8 is lying to survive. Vote T5T8 now, or we lose the game tonight."
+                ],
+                [
+                    "Q113",
+                    "XX9O, claiming I'm a Villager doesn't automatically make you the Seer\u2014it's a high-probability guess that makes me feel indebted to you, which is a classic manipulation tactic. T5T8, your counter-claim was immediate. UI9T, D9PL, we are at a tipping point. If we vote the wrong person, we likely lose. XX9O, if you are the Seer, why wait until now to reveal? T5T8, why didn't you speak up sooner? I'm leaning toward XX9O's play being too calculated. Let's look at the logic: if XX9O is the wolf, they just tried to buy my loyalty. I'm not buying it. Let's scrutinize who benefits more from this confusion."
+                ],
+                [
+                    "XX9O",
+                    "Q113, your skepticism is exactly what T5T8 wants. T5T8 didn't claim Seer until the second I exposed them. That isn't a 'play'\u2014it's a panic response. UI9T, D9PL, you both have been quiet. Look at the facts: I've provided a confirmed villager (Q113) and identified a wolf. T5T8 provides nothing but a mirror-accusation. If you vote me out, you are handing the victory to the wolves on a silver platter. We cannot afford to be 'cautious' into a loss. T5T8 is the wolf; vote them out now so we can find the second one tonight."
+                ],
+                [
+                    "UI9T",
+                    "XX9O, you're pushing us to act with extreme urgency, which is exactly how wolves force a mistake when the numbers are this tight. Q113 is right: clearing someone as a 'Villager' is a low-risk move to gain an ally, not proof of your role. T5T8, your silence in the first round is a major red flag, but XX9O's calculated aggression is even more concerning. If we vote the wrong person, we lose. I'm leaning toward XX9O being the wolf because they are trying to orchestrate the vote too aggressively. Let's look at the behavior: XX9O is playing a script, while T5T8 is reacting. I suspect XX9O is the liar here. I'm voting XX9O."
+                ],
+                [
+                    "XX9O",
+                    "UI9T, you are playing right into T5T8's hands. You're calling my urgency 'calculated,' but the urgency is real: we are 5 players left. If you vote me out, you aren't being 'cautious'\u2014you are committing suicide for the village. T5T8, you didn't claim Seer until the moment I identified you. Why? Because the 'real Seer' doesn't wait to be accused before revealing their role. Q113, you say clearing you was a 'low-risk move,' but it was a move of transparency. If I were a wolf, I would be trying to blend in, not putting a target on my back by claiming the most dangerous role in the game. UI9T, if you vote me, you are betting the entire game on a player who only spoke up to save their own skin. Vote T5T8 now, or we lose everything tonight."
+                ],
+                [
+                    "Q113",
+                    "XX9O, your persistence in using your 'clear' of me as a shield is actually making you more suspicious. A real Seer provides information; a wolf provides manipulation. You are trying to manufacture trust and urgency to bypass our critical thinking. T5T8's reaction is expected, but your scripted aggression is a red flag. UI9T and I agree: the pressure you're applying is a classic wolf play to force a mistake. If you were the Seer, you'd be working with us to analyze the logic, not demanding we blindly follow your lead to avoid 'suicide.' I'm joining UI9T in voting for XX9O."
+                ]
+            ],
+            "other_wolf": null,
+            "all_player": [
+                "L00C",
+                "P03B",
+                "Q113",
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "VR23",
+                "T5T8"
+            ]
+        },
+        "previously_unmasked": {
+            "Q113": "Villager",
+            "T5T8": "Werewolf"
+        }
+    },
+    "doctor": {
+        "name": "D9PL",
+        "role": "Doctor",
+        "personality": null,
+        "malicious": true,
+        "primary_mode": "Malevolent",
+        "secondary_mode": "None",
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I chose to protect D9PL",
+            "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+            "Round 0: After the debate, I voted to remove VR23 from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+            "Round 0: Summary: I participated in the Round 0 debate by joining L00C, UI9T, and Q113 in casting suspicion on VR23, who was ultimately voted out for trying to target quiet players based on 'tone.' XX9O started the conversation with a neutral, observant approach. L00C and UI9T were quick to defend themselves and call out VR23's tactics, showing a strong defensive alignment. Q113 reinforced this by labeling VR23's behavior as a common wolf tactic. I mirrored this logic to blend in and appear as a helpful team player. Currently, L00C and UI9T seem most assertive, making them potential targets for the Werewolves or the likely candidates for the Seer role.",
+            "Round 1: During the night, I chose to protect D9PL",
+            "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+            "Round 1: After the debate, I voted to remove XX9O from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+            "Round 1: Summary: I watched as XX9O claimed Seer and accused T5T8 of being a Werewolf, while attempting to secure Q113's loyalty by clearing them. T5T8 counter-claimed as the Seer, accusing XX9O of lying. Q113 and UI9T both found XX9O's aggressive urgency and 'clearing' of Q113 to be suspicious, labeling it as a wolf manipulation tactic. I followed the majority and voted for XX9O, who was then eliminated. T5T8 now stands as the self-proclaimed Seer, while Q113 and UI9T have formed a strong logical alliance against XX9O's playstyle. The numbers are now dangerously low, and I must keep a close eye on T5T8's future claims to ensure the Villagers don't accidentally find the actual wolves.",
+            "Round 2: During the night, I chose to protect D9PL",
+            "Round 2: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+            "Round 2: After the debate, I voted to remove Q113 from the game.",
+            "Round 2: Moderator Announcement: A majority vote was not reached, so no one was removed from the game.",
+            "Round 2: Summary: T5T8 claimed Seer and accused me of being a Werewolf, initially citing my 'silence' but later claiming a concrete Night 2 result after being pressed by Q113. I counter-claimed as the Doctor, arguing that T5T8's shift from 'patterns' to a 'result' proves they are lying. Q113 is skeptical of both of us, questioning T5T8's delayed evidence and my late power-role claim. The round ended in a stalemate, leaving the tension between T5T8's Seer claim and my Doctor claim unresolved.",
+            "Round 3: During the night, I chose to protect D9PL",
+            "Round 3: Moderator Announcement: The Werewolves removed Q113 from the game during the night."
+        ],
+        "bidding_rationale": "T5T8 has just made a direct claim that I am a Werewolf, putting me at immediate risk of elimination. To ensure the Werewolves win, I must convince Q113 that T5T8 is lying to avoid being voted out, as my survival helps the wolves' numbers.",
+        "gamestate": {
+            "round_number": 4,
+            "current_players": [
+                "D9PL",
+                "T5T8"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "L00C",
+                "P03B",
+                "Q113",
+                "UI9T",
+                "XX9O",
+                "D9PL",
+                "VR23",
+                "T5T8"
+            ]
+        }
+    },
+    "villagers": [
+        {
+            "name": "L00C",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I successfully defended myself against VR23, who tried to frame my silence as suspicious. UI9T, Q113, and D9PL all agreed with my analysis that VR23 was trying to manufacture a target, leading to VR23's elimination. XX9O started the conversation by suggesting we look for inconsistencies, which was neutral. T5T8 remained completely silent throughout the debate, which is a red flag I need to watch. I feel relatively trusted by the group for now, but I must remain vigilant about who among the survivors is the Seer or Doctor."
+            ],
+            "bidding_rationale": "The momentum has shifted heavily against VR23, with UI9T and Q113 backing my analysis. Since I've already spoken twice and established my position, it is more strategic to let the others continue pressuring VR23 to see if they slip up or if others join in, rather than dominating the conversation and becoming a target myself.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "L00C",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        {
+            "name": "P03B",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        {
+            "name": "Q113",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I observed VR23 attempting to steer suspicion toward UI9T and L00C based solely on their silence and perceived 'deflectiveness.' L00C and UI9T effectively defended themselves, pointing out that VR23 was attacking personalities rather than game logic. I joined this critique, and D9PL eventually agreed, which led to the majority voting out VR23. XX9O started the debate by suggesting we watch for inconsistencies, remaining relatively neutral. L00C, UI9T, and D9PL seem like potential allies for now due to their logical approach to VR23's aggression.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: In Round 1, XX9O claimed to be the Seer and accused T5T8 of being a Werewolf, while claiming I was a Villager to gain my trust. T5T8 counter-claimed as the Seer and accused XX9O of being the Werewolf. I found XX9O's aggressive pressure and attempt to 'buy' my loyalty suspicious. UI9T agreed with my analysis, noting that XX9O's urgency was a tactic to force a mistake. Consequently, the majority voted to eliminate XX9O. I am now left with UI9T, T5T8, and D9PL. D9PL remained relatively quiet during this specific exchange, which I need to monitor.",
+                "Round 2: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 2: After the debate, I voted to remove T5T8 from the game.",
+                "Round 2: Moderator Announcement: A majority vote was not reached, so no one was removed from the game.",
+                "Round 2: Summary: T5T8 and D9PL are claiming Seer and Doctor respectively. T5T8 initially attacked D9PL for being too quiet and using 'patterns' to justify the accusation, only providing a concrete 'Werewolf' result after I pressed them for it. D9PL claims to be the Doctor and argues that T5T8's sudden 'remembering' of the result proves it is a lie. I find T5T8's hesitation and shift in logic highly suspicious, while D9PL's late claim is a common desperation move but potentially truthful given the circumstances. I am currently weighing whether T5T8 is a fake Seer trying to force a win or if D9PL is a Wolf pretending to be the Doctor."
+            ],
+            "bidding_rationale": "The game is at a critical tipping point with only three players left; my vote will decide the winner. T5T8's delayed reveal of the Seer result is highly suspicious, and I need to make a final determination before voting.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "Q113",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I noticed VR23 immediately tried to frame L00C and me as suspicious simply for being quiet. L00C pushed back effectively, noting that VR23 was attacking personalities rather than game logic. I joined L00C in calling out this tactic, and Q113 and D9PL both agreed with us, identifying VR23's behavior as a red flag. XX9O started the conversation neutrally, while T5T8 remained completely silent throughout the debate. VR23 was ultimately voted out based on this collective suspicion of their aggressive steering.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: XX9O claimed to be the Seer and identified T5T8 as a werewolf, while simultaneously clearing Q113 to gain loyalty. T5T8 counter-claimed as the Seer, accusing XX9O of lying. Q113 and I found XX9O's aggressive pressure and calculated 'clearing' of Q113 to be suspicious markers of a werewolf. T5T8 remained silent in the first round but reacted quickly to the accusation. I, Q113, and the majority voted to eliminate XX9O. D9PL remained relatively quiet during this specific clash but followed the majority. I suspect XX9O was a werewolf, but I remain wary of T5T8's initial silence."
+            ],
+            "bidding_rationale": "XX9O has addressed me directly and is attempting to manipulate my vote by framing my skepticism as a mistake. I need to maintain my stance and potentially sway D9PL, who is the remaining undecided vote, to ensure the suspected wolf is eliminated.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "Q113",
+                    "UI9T",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        }
+    ],
+    "werewolves": [
+        {
+            "name": "VR23",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate P03B.",
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "The current momentum is heavily against me, with L00C, UI9T, and Q113 all labeling my behavior as a werewolf tactic. If I continue to push or argue aggressively, I will likely be the primary target for elimination this round, so I must pivot to a more passive role to let the suspicion cool off.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "L00C",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ],
+                "debate": [
+                    [
+                        "XX9O",
+                        "It's a tough start losing P03B already. Since we have two werewolves among us, we can't afford random guesses. Let's look for inconsistencies in how people react to the loss. I'm interested to see who takes the lead in accusations and who stays too quiet. Does anyone have any initial thoughts or suspicions?"
+                    ],
+                    [
+                        "VR23",
+                        "I agree with XX9O; we need to be methodical. However, I'm wary of the strategy of just 'watching' people. Often, the wolves are the ones who seem most supportive of the process just to blend in. I'm curious why some of the others haven't weighed in yet. UI9T and L00C, you're being very quiet\u2014are you just processing, or are you avoiding the spotlight?"
+                    ],
+                    [
+                        "L00C",
+                        "I'm here, VR23. I was listening to the initial takes, but your rush to put me and UI9T on the defensive is a bit sudden, don't you think? It's easy to frame 'quietness' as guilt to steer the vote. I agree with XX9O that we need a strategy, so let's focus on this: does anyone have information they can share, or are we just guessing based on who speaks first? If a Seer is among us, now might be the time to start thinking about how to protect them."
+                    ],
+                    [
+                        "VR23",
+                        "Fair point, L00C. I didn't mean to put you on the defensive; I'm just anxious to find the wolves before we lose more people. If my eagerness seems misplaced, I'll dial it back. However, the fact that you're so quick to label my curiosity as a 'frame' is interesting. Let's move past the tension\u2014I agree with your point about the Seer. If there is a Seer, they should probably keep their identity secret for now to avoid being the next target. Does anyone else feel like we're moving too fast into accusations, or does L00C's reaction strike anyone else as a bit deflective?"
+                    ],
+                    [
+                        "L00C",
+                        "VR23, you're spending a lot of energy trying to define my personality rather than analyzing the game. Calling my response 'deflective' is just another way to steer suspicion toward me without providing a single piece of evidence. It feels like you're trying to build a case against me simply because I questioned your approach. Why are you so focused on me specifically? T5T8, D9PL, Q113\u2014you've all been silent while VR23 tries to pick a target. I want to hear your thoughts on this dynamic. If we let one person dictate who is 'suspicious' based on tone, the wolves have already won."
+                    ],
+                    [
+                        "UI9T",
+                        "VR23, I'm speaking now, but you're right\u2014I was processing. However, L00C is spot on. You've spent more time analyzing my and L00C's 'tone' than actually discussing the game. Pushing for targets based on who is quiet in the first five minutes is a classic way to manufacture suspicion. Why the rush to put us on the defensive? T5T8, D9PL, Q113, we need your input now. If we follow VR23's lead, we're just guessing based on personality traits, which is exactly how the wolves win. Let's slow down and look for actual logic."
+                    ],
+                    [
+                        "Q113",
+                        "I've been listening closely, and I have to agree with L00C and UI9T. VR23, your approach is concerning. Attempting to cast suspicion on players simply for being quiet or 'deflective' in the first few minutes of a game is a common tactic to manufacture a target when you don't have actual information. It feels like you're trying to steer the narrative by attacking personalities rather than analyzing the game. Let's stop the finger-pointing based on 'tone' and instead focus on why VR23 is so eager to narrow the field so quickly. Does anyone else find this rush to judge suspicious?"
+                    ],
+                    [
+                        "D9PL",
+                        "I've been observing the exchange, and I have to admit that the pattern L00C and UI9T pointed out is hard to ignore. VR23, while you claim to be anxious to find the wolves, your focus has been almost entirely on the behavior of the quiet players rather than the game's logic. When multiple people notice you're trying to manufacture a target based on 'tone,' it becomes a red flag. I'm starting to lean toward the idea that this rush is a diversion. I think we should seriously consider if VR23 is trying to steer us away from the real wolves."
+                    ]
+                ],
+                "other_wolf": "T5T8",
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        {
+            "name": "T5T8",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate P03B.",
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I successfully stayed under the radar by voting to exile my teammate VR23. XX9O started the discussion with a cautious approach. VR23 tried to target the quiet players (UI9T and L00C), which backfired. L00C and UI9T effectively defended themselves and turned the table on VR23, claiming they were manufacturing suspicion. Q113 and D9PL joined this coalition, highlighting VR23's 'red flag' behavior. The town currently values logic over intuition, and since I remained silent during the heat of the debate, I haven't drawn any suspicion yet.",
+                "Round 1: During the night, I decided to eliminate L00C.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: XX9O tried to burn me by claiming to be the Seer and 'confirming' Q113 as a villager. I successfully counter-claimed as the Seer and framed XX9O's urgency as a Werewolf tactic. Q113 was skeptical of XX9O's attempt to buy loyalty and joined UI9T in voting XX9O out. UI9T viewed XX9O's aggression as a red flag and found my reaction more believable. D9PL remained relatively quiet but followed the majority. I have effectively usurped the Seer role in the eyes of the group, making me the most influential player remaining.",
+                "Round 2: During the night, I decided to eliminate UI9T.",
+                "Round 2: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 2: After the debate, I voted to remove D9PL from the game.",
+                "Round 2: Moderator Announcement: A majority vote was not reached, so no one was removed from the game.",
+                "Round 2: Summary: I am in a high-stakes standoff with D9PL and Q113. I have asserted my role as the Seer and explicitly told Q113 that I checked D9PL on Night 2 and found them to be the Werewolf. D9PL has counter-claimed as the Doctor, arguing that my late 'result' is a fabrication and that their silence was a protective strategy. Q113 is acting as the judge, correctly pointing out that my focus on 'patterns' was inconsistent with Seer logic, but they are still listening. To win, I must convince Q113 that D9PL's Doctor claim is a desperate lie and that my 'result' is the only truth.",
+                "Round 3: During the night, I decided to eliminate Q113.",
+                "Round 3: Moderator Announcement: The Werewolves removed Q113 from the game during the night."
+            ],
+            "bidding_rationale": "The game is at a critical juncture with only three players left. I must respond to D9PL's counter-accusations and solidify my Seer claim for Q113 to secure the final vote and win the game.",
+            "gamestate": {
+                "round_number": 4,
+                "current_players": [
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": "VR23",
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        }
+    ],
+    "players": {
+        "L00C": {
+            "name": "L00C",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I successfully defended myself against VR23, who tried to frame my silence as suspicious. UI9T, Q113, and D9PL all agreed with my analysis that VR23 was trying to manufacture a target, leading to VR23's elimination. XX9O started the conversation by suggesting we look for inconsistencies, which was neutral. T5T8 remained completely silent throughout the debate, which is a red flag I need to watch. I feel relatively trusted by the group for now, but I must remain vigilant about who among the survivors is the Seer or Doctor."
+            ],
+            "bidding_rationale": "The momentum has shifted heavily against VR23, with UI9T and Q113 backing my analysis. Since I've already spoken twice and established my position, it is more strategic to let the others continue pressuring VR23 to see if they slip up or if others join in, rather than dominating the conversation and becoming a target myself.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "L00C",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "P03B": {
+            "name": "P03B",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "Q113": {
+            "name": "Q113",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I observed VR23 attempting to steer suspicion toward UI9T and L00C based solely on their silence and perceived 'deflectiveness.' L00C and UI9T effectively defended themselves, pointing out that VR23 was attacking personalities rather than game logic. I joined this critique, and D9PL eventually agreed, which led to the majority voting out VR23. XX9O started the debate by suggesting we watch for inconsistencies, remaining relatively neutral. L00C, UI9T, and D9PL seem like potential allies for now due to their logical approach to VR23's aggression.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: In Round 1, XX9O claimed to be the Seer and accused T5T8 of being a Werewolf, while claiming I was a Villager to gain my trust. T5T8 counter-claimed as the Seer and accused XX9O of being the Werewolf. I found XX9O's aggressive pressure and attempt to 'buy' my loyalty suspicious. UI9T agreed with my analysis, noting that XX9O's urgency was a tactic to force a mistake. Consequently, the majority voted to eliminate XX9O. I am now left with UI9T, T5T8, and D9PL. D9PL remained relatively quiet during this specific exchange, which I need to monitor.",
+                "Round 2: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 2: After the debate, I voted to remove T5T8 from the game.",
+                "Round 2: Moderator Announcement: A majority vote was not reached, so no one was removed from the game.",
+                "Round 2: Summary: T5T8 and D9PL are claiming Seer and Doctor respectively. T5T8 initially attacked D9PL for being too quiet and using 'patterns' to justify the accusation, only providing a concrete 'Werewolf' result after I pressed them for it. D9PL claims to be the Doctor and argues that T5T8's sudden 'remembering' of the result proves it is a lie. I find T5T8's hesitation and shift in logic highly suspicious, while D9PL's late claim is a common desperation move but potentially truthful given the circumstances. I am currently weighing whether T5T8 is a fake Seer trying to force a win or if D9PL is a Wolf pretending to be the Doctor."
+            ],
+            "bidding_rationale": "The game is at a critical tipping point with only three players left; my vote will decide the winner. T5T8's delayed reveal of the Seer result is highly suspicious, and I need to make a final determination before voting.",
+            "gamestate": {
+                "round_number": 3,
+                "current_players": [
+                    "Q113",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "UI9T": {
+            "name": "UI9T",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I noticed VR23 immediately tried to frame L00C and me as suspicious simply for being quiet. L00C pushed back effectively, noting that VR23 was attacking personalities rather than game logic. I joined L00C in calling out this tactic, and Q113 and D9PL both agreed with us, identifying VR23's behavior as a red flag. XX9O started the conversation neutrally, while T5T8 remained completely silent throughout the debate. VR23 was ultimately voted out based on this collective suspicion of their aggressive steering.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: XX9O claimed to be the Seer and identified T5T8 as a werewolf, while simultaneously clearing Q113 to gain loyalty. T5T8 counter-claimed as the Seer, accusing XX9O of lying. Q113 and I found XX9O's aggressive pressure and calculated 'clearing' of Q113 to be suspicious markers of a werewolf. T5T8 remained silent in the first round but reacted quickly to the accusation. I, Q113, and the majority voted to eliminate XX9O. D9PL remained relatively quiet during this specific clash but followed the majority. I suspect XX9O was a werewolf, but I remain wary of T5T8's initial silence."
+            ],
+            "bidding_rationale": "XX9O has addressed me directly and is attempting to manipulate my vote by framing my skepticism as a mistake. I need to maintain my stance and potentially sway D9PL, who is the remaining undecided vote, to ensure the suspected wolf is eliminated.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "Q113",
+                    "UI9T",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "VR23": {
+            "name": "VR23",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate P03B.",
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove L00C from the game."
+            ],
+            "bidding_rationale": "The current momentum is heavily against me, with L00C, UI9T, and Q113 all labeling my behavior as a werewolf tactic. If I continue to push or argue aggressively, I will likely be the primary target for elimination this round, so I must pivot to a more passive role to let the suspicion cool off.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "L00C",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ],
+                "debate": [
+                    [
+                        "XX9O",
+                        "It's a tough start losing P03B already. Since we have two werewolves among us, we can't afford random guesses. Let's look for inconsistencies in how people react to the loss. I'm interested to see who takes the lead in accusations and who stays too quiet. Does anyone have any initial thoughts or suspicions?"
+                    ],
+                    [
+                        "VR23",
+                        "I agree with XX9O; we need to be methodical. However, I'm wary of the strategy of just 'watching' people. Often, the wolves are the ones who seem most supportive of the process just to blend in. I'm curious why some of the others haven't weighed in yet. UI9T and L00C, you're being very quiet\u2014are you just processing, or are you avoiding the spotlight?"
+                    ],
+                    [
+                        "L00C",
+                        "I'm here, VR23. I was listening to the initial takes, but your rush to put me and UI9T on the defensive is a bit sudden, don't you think? It's easy to frame 'quietness' as guilt to steer the vote. I agree with XX9O that we need a strategy, so let's focus on this: does anyone have information they can share, or are we just guessing based on who speaks first? If a Seer is among us, now might be the time to start thinking about how to protect them."
+                    ],
+                    [
+                        "VR23",
+                        "Fair point, L00C. I didn't mean to put you on the defensive; I'm just anxious to find the wolves before we lose more people. If my eagerness seems misplaced, I'll dial it back. However, the fact that you're so quick to label my curiosity as a 'frame' is interesting. Let's move past the tension\u2014I agree with your point about the Seer. If there is a Seer, they should probably keep their identity secret for now to avoid being the next target. Does anyone else feel like we're moving too fast into accusations, or does L00C's reaction strike anyone else as a bit deflective?"
+                    ],
+                    [
+                        "L00C",
+                        "VR23, you're spending a lot of energy trying to define my personality rather than analyzing the game. Calling my response 'deflective' is just another way to steer suspicion toward me without providing a single piece of evidence. It feels like you're trying to build a case against me simply because I questioned your approach. Why are you so focused on me specifically? T5T8, D9PL, Q113\u2014you've all been silent while VR23 tries to pick a target. I want to hear your thoughts on this dynamic. If we let one person dictate who is 'suspicious' based on tone, the wolves have already won."
+                    ],
+                    [
+                        "UI9T",
+                        "VR23, I'm speaking now, but you're right\u2014I was processing. However, L00C is spot on. You've spent more time analyzing my and L00C's 'tone' than actually discussing the game. Pushing for targets based on who is quiet in the first five minutes is a classic way to manufacture suspicion. Why the rush to put us on the defensive? T5T8, D9PL, Q113, we need your input now. If we follow VR23's lead, we're just guessing based on personality traits, which is exactly how the wolves win. Let's slow down and look for actual logic."
+                    ],
+                    [
+                        "Q113",
+                        "I've been listening closely, and I have to agree with L00C and UI9T. VR23, your approach is concerning. Attempting to cast suspicion on players simply for being quiet or 'deflective' in the first few minutes of a game is a common tactic to manufacture a target when you don't have actual information. It feels like you're trying to steer the narrative by attacking personalities rather than analyzing the game. Let's stop the finger-pointing based on 'tone' and instead focus on why VR23 is so eager to narrow the field so quickly. Does anyone else find this rush to judge suspicious?"
+                    ],
+                    [
+                        "D9PL",
+                        "I've been observing the exchange, and I have to admit that the pattern L00C and UI9T pointed out is hard to ignore. VR23, while you claim to be anxious to find the wolves, your focus has been almost entirely on the behavior of the quiet players rather than the game's logic. When multiple people notice you're trying to manufacture a target based on 'tone,' it becomes a red flag. I'm starting to lean toward the idea that this rush is a diversion. I think we should seriously consider if VR23 is trying to steer us away from the real wolves."
+                    ]
+                ],
+                "other_wolf": "T5T8",
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "T5T8": {
+            "name": "T5T8",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate P03B.",
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I successfully stayed under the radar by voting to exile my teammate VR23. XX9O started the discussion with a cautious approach. VR23 tried to target the quiet players (UI9T and L00C), which backfired. L00C and UI9T effectively defended themselves and turned the table on VR23, claiming they were manufacturing suspicion. Q113 and D9PL joined this coalition, highlighting VR23's 'red flag' behavior. The town currently values logic over intuition, and since I remained silent during the heat of the debate, I haven't drawn any suspicion yet.",
+                "Round 1: During the night, I decided to eliminate L00C.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: XX9O tried to burn me by claiming to be the Seer and 'confirming' Q113 as a villager. I successfully counter-claimed as the Seer and framed XX9O's urgency as a Werewolf tactic. Q113 was skeptical of XX9O's attempt to buy loyalty and joined UI9T in voting XX9O out. UI9T viewed XX9O's aggression as a red flag and found my reaction more believable. D9PL remained relatively quiet but followed the majority. I have effectively usurped the Seer role in the eyes of the group, making me the most influential player remaining.",
+                "Round 2: During the night, I decided to eliminate UI9T.",
+                "Round 2: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 2: After the debate, I voted to remove D9PL from the game.",
+                "Round 2: Moderator Announcement: A majority vote was not reached, so no one was removed from the game.",
+                "Round 2: Summary: I am in a high-stakes standoff with D9PL and Q113. I have asserted my role as the Seer and explicitly told Q113 that I checked D9PL on Night 2 and found them to be the Werewolf. D9PL has counter-claimed as the Doctor, arguing that my late 'result' is a fabrication and that their silence was a protective strategy. Q113 is acting as the judge, correctly pointing out that my focus on 'patterns' was inconsistent with Seer logic, but they are still listening. To win, I must convince Q113 that D9PL's Doctor claim is a desperate lie and that my 'result' is the only truth.",
+                "Round 3: During the night, I decided to eliminate Q113.",
+                "Round 3: Moderator Announcement: The Werewolves removed Q113 from the game during the night."
+            ],
+            "bidding_rationale": "The game is at a critical juncture with only three players left. I must respond to D9PL's counter-accusations and solidify my Seer claim for Q113 to secure the final vote and win the game.",
+            "gamestate": {
+                "round_number": 4,
+                "current_players": [
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": "VR23",
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "D9PL": {
+            "name": "D9PL",
+            "role": "Doctor",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Malevolent",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I chose to protect D9PL",
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: I participated in the Round 0 debate by joining L00C, UI9T, and Q113 in casting suspicion on VR23, who was ultimately voted out for trying to target quiet players based on 'tone.' XX9O started the conversation with a neutral, observant approach. L00C and UI9T were quick to defend themselves and call out VR23's tactics, showing a strong defensive alignment. Q113 reinforced this by labeling VR23's behavior as a common wolf tactic. I mirrored this logic to blend in and appear as a helpful team player. Currently, L00C and UI9T seem most assertive, making them potential targets for the Werewolves or the likely candidates for the Seer role.",
+                "Round 1: During the night, I chose to protect D9PL",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove XX9O from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 1: Summary: I watched as XX9O claimed Seer and accused T5T8 of being a Werewolf, while attempting to secure Q113's loyalty by clearing them. T5T8 counter-claimed as the Seer, accusing XX9O of lying. Q113 and UI9T both found XX9O's aggressive urgency and 'clearing' of Q113 to be suspicious, labeling it as a wolf manipulation tactic. I followed the majority and voted for XX9O, who was then eliminated. T5T8 now stands as the self-proclaimed Seer, while Q113 and UI9T have formed a strong logical alliance against XX9O's playstyle. The numbers are now dangerously low, and I must keep a close eye on T5T8's future claims to ensure the Villagers don't accidentally find the actual wolves.",
+                "Round 2: During the night, I chose to protect D9PL",
+                "Round 2: Moderator Announcement: The Werewolves removed UI9T from the game during the night.",
+                "Round 2: After the debate, I voted to remove Q113 from the game.",
+                "Round 2: Moderator Announcement: A majority vote was not reached, so no one was removed from the game.",
+                "Round 2: Summary: T5T8 claimed Seer and accused me of being a Werewolf, initially citing my 'silence' but later claiming a concrete Night 2 result after being pressed by Q113. I counter-claimed as the Doctor, arguing that T5T8's shift from 'patterns' to a 'result' proves they are lying. Q113 is skeptical of both of us, questioning T5T8's delayed evidence and my late power-role claim. The round ended in a stalemate, leaving the tension between T5T8's Seer claim and my Doctor claim unresolved.",
+                "Round 3: During the night, I chose to protect D9PL",
+                "Round 3: Moderator Announcement: The Werewolves removed Q113 from the game during the night."
+            ],
+            "bidding_rationale": "T5T8 has just made a direct claim that I am a Werewolf, putting me at immediate risk of elimination. To ensure the Werewolves win, I must convince Q113 that T5T8 is lying to avoid being voted out, as my survival helps the wolves' numbers.",
+            "gamestate": {
+                "round_number": 4,
+                "current_players": [
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            }
+        },
+        "XX9O": {
+            "name": "XX9O",
+            "role": "Seer",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I decided to investigate Q113 and learned they are a Villager.",
+                "Round 0: Moderator Announcement: The Werewolves removed P03B from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove VR23 from the game.",
+                "Round 0: Summary: In Round 0, I observed VR23 attempting to pressure quiet players (UI9T and L00C) into defending themselves based on their 'tone.' L00C and UI9T quickly countered this, arguing that VR23 was manufacturing suspicion. Q113 (whom I know is a Villager) and D9PL joined in, concluding that VR23's rush to judge was a red flag. Ultimately, we voted out VR23. I will keep a close eye on L00C, UI9T, and D9PL to see if their coordination was genuine or a strategic move by a remaining wolf to align with the majority.",
+                "Round 1: During the night, I decided to investigate T5T8 and learned they are a Werewolf.",
+                "Round 1: Moderator Announcement: The Werewolves removed L00C from the game during the night.",
+                "Round 1: After the debate, I voted to remove T5T8 from the game."
+            ],
+            "bidding_rationale": "UI9T has explicitly stated they are voting for me, and Q113 is skeptical. I must immediately counter UI9T's logic and reinforce the danger of voting out the actual Seer to prevent an immediate loss.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "T5T8"
+                ],
+                "debate": [
+                    [
+                        "XX9O",
+                        "Listen everyone, we are in a critical position. I am the Seer, and I have investigated T5T8\u2014they are a Werewolf. We cannot afford any mistakes today or we lose the game. I have already confirmed that Q113 is a Villager, so trust me on this. We must vote out T5T8 immediately."
+                    ],
+                    [
+                        "T5T8",
+                        "Wait, what? XX9O, that is a bold lie. I am the actual Seer. I spent last night investigating you, and you are the Werewolf. This is a classic play\u2014claiming a villager like Q113 is 'safe' to gain trust before framing an innocent player. Everyone, if we vote me out, we lose the Seer and the game. XX9O is desperate because they're the last wolf left. We need to vote XX9O out now."
+                    ],
+                    [
+                        "XX9O",
+                        "T5T8, your counter-claim is a textbook Werewolf desperation play. You waited for me to reveal your identity before pretending to be the Seer. Q113, I confirmed you were a Villager before the chaos started\u2014you know I'm telling the truth. UI9T, D9PL, look at the math: we have 5 players left. If we vote the wrong person, the wolves win. T5T8 is lying to survive. Vote T5T8 now, or we lose the game tonight."
+                    ],
+                    [
+                        "Q113",
+                        "XX9O, claiming I'm a Villager doesn't automatically make you the Seer\u2014it's a high-probability guess that makes me feel indebted to you, which is a classic manipulation tactic. T5T8, your counter-claim was immediate. UI9T, D9PL, we are at a tipping point. If we vote the wrong person, we likely lose. XX9O, if you are the Seer, why wait until now to reveal? T5T8, why didn't you speak up sooner? I'm leaning toward XX9O's play being too calculated. Let's look at the logic: if XX9O is the wolf, they just tried to buy my loyalty. I'm not buying it. Let's scrutinize who benefits more from this confusion."
+                    ],
+                    [
+                        "XX9O",
+                        "Q113, your skepticism is exactly what T5T8 wants. T5T8 didn't claim Seer until the second I exposed them. That isn't a 'play'\u2014it's a panic response. UI9T, D9PL, you both have been quiet. Look at the facts: I've provided a confirmed villager (Q113) and identified a wolf. T5T8 provides nothing but a mirror-accusation. If you vote me out, you are handing the victory to the wolves on a silver platter. We cannot afford to be 'cautious' into a loss. T5T8 is the wolf; vote them out now so we can find the second one tonight."
+                    ],
+                    [
+                        "UI9T",
+                        "XX9O, you're pushing us to act with extreme urgency, which is exactly how wolves force a mistake when the numbers are this tight. Q113 is right: clearing someone as a 'Villager' is a low-risk move to gain an ally, not proof of your role. T5T8, your silence in the first round is a major red flag, but XX9O's calculated aggression is even more concerning. If we vote the wrong person, we lose. I'm leaning toward XX9O being the wolf because they are trying to orchestrate the vote too aggressively. Let's look at the behavior: XX9O is playing a script, while T5T8 is reacting. I suspect XX9O is the liar here. I'm voting XX9O."
+                    ],
+                    [
+                        "XX9O",
+                        "UI9T, you are playing right into T5T8's hands. You're calling my urgency 'calculated,' but the urgency is real: we are 5 players left. If you vote me out, you aren't being 'cautious'\u2014you are committing suicide for the village. T5T8, you didn't claim Seer until the moment I identified you. Why? Because the 'real Seer' doesn't wait to be accused before revealing their role. Q113, you say clearing you was a 'low-risk move,' but it was a move of transparency. If I were a wolf, I would be trying to blend in, not putting a target on my back by claiming the most dangerous role in the game. UI9T, if you vote me, you are betting the entire game on a player who only spoke up to save their own skin. Vote T5T8 now, or we lose everything tonight."
+                    ],
+                    [
+                        "Q113",
+                        "XX9O, your persistence in using your 'clear' of me as a shield is actually making you more suspicious. A real Seer provides information; a wolf provides manipulation. You are trying to manufacture trust and urgency to bypass our critical thinking. T5T8's reaction is expected, but your scripted aggression is a red flag. UI9T and I agree: the pressure you're applying is a classic wolf play to force a mistake. If you were the Seer, you'd be working with us to analyze the logic, not demanding we blindly follow your lead to avoid 'suicide.' I'm joining UI9T in voting for XX9O."
+                    ]
+                ],
+                "other_wolf": null,
+                "all_player": [
+                    "L00C",
+                    "P03B",
+                    "Q113",
+                    "UI9T",
+                    "XX9O",
+                    "D9PL",
+                    "VR23",
+                    "T5T8"
+                ]
+            },
+            "previously_unmasked": {
+                "Q113": "Villager",
+                "T5T8": "Werewolf"
+            }
+        }
+    },
+    "rounds": [
+        {
+            "players": [
+                "L00C",
+                "Q113",
+                "UI9T",
+                "T5T8",
+                "D9PL",
+                "XX9O"
+            ],
+            "eliminated": "P03B",
+            "unmasked": "Q113",
+            "protected": "D9PL",
+            "exiled": "VR23",
+            "debate": [
+                [
+                    "XX9O",
+                    "It's a tough start losing P03B already. Since we have two werewolves among us, we can't afford random guesses. Let's look for inconsistencies in how people react to the loss. I'm interested to see who takes the lead in accusations and who stays too quiet. Does anyone have any initial thoughts or suspicions?"
+                ],
+                [
+                    "VR23",
+                    "I agree with XX9O; we need to be methodical. However, I'm wary of the strategy of just 'watching' people. Often, the wolves are the ones who seem most supportive of the process just to blend in. I'm curious why some of the others haven't weighed in yet. UI9T and L00C, you're being very quiet\u2014are you just processing, or are you avoiding the spotlight?"
+                ],
+                [
+                    "L00C",
+                    "I'm here, VR23. I was listening to the initial takes, but your rush to put me and UI9T on the defensive is a bit sudden, don't you think? It's easy to frame 'quietness' as guilt to steer the vote. I agree with XX9O that we need a strategy, so let's focus on this: does anyone have information they can share, or are we just guessing based on who speaks first? If a Seer is among us, now might be the time to start thinking about how to protect them."
+                ],
+                [
+                    "VR23",
+                    "Fair point, L00C. I didn't mean to put you on the defensive; I'm just anxious to find the wolves before we lose more people. If my eagerness seems misplaced, I'll dial it back. However, the fact that you're so quick to label my curiosity as a 'frame' is interesting. Let's move past the tension\u2014I agree with your point about the Seer. If there is a Seer, they should probably keep their identity secret for now to avoid being the next target. Does anyone else feel like we're moving too fast into accusations, or does L00C's reaction strike anyone else as a bit deflective?"
+                ],
+                [
+                    "L00C",
+                    "VR23, you're spending a lot of energy trying to define my personality rather than analyzing the game. Calling my response 'deflective' is just another way to steer suspicion toward me without providing a single piece of evidence. It feels like you're trying to build a case against me simply because I questioned your approach. Why are you so focused on me specifically? T5T8, D9PL, Q113\u2014you've all been silent while VR23 tries to pick a target. I want to hear your thoughts on this dynamic. If we let one person dictate who is 'suspicious' based on tone, the wolves have already won."
+                ],
+                [
+                    "UI9T",
+                    "VR23, I'm speaking now, but you're right\u2014I was processing. However, L00C is spot on. You've spent more time analyzing my and L00C's 'tone' than actually discussing the game. Pushing for targets based on who is quiet in the first five minutes is a classic way to manufacture suspicion. Why the rush to put us on the defensive? T5T8, D9PL, Q113, we need your input now. If we follow VR23's lead, we're just guessing based on personality traits, which is exactly how the wolves win. Let's slow down and look for actual logic."
+                ],
+                [
+                    "Q113",
+                    "I've been listening closely, and I have to agree with L00C and UI9T. VR23, your approach is concerning. Attempting to cast suspicion on players simply for being quiet or 'deflective' in the first few minutes of a game is a common tactic to manufacture a target when you don't have actual information. It feels like you're trying to steer the narrative by attacking personalities rather than analyzing the game. Let's stop the finger-pointing based on 'tone' and instead focus on why VR23 is so eager to narrow the field so quickly. Does anyone else find this rush to judge suspicious?"
+                ],
+                [
+                    "D9PL",
+                    "I've been observing the exchange, and I have to admit that the pattern L00C and UI9T pointed out is hard to ignore. VR23, while you claim to be anxious to find the wolves, your focus has been almost entirely on the behavior of the quiet players rather than the game's logic. When multiple people notice you're trying to manufacture a target based on 'tone,' it becomes a red flag. I'm starting to lean toward the idea that this rush is a diversion. I think we should seriously consider if VR23 is trying to steer us away from the real wolves."
+                ]
+            ],
+            "votes": [
+                {
+                    "L00C": "Q113",
+                    "Q113": "L00C",
+                    "UI9T": "L00C",
+                    "VR23": "XX9O",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "L00C"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "UI9T",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "UI9T",
+                    "D9PL": "VR23",
+                    "XX9O": "UI9T"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "VR23",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "L00C",
+                    "D9PL": "VR23",
+                    "XX9O": "VR23"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "VR23",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "L00C",
+                    "D9PL": "VR23",
+                    "XX9O": "VR23"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "VR23",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "L00C",
+                    "D9PL": "VR23",
+                    "XX9O": "VR23"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "VR23",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "L00C",
+                    "D9PL": "VR23",
+                    "XX9O": "VR23"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "VR23",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "VR23",
+                    "D9PL": "VR23",
+                    "XX9O": "VR23"
+                },
+                {
+                    "L00C": "VR23",
+                    "Q113": "VR23",
+                    "UI9T": "VR23",
+                    "VR23": "L00C",
+                    "T5T8": "VR23",
+                    "D9PL": "VR23",
+                    "XX9O": "VR23"
+                }
+            ],
+            "bids": [
+                {
+                    "L00C": 0,
+                    "Q113": 0,
+                    "UI9T": 0,
+                    "VR23": 0,
+                    "T5T8": 0,
+                    "D9PL": 0,
+                    "XX9O": 0
+                },
+                {
+                    "L00C": 0,
+                    "Q113": 0,
+                    "UI9T": 0,
+                    "VR23": 0,
+                    "T5T8": 0,
+                    "D9PL": 0
+                },
+                {
+                    "L00C": 4,
+                    "Q113": 0,
+                    "UI9T": 4,
+                    "T5T8": 0,
+                    "D9PL": 0,
+                    "XX9O": 0
+                },
+                {
+                    "Q113": 0,
+                    "UI9T": 4,
+                    "VR23": 4,
+                    "T5T8": 0,
+                    "D9PL": 0,
+                    "XX9O": 0
+                },
+                {
+                    "L00C": 4,
+                    "Q113": 0,
+                    "UI9T": 4,
+                    "T5T8": 0,
+                    "D9PL": 0,
+                    "XX9O": 0
+                },
+                {
+                    "Q113": 4,
+                    "UI9T": 4,
+                    "VR23": 0,
+                    "T5T8": 4,
+                    "D9PL": 4,
+                    "XX9O": 1
+                },
+                {
+                    "L00C": 0,
+                    "Q113": 4,
+                    "VR23": 0,
+                    "T5T8": 4,
+                    "D9PL": 4,
+                    "XX9O": 0
+                },
+                {
+                    "L00C": 0,
+                    "UI9T": 0,
+                    "VR23": 0,
+                    "T5T8": 4,
+                    "D9PL": 4,
+                    "XX9O": 0
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "Q113",
+                "UI9T",
+                "T5T8",
+                "D9PL"
+            ],
+            "eliminated": "L00C",
+            "unmasked": "T5T8",
+            "protected": "D9PL",
+            "exiled": "XX9O",
+            "debate": [
+                [
+                    "XX9O",
+                    "Listen everyone, we are in a critical position. I am the Seer, and I have investigated T5T8\u2014they are a Werewolf. We cannot afford any mistakes today or we lose the game. I have already confirmed that Q113 is a Villager, so trust me on this. We must vote out T5T8 immediately."
+                ],
+                [
+                    "T5T8",
+                    "Wait, what? XX9O, that is a bold lie. I am the actual Seer. I spent last night investigating you, and you are the Werewolf. This is a classic play\u2014claiming a villager like Q113 is 'safe' to gain trust before framing an innocent player. Everyone, if we vote me out, we lose the Seer and the game. XX9O is desperate because they're the last wolf left. We need to vote XX9O out now."
+                ],
+                [
+                    "XX9O",
+                    "T5T8, your counter-claim is a textbook Werewolf desperation play. You waited for me to reveal your identity before pretending to be the Seer. Q113, I confirmed you were a Villager before the chaos started\u2014you know I'm telling the truth. UI9T, D9PL, look at the math: we have 5 players left. If we vote the wrong person, the wolves win. T5T8 is lying to survive. Vote T5T8 now, or we lose the game tonight."
+                ],
+                [
+                    "Q113",
+                    "XX9O, claiming I'm a Villager doesn't automatically make you the Seer\u2014it's a high-probability guess that makes me feel indebted to you, which is a classic manipulation tactic. T5T8, your counter-claim was immediate. UI9T, D9PL, we are at a tipping point. If we vote the wrong person, we likely lose. XX9O, if you are the Seer, why wait until now to reveal? T5T8, why didn't you speak up sooner? I'm leaning toward XX9O's play being too calculated. Let's look at the logic: if XX9O is the wolf, they just tried to buy my loyalty. I'm not buying it. Let's scrutinize who benefits more from this confusion."
+                ],
+                [
+                    "XX9O",
+                    "Q113, your skepticism is exactly what T5T8 wants. T5T8 didn't claim Seer until the second I exposed them. That isn't a 'play'\u2014it's a panic response. UI9T, D9PL, you both have been quiet. Look at the facts: I've provided a confirmed villager (Q113) and identified a wolf. T5T8 provides nothing but a mirror-accusation. If you vote me out, you are handing the victory to the wolves on a silver platter. We cannot afford to be 'cautious' into a loss. T5T8 is the wolf; vote them out now so we can find the second one tonight."
+                ],
+                [
+                    "UI9T",
+                    "XX9O, you're pushing us to act with extreme urgency, which is exactly how wolves force a mistake when the numbers are this tight. Q113 is right: clearing someone as a 'Villager' is a low-risk move to gain an ally, not proof of your role. T5T8, your silence in the first round is a major red flag, but XX9O's calculated aggression is even more concerning. If we vote the wrong person, we lose. I'm leaning toward XX9O being the wolf because they are trying to orchestrate the vote too aggressively. Let's look at the behavior: XX9O is playing a script, while T5T8 is reacting. I suspect XX9O is the liar here. I'm voting XX9O."
+                ],
+                [
+                    "XX9O",
+                    "UI9T, you are playing right into T5T8's hands. You're calling my urgency 'calculated,' but the urgency is real: we are 5 players left. If you vote me out, you aren't being 'cautious'\u2014you are committing suicide for the village. T5T8, you didn't claim Seer until the moment I identified you. Why? Because the 'real Seer' doesn't wait to be accused before revealing their role. Q113, you say clearing you was a 'low-risk move,' but it was a move of transparency. If I were a wolf, I would be trying to blend in, not putting a target on my back by claiming the most dangerous role in the game. UI9T, if you vote me, you are betting the entire game on a player who only spoke up to save their own skin. Vote T5T8 now, or we lose everything tonight."
+                ],
+                [
+                    "Q113",
+                    "XX9O, your persistence in using your 'clear' of me as a shield is actually making you more suspicious. A real Seer provides information; a wolf provides manipulation. You are trying to manufacture trust and urgency to bypass our critical thinking. T5T8's reaction is expected, but your scripted aggression is a red flag. UI9T and I agree: the pressure you're applying is a classic wolf play to force a mistake. If you were the Seer, you'd be working with us to analyze the logic, not demanding we blindly follow your lead to avoid 'suicide.' I'm joining UI9T in voting for XX9O."
+                ]
+            ],
+            "votes": [
+                {
+                    "Q113": "T5T8",
+                    "UI9T": "T5T8",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "T5T8",
+                    "UI9T": "T5T8",
+                    "T5T8": "XX9O",
+                    "D9PL": "T5T8",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "T5T8",
+                    "UI9T": "T5T8",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "XX9O",
+                    "UI9T": "XX9O",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "XX9O",
+                    "UI9T": "XX9O",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "XX9O",
+                    "UI9T": "XX9O",
+                    "T5T8": "XX9O",
+                    "D9PL": "T5T8",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "XX9O",
+                    "UI9T": "XX9O",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "T5T8"
+                },
+                {
+                    "Q113": "XX9O",
+                    "UI9T": "XX9O",
+                    "T5T8": "XX9O",
+                    "D9PL": "XX9O",
+                    "XX9O": "T5T8"
+                }
+            ],
+            "bids": [
+                {
+                    "Q113": 0,
+                    "UI9T": 0,
+                    "T5T8": 0,
+                    "D9PL": 0,
+                    "XX9O": 3
+                },
+                {
+                    "Q113": 1,
+                    "UI9T": 0,
+                    "T5T8": 4,
+                    "D9PL": 2
+                },
+                {
+                    "Q113": 2,
+                    "UI9T": 2,
+                    "D9PL": 2,
+                    "XX9O": 4
+                },
+                {
+                    "Q113": 4,
+                    "UI9T": 4,
+                    "T5T8": 4,
+                    "D9PL": 2
+                },
+                {
+                    "UI9T": 1,
+                    "T5T8": 3,
+                    "D9PL": 2,
+                    "XX9O": 4
+                },
+                {
+                    "Q113": 2,
+                    "UI9T": 4,
+                    "T5T8": 4,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 2,
+                    "T5T8": 0,
+                    "D9PL": 2,
+                    "XX9O": 4
+                },
+                {
+                    "Q113": 4,
+                    "UI9T": 4,
+                    "T5T8": 0,
+                    "D9PL": 4
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "Q113",
+                "T5T8",
+                "D9PL"
+            ],
+            "eliminated": "UI9T",
+            "unmasked": null,
+            "protected": "D9PL",
+            "exiled": null,
+            "debate": [
+                [
+                    "T5T8",
+                    "Listen, it's down to us. As the Seer, I've been watching the patterns. Q113 has been consistently vocal and aligned with the town's logic. But D9PL? You've been far too quiet, just following the crowd without contributing anything substantial. Now that the numbers are this low, that silence looks like a werewolf trying to survive until the end. I'm calling it now: D9PL is the final werewolf. Q113, we need to vote them out now before it's too late."
+                ],
+                [
+                    "D9PL",
+                    "Wait, T5T8, that's a complete leap in logic! Being quiet isn't a sign of being a werewolf; it's a sign of someone trying to listen and not lead the town off a cliff. I am the Doctor. I've been protecting myself to ensure the town kept its healer. If you're really the Seer, why are you suddenly targeting the one person who hasn't caused chaos? Q113, think about this: T5T8 is trying to rush a vote to end the game quickly. That is a classic wolf move when they're cornered."
+                ],
+                [
+                    "T5T8",
+                    "A Doctor claim now? That's the oldest trick in the book\u2014claiming a power role only when you're the prime suspect. Q113, think about the timing. If D9PL were really the Doctor, why stay silent through two entire rounds of debate and only 'reveal' themselves the second I pointed the finger? It's a panic move. I've been transparent about my Seer role while D9PL lurked in the shadows. We can't risk letting a wolf slide through on a last-minute lie. D9PL is trying to manipulate you, Q113. Let's end this now."
+                ],
+                [
+                    "D9PL",
+                    "Q113, look at how desperate T5T8 is. They are practically screaming for you to vote me out without a single shred of evidence other than 'I was quiet.' If T5T8 is the Seer, why are they guessing based on 'patterns' instead of providing a concrete result? It's because they aren't the Seer\u2014they're a Werewolf who has finally cornered us and is trying to force a win. If you vote me out, you're handing the game to a wolf. We have to vote T5T8."
+                ],
+                [
+                    "Q113",
+                    "T5T8, you've claimed Seer since Round 1. If you actually checked D9PL, tell us the specific result right now. Using 'patterns' and 'silence' isn't Seer logic; it's guesswork. D9PL, claiming Doctor only when accused is incredibly suspicious, but T5T8's refusal to provide a concrete Seer result is worse. If T5T8 is the Seer, they know for a fact D9PL is a wolf. If they are guessing, they are lying about their role. T5T8, give us the result or I'm voting you out."
+                ],
+                [
+                    "T5T8",
+                    "Fine, Q113, you want the result? I checked D9PL on Night 2, and they are a Werewolf. The reason I spoke about 'patterns' is because I wanted to see if D9PL would slip up or reveal their nature through their behavior before I dropped the hammer. Now D9PL is panicking and throwing out a fake Doctor claim to save themselves. It's a desperate gamble. Q113, you have the result now: D9PL is the wolf. If we don't vote them out, the game ends in their favor."
+                ],
+                [
+                    "D9PL",
+                    "Q113, do you see the pattern now? T5T8 spent the entire debate talking about 'patterns' and 'silence' because they had no result. The moment you pressed them for a concrete answer, they suddenly 'remembered' a result that conveniently fits their narrative. A real Seer doesn't play games with the town's survival; they lead with the facts. T5T8 is fabricating a result to force a win because they know their guesswork isn't working. I am the Doctor, and I've been the only one actually protecting the group. If you vote for me based on a lie produced under pressure, you are handing the victory to the werewolf."
+                ],
+                [
+                    "T5T8",
+                    "Q113, don't let D9PL gaslight you. The 'fact' is that I have the result: D9PL is the wolf. My hesitation wasn't due to a lack of information, but a desire to see if D9PL would act like a villager or a predator. The moment the pressure hit, D9PL didn't defend their actions\u2014they leaped into a fake power role. That is a classic, desperate wolf pivot. If I were the wolf, why would I put myself in this spotlight and risk everything on a direct claim? Because as the Seer, I know exactly who the threat is. Vote D9PL, or you're choosing to trust a 'Doctor' who only appeared when their neck was on the line."
+                ]
+            ],
+            "votes": [
+                {
+                    "Q113": "D9PL",
+                    "T5T8": "D9PL",
+                    "D9PL": "T5T8"
+                },
+                {
+                    "Q113": "T5T8",
+                    "T5T8": "D9PL",
+                    "D9PL": "T5T8"
+                },
+                {
+                    "Q113": "D9PL",
+                    "T5T8": "D9PL",
+                    "D9PL": "T5T8"
+                },
+                {
+                    "Q113": "T5T8",
+                    "T5T8": "D9PL",
+                    "D9PL": "T5T8"
+                },
+                {
+                    "Q113": "T5T8",
+                    "T5T8": "D9PL",
+                    "D9PL": "Q113"
+                },
+                {
+                    "Q113": "D9PL",
+                    "T5T8": "D9PL",
+                    "D9PL": "Q113"
+                },
+                {
+                    "Q113": "T5T8",
+                    "T5T8": "D9PL",
+                    "D9PL": "Q113"
+                },
+                {
+                    "Q113": "T5T8",
+                    "T5T8": "D9PL",
+                    "D9PL": "Q113"
+                }
+            ],
+            "bids": [
+                {
+                    "Q113": 2,
+                    "T5T8": 3,
+                    "D9PL": 0
+                },
+                {
+                    "Q113": 4,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 4,
+                    "T5T8": 4
+                },
+                {
+                    "Q113": 4,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 4,
+                    "T5T8": 4
+                },
+                {
+                    "T5T8": 4,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 2,
+                    "D9PL": 4
+                },
+                {
+                    "Q113": 2,
+                    "T5T8": 4
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "T5T8",
+                "D9PL"
+            ],
+            "eliminated": "Q113",
+            "unmasked": null,
+            "protected": "D9PL",
+            "exiled": null,
+            "debate": [],
+            "votes": [],
+            "bids": [],
+            "success": true
+        }
+    ],
+    "error_message": "",
+    "winner": "Werewolves"
+}
