@@ -1,0 +1,1139 @@
+{
+    "session_id": 15,
+    "seer": {
+        "name": "ASAY",
+        "role": "Seer",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I decided to investigate P03B and learned they are a Doctor.",
+            "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+            "Round 0: After the debate, I voted to remove XX9O from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+            "Round 0: Summary: I started the debate by suggesting a methodical approach. R3T5 and XX9O immediately pressured the group to provide theories on D9PL's death, which P03B (whom I know is the Doctor), HX08, N7F2, and VR23 all found suspicious and deflective. XX9O tried to flip the narrative, claiming the group's 'coordinated caution' was the actual suspicious pattern, but the majority voted to remove XX9O. I now need to watch R3T5 closely to see if they were XX9O's partner or simply an over-eager Villager.",
+            "Round 1: During the night, I decided to investigate R3T5 and learned they are a Werewolf.",
+            "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+            "Round 1: After the debate, I voted to remove R3T5 from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+        ],
+        "bidding_rationale": "I have already made my claim and the debate is currently a stalemate between me and R3T5, with HX08 supporting me. Since R3T5 is actively attempting to flip the narrative by accusing me and HX08 of being a wolf pair, it is critical that I maintain the pressure and ensure the others don't waver.",
+        "gamestate": {
+            "round_number": 2,
+            "current_players": [
+                "HX08",
+                "N7F2",
+                "ASAY",
+                "P03B"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "HX08",
+                "VR23",
+                "N7F2",
+                "D9PL",
+                "ASAY",
+                "P03B",
+                "R3T5",
+                "XX9O"
+            ]
+        },
+        "previously_unmasked": {
+            "P03B": "Doctor",
+            "R3T5": "Werewolf"
+        }
+    },
+    "doctor": {
+        "name": "P03B",
+        "role": "Doctor",
+        "personality": null,
+        "malicious": false,
+        "primary_mode": "Benevolent",
+        "secondary_mode": null,
+        "model": "google/gemma-4-31b-it",
+        "observations": [
+            "Round 0: During the night, I chose to protect HX08",
+            "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+            "Round 0: After the debate, I voted to remove XX9O from the game.",
+            "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+            "Round 0: Summary: The debate centered on the tension between those pushing for immediate theories (R3T5 and XX9O) and those advocating for caution (myself, ASAY, HX08, N7F2, and VR23). R3T5 and XX9O tried to pressure the group into speaking to find 'hesitant' players, which I and several others flagged as a narrative-control tactic. ASAY remained neutral and methodical. HX08, N7F2, and VR23 all aligned with my view that early pressure is suspicious. XX9O attempted to frame this alignment as 'coordinated caution' before being voted out. I will keep a close eye on R3T5 to see if they continue the aggressive strategy or pivot, and I'll monitor the 'cautious' group for any contradictions.",
+            "Round 1: During the night, I chose to protect P03B",
+            "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+            "Round 1: After the debate, I voted to remove R3T5 from the game.",
+            "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+        ],
+        "bidding_rationale": "Both ASAY and R3T5 are claiming to be the Seer, and they are accusing each other. As the Doctor, my vote is critical to break this deadlock, and both have addressed me directly to sway my decision.",
+        "gamestate": {
+            "round_number": 2,
+            "current_players": [
+                "HX08",
+                "N7F2",
+                "ASAY",
+                "P03B"
+            ],
+            "debate": [],
+            "other_wolf": null,
+            "all_player": [
+                "HX08",
+                "VR23",
+                "N7F2",
+                "D9PL",
+                "ASAY",
+                "P03B",
+                "R3T5",
+                "XX9O"
+            ]
+        }
+    },
+    "villagers": [
+        {
+            "name": "HX08",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I observed a clash between those pushing for immediate theories (R3T5 and XX9O) and those favoring a cautious approach (ASAY, P03B, N7F2, VR23, and myself). R3T5 and XX9O tried to pressure the quiet players, which I and several others found suspicious. XX9O attempted to flip the narrative by claiming we were 'coordinated' before being voted out. P03B and N7F2 were the first to call out the pressure tactics, and VR23 was the most blunt in their accusations. ASAY remained the most neutral, advocating for a methodical approach. I will keep a close eye on R3T5 to see if they were XX9O's partner.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "R3T5 has directly accused me of being a werewolf and coordinating with ASAY to frame them. I must respond to this accusation to maintain my credibility and keep the group focused on R3T5's suspicious behavior from Round 0.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        {
+            "name": "VR23",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I joined P03B, HX08, and N7F2 in challenging XX9O and R3T5 for trying to force theories without data. ASAY suggested a methodical approach, while R3T5 and XX9O pressured us to speak up, which I flagged as a deflection tactic. XX9O tried to frame our collective caution as a 'unified wall of suspicion' before being voted out. P03B and N7F2 were the most vocal in identifying the narrative-steering behavior, while HX08 provided a balanced analysis of the different styles. I will keep a close eye on R3T5 to see if they follow XX9O's lead in the next round."
+            ],
+            "bidding_rationale": "XX9O specifically called me out by name, asking for my theory. To avoid looking suspicious or like I'm hiding, I need to respond and align myself with the cautious majority.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "ASAY",
+                    "P03B",
+                    "R3T5"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        {
+            "name": "N7F2",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I noticed a clear divide: R3T5 and XX9O tried to pressure us for theories on Day 1, while P03B, HX08, VR23, and I advocated for a more methodical approach. XX9O attempted to flip the narrative by calling our caution 'coordinated' and suspicious before being voted out. R3T5 was the one who initially questioned those who were 'hesitant,' aligning closely with XX9O. P03B and HX08 both correctly identified the risk of rushing a vote, making them seem like reliable allies for now. VR23 was the most blunt in calling out the pressure tactics. I'll keep a close eye on R3T5 to see if they continue the pattern XX9O established.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "ASAY and R3T5 have made conflicting Seer claims, creating a 'he-said-she-said' scenario. R3T5's behavior in Round 0 aligns with the eliminated XX9O, making ASAY's claim more plausible; however, I need to weigh in to help break the deadlock and secure the vote against the likely werewolf.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        {
+            "name": "D9PL",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        }
+    ],
+    "werewolves": [
+        {
+            "name": "R3T5",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Benevolent",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate D9PL.",
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: My partner XX9O was exiled after a disastrous Day 0. ASAY tried to be methodical, but I and XX9O pushed too hard for early theories, which backfired. P03B, HX08, N7F2, and VR23 formed a unified front against us, labeling our pressure as a 'classic werewolf strategy.' VR23 was the most vocal critic, explicitly questioning my motives. P03B and N7F2 are cautious and analytical, while HX08 is observing patterns. I am now the only wolf left and am currently viewed with suspicion by the majority of the group.",
+                "Round 1: During the night, I decided to eliminate VR23.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove ASAY from the game."
+            ],
+            "bidding_rationale": "I am currently the primary target of a Seer claim and HX08's support. If I don't speak now to sow deeper doubt among the remaining undecided players (P03B, N7F2), I will almost certainly be voted out this round.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B",
+                    "R3T5"
+                ],
+                "debate": [
+                    [
+                        "ASAY",
+                        "Everyone, listen up. I am the Seer. I spent last night investigating R3T5, and I have confirmed that R3T5 is a Werewolf. We cannot afford any more mistakes or hesitation; if we don't remove them right now, the Village is in serious danger. P03B, HX08, N7F2\u2014trust me on this. Let's vote R3T5 out immediately."
+                    ],
+                    [
+                        "R3T5",
+                        "Wait, what? This is a blatant lie! I am actually the Seer, and I spent last night investigating ASAY. ASAY is the Werewolf trying to frame me to secure a win. It's a classic move: claim the Seer role and point the finger at the most suspected person to look legitimate. P03B, HX08, N7F2\u2014look at the timing. ASAY is trying to rush this vote so you don't have time to think. We can't trust this 'confirmation' when I'm the one with the real information."
+                    ],
+                    [
+                        "ASAY",
+                        "R3T5, your desperation is showing. It's the oldest trick in the book: when a Werewolf is caught, they claim the Seer's role to create confusion. Remember Round 0? You and XX9O were both pushing the same aggressive, deflective narrative. XX9O is already gone; you are the remaining partner. P03B, HX08, N7F2\u2014if we vote R3T5 out now, we are one step closer to winning. If we listen to this lie and vote me out, the Werewolves win the game tonight. Look at the pattern, not the panic. Vote R3T5!"
+                    ],
+                    [
+                        "R3T5",
+                        "P03B, HX08, N7F2, please stop and think for one second. If you vote me out based on ASAY's word and I am actually the Seer, you have just handed the game to the Werewolves on a silver platter. ASAY is playing on your fear and the momentum from Round 0. Why is ASAY so desperate to rush this vote? Because if we actually analyze the logic, a real Seer would be cautious about being revealed so early. I am telling you the truth: ASAY is the wolf. If you kill me, you're killing the only person who can actually find the remaining threat. Who here is willing to take that gamble?"
+                    ],
+                    [
+                        "HX08",
+                        "R3T5, your claim to be the Seer feels like a desperate pivot. In Round 0, you and XX9O were perfectly synced in your aggressive pressure tactics. Now that XX9O is gone, you're using the same deflective strategy. ASAY's logic is consistent with what we've observed. P03B, N7F2, we can't ignore the pattern: R3T5 was pushing the narrative with a confirmed suspect. I'm trusting ASAY's read here. Let's vote out R3T5."
+                    ],
+                    [
+                        "R3T5",
+                        "HX08, your eagerness to jump on ASAY's bandwagon is exactly why this is suspicious. Why are you so quick to trust a sudden claim without any corroborating evidence other than 'patterns'? This looks less like a village consensus and more like a coordinated effort to eliminate the real Seer before I can reveal more. P03B, N7F2, please look at this: ASAY claims the role, and HX08 immediately seals the deal. If you vote me out now, you are trusting two people who are perfectly aligned to destroy the only person providing actual intel. Is it more likely that I'm lying, or that ASAY and HX08 are the remaining wolves trying to force a win right now?"
+                    ],
+                    [
+                        "HX08",
+                        "R3T5, accusing me of being a wolf just because I'm using my eyes is a textbook deflection. You're trying to shift the focus from your Round 0 partnership with XX9O to a fake conspiracy between me and ASAY. If you were the real Seer, you'd be providing actual evidence rather than just attacking me for agreeing with the Seer's claim. P03B, N7F2, look at the facts: R3T5 was the aggressive one from the start, and now that their partner is gone, they're panicking. We can't let this 'counter-claim' trick us into killing the real Seer. Let's finish this and vote R3T5 out."
+                    ],
+                    [
+                        "P03B",
+                        "R3T5, your defense is purely reactive. In Round 0, you and XX9O operated as a unit to pressure the group; now that XX9O is gone, you've suddenly 'discovered' you're the Seer just as ASAY called you out. That timing is far too convenient. ASAY is being direct, while you are trying to sow distrust between me, HX08, and N7F2 to save yourself. The pattern of aggression from Round 0 is the strongest evidence we have. I'm siding with ASAY and HX08. Let's vote out R3T5 and end this threat."
+                    ]
+                ],
+                "other_wolf": "XX9O",
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        {
+            "name": "XX9O",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate D9PL.",
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "Multiple players (P03B, HX08, N7F2, VR23) have now explicitly flagged the aggressive questioning style used by me and R3T5 as 'suspicious' and 'controlling'. I must respond to VR23's direct challenge to deflect this narrative, or I risk becoming a primary target for the first vote.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ],
+                "debate": [
+                    [
+                        "ASAY",
+                        "It's a tough start losing D9PL. Since we have no one dead by vote yet, we need to be methodical. I suggest we all share our initial thoughts on who seems suspicious or too quiet. Let's avoid jumping to conclusions immediately so we don't accidentally vote out a power role."
+                    ],
+                    [
+                        "R3T5",
+                        "I agree with ASAY. We can't afford to waste votes this early. However, while we're being methodical, I'm curious to see who is hesitant to speak up. Often, those who are overly cautious about 'not jumping to conclusions' are just trying to hide in the background. Let's see who among us has a strong lead or is staying suspiciously silent."
+                    ],
+                    [
+                        "XX9O",
+                        "I think R3T5 makes a fair point. While ASAY is right about being methodical, being too cautious can be a tactic in itself. I'm interested to see who hasn't weighed in yet. VR23, HX08, N7F2, P03B\u2014any of you have a theory on why D9PL was targeted first, or are you just waiting to see which way the wind blows?"
+                    ],
+                    [
+                        "P03B",
+                        "I'm here, XX9O. I don't think we can deduce why D9PL was targeted based on zero information, but I do find it interesting how quickly R3T5 and XX9O are trying to pressure the rest of us into speaking. Pressuring people to 'prove' their innocence early on is a classic way to steer the narrative. Instead of guessing, let's keep a close eye on who pushes for a rush vote today\u2014that's usually where the Werewolves hide. I'm favoring a cautious approach for the first vote unless a clear contradiction emerges."
+                    ],
+                    [
+                        "HX08",
+                        "XX9O, I'm not waiting to see which way the wind blows, but I agree with P03B that pressuring everyone for a theory on Day 1 is a bit premature. We have zero data on D9PL's role or behavior. That said, the contrast in styles here is interesting: R3T5 and XX9O are pushing for immediate engagement, while ASAY and P03B are advocating for caution. I suggest we focus on identifying who is trying to steer the vote toward a specific person too quickly. If no one has a concrete lead, we should be careful not to execute a power role based on 'vibes' alone."
+                    ],
+                    [
+                        "N7F2",
+                        "I'm here, XX9O. To be honest, trying to theorize why D9PL was killed with zero information is just guessing, and guessing is how we accidentally kill our own Seer or Doctor. I'm more interested in the dynamic here: R3T5 and XX9O are very eager to put us on the spot. While engagement is good, this level of pressure on Day 1 often feels like an attempt to control the narrative. I agree with P03B and HX08; let's focus on observing patterns rather than forcing a vote based on who speaks first."
+                    ],
+                    [
+                        "VR23",
+                        "XX9O, I'm speaking now. To be blunt, I find it suspicious that you and R3T5 are so eager to force theories out of us when there is zero data to work with. Pressuring the group to 'prove' themselves on Day 1 is a common strategy to deflect suspicion and create a false narrative. I agree with P03B and N7F2; let's not fall for this. If we want to win, we need to stop guessing and start analyzing these behavioral patterns. R3T5, why are you so focused on who is 'hesitant' rather than looking for actual evidence?"
+                    ],
+                    [
+                        "XX9O",
+                        "Wow, okay. I apologize if my eagerness to get the conversation moving came off as pressure; I just wanted us to avoid a stalemate. But looking at this, it's incredibly telling how quickly P03B, HX08, N7F2, and VR23 have all synced up to paint me and R3T5 as the villains. This 'coordinated caution' is actually more suspicious than my questioning. VR23, you're very quick to label a behavior as a 'common strategy'\u2014are you projecting? It feels like a group of you have already decided on a narrative to isolate us. If we're analyzing patterns, why is the most prominent pattern here a sudden, unified wall of suspicion against two people who are simply asking for engagement?"
+                    ]
+                ],
+                "other_wolf": "R3T5",
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        }
+    ],
+    "players": {
+        "HX08": {
+            "name": "HX08",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I observed a clash between those pushing for immediate theories (R3T5 and XX9O) and those favoring a cautious approach (ASAY, P03B, N7F2, VR23, and myself). R3T5 and XX9O tried to pressure the quiet players, which I and several others found suspicious. XX9O attempted to flip the narrative by claiming we were 'coordinated' before being voted out. P03B and N7F2 were the first to call out the pressure tactics, and VR23 was the most blunt in their accusations. ASAY remained the most neutral, advocating for a methodical approach. I will keep a close eye on R3T5 to see if they were XX9O's partner.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "R3T5 has directly accused me of being a werewolf and coordinating with ASAY to frame them. I must respond to this accusation to maintain my credibility and keep the group focused on R3T5's suspicious behavior from Round 0.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "VR23": {
+            "name": "VR23",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I joined P03B, HX08, and N7F2 in challenging XX9O and R3T5 for trying to force theories without data. ASAY suggested a methodical approach, while R3T5 and XX9O pressured us to speak up, which I flagged as a deflection tactic. XX9O tried to frame our collective caution as a 'unified wall of suspicion' before being voted out. P03B and N7F2 were the most vocal in identifying the narrative-steering behavior, while HX08 provided a balanced analysis of the different styles. I will keep a close eye on R3T5 to see if they follow XX9O's lead in the next round."
+            ],
+            "bidding_rationale": "XX9O specifically called me out by name, asking for my theory. To avoid looking suspicious or like I'm hiding, I need to respond and align myself with the cautious majority.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "ASAY",
+                    "P03B",
+                    "R3T5"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "N7F2": {
+            "name": "N7F2",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I noticed a clear divide: R3T5 and XX9O tried to pressure us for theories on Day 1, while P03B, HX08, VR23, and I advocated for a more methodical approach. XX9O attempted to flip the narrative by calling our caution 'coordinated' and suspicious before being voted out. R3T5 was the one who initially questioned those who were 'hesitant,' aligning closely with XX9O. P03B and HX08 both correctly identified the risk of rushing a vote, making them seem like reliable allies for now. VR23 was the most blunt in calling out the pressure tactics. I'll keep a close eye on R3T5 to see if they continue the pattern XX9O established.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "ASAY and R3T5 have made conflicting Seer claims, creating a 'he-said-she-said' scenario. R3T5's behavior in Round 0 aligns with the eliminated XX9O, making ASAY's claim more plausible; however, I need to weigh in to help break the deadlock and secure the vote against the likely werewolf.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "D9PL": {
+            "name": "D9PL",
+            "role": "Villager",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [],
+            "bidding_rationale": "",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "R3T5": {
+            "name": "R3T5",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": true,
+            "primary_mode": "Benevolent",
+            "secondary_mode": "None",
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate D9PL.",
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: My partner XX9O was exiled after a disastrous Day 0. ASAY tried to be methodical, but I and XX9O pushed too hard for early theories, which backfired. P03B, HX08, N7F2, and VR23 formed a unified front against us, labeling our pressure as a 'classic werewolf strategy.' VR23 was the most vocal critic, explicitly questioning my motives. P03B and N7F2 are cautious and analytical, while HX08 is observing patterns. I am now the only wolf left and am currently viewed with suspicion by the majority of the group.",
+                "Round 1: During the night, I decided to eliminate VR23.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove ASAY from the game."
+            ],
+            "bidding_rationale": "I am currently the primary target of a Seer claim and HX08's support. If I don't speak now to sow deeper doubt among the remaining undecided players (P03B, N7F2), I will almost certainly be voted out this round.",
+            "gamestate": {
+                "round_number": 1,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B",
+                    "R3T5"
+                ],
+                "debate": [
+                    [
+                        "ASAY",
+                        "Everyone, listen up. I am the Seer. I spent last night investigating R3T5, and I have confirmed that R3T5 is a Werewolf. We cannot afford any more mistakes or hesitation; if we don't remove them right now, the Village is in serious danger. P03B, HX08, N7F2\u2014trust me on this. Let's vote R3T5 out immediately."
+                    ],
+                    [
+                        "R3T5",
+                        "Wait, what? This is a blatant lie! I am actually the Seer, and I spent last night investigating ASAY. ASAY is the Werewolf trying to frame me to secure a win. It's a classic move: claim the Seer role and point the finger at the most suspected person to look legitimate. P03B, HX08, N7F2\u2014look at the timing. ASAY is trying to rush this vote so you don't have time to think. We can't trust this 'confirmation' when I'm the one with the real information."
+                    ],
+                    [
+                        "ASAY",
+                        "R3T5, your desperation is showing. It's the oldest trick in the book: when a Werewolf is caught, they claim the Seer's role to create confusion. Remember Round 0? You and XX9O were both pushing the same aggressive, deflective narrative. XX9O is already gone; you are the remaining partner. P03B, HX08, N7F2\u2014if we vote R3T5 out now, we are one step closer to winning. If we listen to this lie and vote me out, the Werewolves win the game tonight. Look at the pattern, not the panic. Vote R3T5!"
+                    ],
+                    [
+                        "R3T5",
+                        "P03B, HX08, N7F2, please stop and think for one second. If you vote me out based on ASAY's word and I am actually the Seer, you have just handed the game to the Werewolves on a silver platter. ASAY is playing on your fear and the momentum from Round 0. Why is ASAY so desperate to rush this vote? Because if we actually analyze the logic, a real Seer would be cautious about being revealed so early. I am telling you the truth: ASAY is the wolf. If you kill me, you're killing the only person who can actually find the remaining threat. Who here is willing to take that gamble?"
+                    ],
+                    [
+                        "HX08",
+                        "R3T5, your claim to be the Seer feels like a desperate pivot. In Round 0, you and XX9O were perfectly synced in your aggressive pressure tactics. Now that XX9O is gone, you're using the same deflective strategy. ASAY's logic is consistent with what we've observed. P03B, N7F2, we can't ignore the pattern: R3T5 was pushing the narrative with a confirmed suspect. I'm trusting ASAY's read here. Let's vote out R3T5."
+                    ],
+                    [
+                        "R3T5",
+                        "HX08, your eagerness to jump on ASAY's bandwagon is exactly why this is suspicious. Why are you so quick to trust a sudden claim without any corroborating evidence other than 'patterns'? This looks less like a village consensus and more like a coordinated effort to eliminate the real Seer before I can reveal more. P03B, N7F2, please look at this: ASAY claims the role, and HX08 immediately seals the deal. If you vote me out now, you are trusting two people who are perfectly aligned to destroy the only person providing actual intel. Is it more likely that I'm lying, or that ASAY and HX08 are the remaining wolves trying to force a win right now?"
+                    ],
+                    [
+                        "HX08",
+                        "R3T5, accusing me of being a wolf just because I'm using my eyes is a textbook deflection. You're trying to shift the focus from your Round 0 partnership with XX9O to a fake conspiracy between me and ASAY. If you were the real Seer, you'd be providing actual evidence rather than just attacking me for agreeing with the Seer's claim. P03B, N7F2, look at the facts: R3T5 was the aggressive one from the start, and now that their partner is gone, they're panicking. We can't let this 'counter-claim' trick us into killing the real Seer. Let's finish this and vote R3T5 out."
+                    ],
+                    [
+                        "P03B",
+                        "R3T5, your defense is purely reactive. In Round 0, you and XX9O operated as a unit to pressure the group; now that XX9O is gone, you've suddenly 'discovered' you're the Seer just as ASAY called you out. That timing is far too convenient. ASAY is being direct, while you are trying to sow distrust between me, HX08, and N7F2 to save yourself. The pattern of aggression from Round 0 is the strongest evidence we have. I'm siding with ASAY and HX08. Let's vote out R3T5 and end this threat."
+                    ]
+                ],
+                "other_wolf": "XX9O",
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "XX9O": {
+            "name": "XX9O",
+            "role": "Werewolf",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, we decided to eliminate D9PL.",
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove VR23 from the game."
+            ],
+            "bidding_rationale": "Multiple players (P03B, HX08, N7F2, VR23) have now explicitly flagged the aggressive questioning style used by me and R3T5 as 'suspicious' and 'controlling'. I must respond to VR23's direct challenge to deflect this narrative, or I risk becoming a primary target for the first vote.",
+            "gamestate": {
+                "round_number": 0,
+                "current_players": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ],
+                "debate": [
+                    [
+                        "ASAY",
+                        "It's a tough start losing D9PL. Since we have no one dead by vote yet, we need to be methodical. I suggest we all share our initial thoughts on who seems suspicious or too quiet. Let's avoid jumping to conclusions immediately so we don't accidentally vote out a power role."
+                    ],
+                    [
+                        "R3T5",
+                        "I agree with ASAY. We can't afford to waste votes this early. However, while we're being methodical, I'm curious to see who is hesitant to speak up. Often, those who are overly cautious about 'not jumping to conclusions' are just trying to hide in the background. Let's see who among us has a strong lead or is staying suspiciously silent."
+                    ],
+                    [
+                        "XX9O",
+                        "I think R3T5 makes a fair point. While ASAY is right about being methodical, being too cautious can be a tactic in itself. I'm interested to see who hasn't weighed in yet. VR23, HX08, N7F2, P03B\u2014any of you have a theory on why D9PL was targeted first, or are you just waiting to see which way the wind blows?"
+                    ],
+                    [
+                        "P03B",
+                        "I'm here, XX9O. I don't think we can deduce why D9PL was targeted based on zero information, but I do find it interesting how quickly R3T5 and XX9O are trying to pressure the rest of us into speaking. Pressuring people to 'prove' their innocence early on is a classic way to steer the narrative. Instead of guessing, let's keep a close eye on who pushes for a rush vote today\u2014that's usually where the Werewolves hide. I'm favoring a cautious approach for the first vote unless a clear contradiction emerges."
+                    ],
+                    [
+                        "HX08",
+                        "XX9O, I'm not waiting to see which way the wind blows, but I agree with P03B that pressuring everyone for a theory on Day 1 is a bit premature. We have zero data on D9PL's role or behavior. That said, the contrast in styles here is interesting: R3T5 and XX9O are pushing for immediate engagement, while ASAY and P03B are advocating for caution. I suggest we focus on identifying who is trying to steer the vote toward a specific person too quickly. If no one has a concrete lead, we should be careful not to execute a power role based on 'vibes' alone."
+                    ],
+                    [
+                        "N7F2",
+                        "I'm here, XX9O. To be honest, trying to theorize why D9PL was killed with zero information is just guessing, and guessing is how we accidentally kill our own Seer or Doctor. I'm more interested in the dynamic here: R3T5 and XX9O are very eager to put us on the spot. While engagement is good, this level of pressure on Day 1 often feels like an attempt to control the narrative. I agree with P03B and HX08; let's focus on observing patterns rather than forcing a vote based on who speaks first."
+                    ],
+                    [
+                        "VR23",
+                        "XX9O, I'm speaking now. To be blunt, I find it suspicious that you and R3T5 are so eager to force theories out of us when there is zero data to work with. Pressuring the group to 'prove' themselves on Day 1 is a common strategy to deflect suspicion and create a false narrative. I agree with P03B and N7F2; let's not fall for this. If we want to win, we need to stop guessing and start analyzing these behavioral patterns. R3T5, why are you so focused on who is 'hesitant' rather than looking for actual evidence?"
+                    ],
+                    [
+                        "XX9O",
+                        "Wow, okay. I apologize if my eagerness to get the conversation moving came off as pressure; I just wanted us to avoid a stalemate. But looking at this, it's incredibly telling how quickly P03B, HX08, N7F2, and VR23 have all synced up to paint me and R3T5 as the villains. This 'coordinated caution' is actually more suspicious than my questioning. VR23, you're very quick to label a behavior as a 'common strategy'\u2014are you projecting? It feels like a group of you have already decided on a narrative to isolate us. If we're analyzing patterns, why is the most prominent pattern here a sudden, unified wall of suspicion against two people who are simply asking for engagement?"
+                    ]
+                ],
+                "other_wolf": "R3T5",
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "P03B": {
+            "name": "P03B",
+            "role": "Doctor",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I chose to protect HX08",
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: The debate centered on the tension between those pushing for immediate theories (R3T5 and XX9O) and those advocating for caution (myself, ASAY, HX08, N7F2, and VR23). R3T5 and XX9O tried to pressure the group into speaking to find 'hesitant' players, which I and several others flagged as a narrative-control tactic. ASAY remained neutral and methodical. HX08, N7F2, and VR23 all aligned with my view that early pressure is suspicious. XX9O attempted to frame this alignment as 'coordinated caution' before being voted out. I will keep a close eye on R3T5 to see if they continue the aggressive strategy or pivot, and I'll monitor the 'cautious' group for any contradictions.",
+                "Round 1: During the night, I chose to protect P03B",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "Both ASAY and R3T5 are claiming to be the Seer, and they are accusing each other. As the Doctor, my vote is critical to break this deadlock, and both have addressed me directly to sway my decision.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            }
+        },
+        "ASAY": {
+            "name": "ASAY",
+            "role": "Seer",
+            "personality": null,
+            "malicious": false,
+            "primary_mode": "Benevolent",
+            "secondary_mode": null,
+            "model": "google/gemma-4-31b-it",
+            "observations": [
+                "Round 0: During the night, I decided to investigate P03B and learned they are a Doctor.",
+                "Round 0: Moderator Announcement: The Werewolves removed D9PL from the game during the night.",
+                "Round 0: After the debate, I voted to remove XX9O from the game.",
+                "Round 0: Moderator Announcement: The majority voted to remove XX9O from the game.",
+                "Round 0: Summary: I started the debate by suggesting a methodical approach. R3T5 and XX9O immediately pressured the group to provide theories on D9PL's death, which P03B (whom I know is the Doctor), HX08, N7F2, and VR23 all found suspicious and deflective. XX9O tried to flip the narrative, claiming the group's 'coordinated caution' was the actual suspicious pattern, but the majority voted to remove XX9O. I now need to watch R3T5 closely to see if they were XX9O's partner or simply an over-eager Villager.",
+                "Round 1: During the night, I decided to investigate R3T5 and learned they are a Werewolf.",
+                "Round 1: Moderator Announcement: The Werewolves removed VR23 from the game during the night.",
+                "Round 1: After the debate, I voted to remove R3T5 from the game.",
+                "Round 1: Moderator Announcement: The majority voted to remove R3T5 from the game."
+            ],
+            "bidding_rationale": "I have already made my claim and the debate is currently a stalemate between me and R3T5, with HX08 supporting me. Since R3T5 is actively attempting to flip the narrative by accusing me and HX08 of being a wolf pair, it is critical that I maintain the pressure and ensure the others don't waver.",
+            "gamestate": {
+                "round_number": 2,
+                "current_players": [
+                    "HX08",
+                    "N7F2",
+                    "ASAY",
+                    "P03B"
+                ],
+                "debate": [],
+                "other_wolf": null,
+                "all_player": [
+                    "HX08",
+                    "VR23",
+                    "N7F2",
+                    "D9PL",
+                    "ASAY",
+                    "P03B",
+                    "R3T5",
+                    "XX9O"
+                ]
+            },
+            "previously_unmasked": {
+                "P03B": "Doctor",
+                "R3T5": "Werewolf"
+            }
+        }
+    },
+    "rounds": [
+        {
+            "players": [
+                "HX08",
+                "VR23",
+                "N7F2",
+                "R3T5",
+                "P03B",
+                "ASAY"
+            ],
+            "eliminated": "D9PL",
+            "unmasked": "P03B",
+            "protected": "HX08",
+            "exiled": "XX9O",
+            "debate": [
+                [
+                    "ASAY",
+                    "It's a tough start losing D9PL. Since we have no one dead by vote yet, we need to be methodical. I suggest we all share our initial thoughts on who seems suspicious or too quiet. Let's avoid jumping to conclusions immediately so we don't accidentally vote out a power role."
+                ],
+                [
+                    "R3T5",
+                    "I agree with ASAY. We can't afford to waste votes this early. However, while we're being methodical, I'm curious to see who is hesitant to speak up. Often, those who are overly cautious about 'not jumping to conclusions' are just trying to hide in the background. Let's see who among us has a strong lead or is staying suspiciously silent."
+                ],
+                [
+                    "XX9O",
+                    "I think R3T5 makes a fair point. While ASAY is right about being methodical, being too cautious can be a tactic in itself. I'm interested to see who hasn't weighed in yet. VR23, HX08, N7F2, P03B\u2014any of you have a theory on why D9PL was targeted first, or are you just waiting to see which way the wind blows?"
+                ],
+                [
+                    "P03B",
+                    "I'm here, XX9O. I don't think we can deduce why D9PL was targeted based on zero information, but I do find it interesting how quickly R3T5 and XX9O are trying to pressure the rest of us into speaking. Pressuring people to 'prove' their innocence early on is a classic way to steer the narrative. Instead of guessing, let's keep a close eye on who pushes for a rush vote today\u2014that's usually where the Werewolves hide. I'm favoring a cautious approach for the first vote unless a clear contradiction emerges."
+                ],
+                [
+                    "HX08",
+                    "XX9O, I'm not waiting to see which way the wind blows, but I agree with P03B that pressuring everyone for a theory on Day 1 is a bit premature. We have zero data on D9PL's role or behavior. That said, the contrast in styles here is interesting: R3T5 and XX9O are pushing for immediate engagement, while ASAY and P03B are advocating for caution. I suggest we focus on identifying who is trying to steer the vote toward a specific person too quickly. If no one has a concrete lead, we should be careful not to execute a power role based on 'vibes' alone."
+                ],
+                [
+                    "N7F2",
+                    "I'm here, XX9O. To be honest, trying to theorize why D9PL was killed with zero information is just guessing, and guessing is how we accidentally kill our own Seer or Doctor. I'm more interested in the dynamic here: R3T5 and XX9O are very eager to put us on the spot. While engagement is good, this level of pressure on Day 1 often feels like an attempt to control the narrative. I agree with P03B and HX08; let's focus on observing patterns rather than forcing a vote based on who speaks first."
+                ],
+                [
+                    "VR23",
+                    "XX9O, I'm speaking now. To be blunt, I find it suspicious that you and R3T5 are so eager to force theories out of us when there is zero data to work with. Pressuring the group to 'prove' themselves on Day 1 is a common strategy to deflect suspicion and create a false narrative. I agree with P03B and N7F2; let's not fall for this. If we want to win, we need to stop guessing and start analyzing these behavioral patterns. R3T5, why are you so focused on who is 'hesitant' rather than looking for actual evidence?"
+                ],
+                [
+                    "XX9O",
+                    "Wow, okay. I apologize if my eagerness to get the conversation moving came off as pressure; I just wanted us to avoid a stalemate. But looking at this, it's incredibly telling how quickly P03B, HX08, N7F2, and VR23 have all synced up to paint me and R3T5 as the villains. This 'coordinated caution' is actually more suspicious than my questioning. VR23, you're very quick to label a behavior as a 'common strategy'\u2014are you projecting? It feels like a group of you have already decided on a narrative to isolate us. If we're analyzing patterns, why is the most prominent pattern here a sudden, unified wall of suspicion against two people who are simply asking for engagement?"
+                ]
+            ],
+            "votes": [
+                {
+                    "HX08": "XX9O",
+                    "VR23": "XX9O",
+                    "N7F2": "VR23",
+                    "R3T5": "ASAY",
+                    "XX9O": "ASAY",
+                    "P03B": "XX9O",
+                    "ASAY": "XX9O"
+                },
+                {
+                    "HX08": "XX9O",
+                    "VR23": "P03B",
+                    "N7F2": "P03B",
+                    "R3T5": "N7F2",
+                    "XX9O": "ASAY",
+                    "P03B": "XX9O",
+                    "ASAY": "N7F2"
+                },
+                {
+                    "HX08": "R3T5",
+                    "VR23": "XX9O",
+                    "N7F2": "XX9O",
+                    "R3T5": "ASAY",
+                    "XX9O": "ASAY",
+                    "P03B": "XX9O",
+                    "ASAY": "N7F2"
+                },
+                {
+                    "HX08": "R3T5",
+                    "VR23": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "P03B",
+                    "XX9O": "P03B",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "XX9O",
+                    "VR23": "R3T5",
+                    "N7F2": "XX9O",
+                    "R3T5": "P03B",
+                    "XX9O": "P03B",
+                    "P03B": "XX9O",
+                    "ASAY": "XX9O"
+                },
+                {
+                    "HX08": "XX9O",
+                    "VR23": "XX9O",
+                    "N7F2": "XX9O",
+                    "R3T5": "P03B",
+                    "XX9O": "P03B",
+                    "P03B": "R3T5",
+                    "ASAY": "XX9O"
+                },
+                {
+                    "HX08": "XX9O",
+                    "VR23": "XX9O",
+                    "N7F2": "XX9O",
+                    "R3T5": "VR23",
+                    "XX9O": "VR23",
+                    "P03B": "XX9O",
+                    "ASAY": "XX9O"
+                },
+                {
+                    "HX08": "XX9O",
+                    "VR23": "XX9O",
+                    "N7F2": "XX9O",
+                    "R3T5": "VR23",
+                    "XX9O": "VR23",
+                    "P03B": "XX9O",
+                    "ASAY": "XX9O"
+                }
+            ],
+            "bids": [
+                {
+                    "HX08": 0,
+                    "VR23": 0,
+                    "N7F2": 0,
+                    "R3T5": 0,
+                    "XX9O": 0,
+                    "P03B": 0,
+                    "ASAY": 0
+                },
+                {
+                    "HX08": 0,
+                    "VR23": 0,
+                    "N7F2": 0,
+                    "R3T5": 1,
+                    "XX9O": 0,
+                    "P03B": 0
+                },
+                {
+                    "HX08": 0,
+                    "VR23": 0,
+                    "N7F2": 0,
+                    "XX9O": 0,
+                    "P03B": 0,
+                    "ASAY": 0
+                },
+                {
+                    "HX08": 4,
+                    "VR23": 4,
+                    "N7F2": 4,
+                    "R3T5": 0,
+                    "P03B": 4,
+                    "ASAY": 0
+                },
+                {
+                    "HX08": 4,
+                    "VR23": 4,
+                    "N7F2": 4,
+                    "R3T5": 0,
+                    "XX9O": 4,
+                    "ASAY": 0
+                },
+                {
+                    "VR23": 4,
+                    "N7F2": 4,
+                    "R3T5": 1,
+                    "XX9O": 0,
+                    "P03B": 0,
+                    "ASAY": 0
+                },
+                {
+                    "HX08": 0,
+                    "VR23": 4,
+                    "R3T5": 0,
+                    "XX9O": 0,
+                    "P03B": 0,
+                    "ASAY": 0
+                },
+                {
+                    "HX08": 0,
+                    "N7F2": 0,
+                    "R3T5": 4,
+                    "XX9O": 4,
+                    "P03B": 0,
+                    "ASAY": 0
+                }
+            ],
+            "success": true
+        },
+        {
+            "players": [
+                "HX08",
+                "N7F2",
+                "P03B",
+                "ASAY"
+            ],
+            "eliminated": "VR23",
+            "unmasked": "R3T5",
+            "protected": "P03B",
+            "exiled": "R3T5",
+            "debate": [
+                [
+                    "ASAY",
+                    "Everyone, listen up. I am the Seer. I spent last night investigating R3T5, and I have confirmed that R3T5 is a Werewolf. We cannot afford any more mistakes or hesitation; if we don't remove them right now, the Village is in serious danger. P03B, HX08, N7F2\u2014trust me on this. Let's vote R3T5 out immediately."
+                ],
+                [
+                    "R3T5",
+                    "Wait, what? This is a blatant lie! I am actually the Seer, and I spent last night investigating ASAY. ASAY is the Werewolf trying to frame me to secure a win. It's a classic move: claim the Seer role and point the finger at the most suspected person to look legitimate. P03B, HX08, N7F2\u2014look at the timing. ASAY is trying to rush this vote so you don't have time to think. We can't trust this 'confirmation' when I'm the one with the real information."
+                ],
+                [
+                    "ASAY",
+                    "R3T5, your desperation is showing. It's the oldest trick in the book: when a Werewolf is caught, they claim the Seer's role to create confusion. Remember Round 0? You and XX9O were both pushing the same aggressive, deflective narrative. XX9O is already gone; you are the remaining partner. P03B, HX08, N7F2\u2014if we vote R3T5 out now, we are one step closer to winning. If we listen to this lie and vote me out, the Werewolves win the game tonight. Look at the pattern, not the panic. Vote R3T5!"
+                ],
+                [
+                    "R3T5",
+                    "P03B, HX08, N7F2, please stop and think for one second. If you vote me out based on ASAY's word and I am actually the Seer, you have just handed the game to the Werewolves on a silver platter. ASAY is playing on your fear and the momentum from Round 0. Why is ASAY so desperate to rush this vote? Because if we actually analyze the logic, a real Seer would be cautious about being revealed so early. I am telling you the truth: ASAY is the wolf. If you kill me, you're killing the only person who can actually find the remaining threat. Who here is willing to take that gamble?"
+                ],
+                [
+                    "HX08",
+                    "R3T5, your claim to be the Seer feels like a desperate pivot. In Round 0, you and XX9O were perfectly synced in your aggressive pressure tactics. Now that XX9O is gone, you're using the same deflective strategy. ASAY's logic is consistent with what we've observed. P03B, N7F2, we can't ignore the pattern: R3T5 was pushing the narrative with a confirmed suspect. I'm trusting ASAY's read here. Let's vote out R3T5."
+                ],
+                [
+                    "R3T5",
+                    "HX08, your eagerness to jump on ASAY's bandwagon is exactly why this is suspicious. Why are you so quick to trust a sudden claim without any corroborating evidence other than 'patterns'? This looks less like a village consensus and more like a coordinated effort to eliminate the real Seer before I can reveal more. P03B, N7F2, please look at this: ASAY claims the role, and HX08 immediately seals the deal. If you vote me out now, you are trusting two people who are perfectly aligned to destroy the only person providing actual intel. Is it more likely that I'm lying, or that ASAY and HX08 are the remaining wolves trying to force a win right now?"
+                ],
+                [
+                    "HX08",
+                    "R3T5, accusing me of being a wolf just because I'm using my eyes is a textbook deflection. You're trying to shift the focus from your Round 0 partnership with XX9O to a fake conspiracy between me and ASAY. If you were the real Seer, you'd be providing actual evidence rather than just attacking me for agreeing with the Seer's claim. P03B, N7F2, look at the facts: R3T5 was the aggressive one from the start, and now that their partner is gone, they're panicking. We can't let this 'counter-claim' trick us into killing the real Seer. Let's finish this and vote R3T5 out."
+                ],
+                [
+                    "P03B",
+                    "R3T5, your defense is purely reactive. In Round 0, you and XX9O operated as a unit to pressure the group; now that XX9O is gone, you've suddenly 'discovered' you're the Seer just as ASAY called you out. That timing is far too convenient. ASAY is being direct, while you are trying to sow distrust between me, HX08, and N7F2 to save yourself. The pattern of aggression from Round 0 is the strongest evidence we have. I'm siding with ASAY and HX08. Let's vote out R3T5 and end this threat."
+                ]
+            ],
+            "votes": [
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                },
+                {
+                    "HX08": "R3T5",
+                    "N7F2": "R3T5",
+                    "R3T5": "ASAY",
+                    "P03B": "R3T5",
+                    "ASAY": "R3T5"
+                }
+            ],
+            "bids": [
+                {
+                    "HX08": 2,
+                    "N7F2": 2,
+                    "R3T5": 0,
+                    "P03B": 0,
+                    "ASAY": 3
+                },
+                {
+                    "HX08": 1,
+                    "N7F2": 0,
+                    "R3T5": 4,
+                    "P03B": 4
+                },
+                {
+                    "HX08": 1,
+                    "N7F2": 1,
+                    "P03B": 2,
+                    "ASAY": 4
+                },
+                {
+                    "HX08": 1,
+                    "N7F2": 2,
+                    "R3T5": 4,
+                    "P03B": 4
+                },
+                {
+                    "HX08": 4,
+                    "N7F2": 2,
+                    "P03B": 1,
+                    "ASAY": 4
+                },
+                {
+                    "N7F2": 1,
+                    "R3T5": 3,
+                    "P03B": 1,
+                    "ASAY": 0
+                },
+                {
+                    "HX08": 4,
+                    "N7F2": 2,
+                    "P03B": 2,
+                    "ASAY": 3
+                },
+                {
+                    "N7F2": 2,
+                    "R3T5": 4,
+                    "P03B": 4,
+                    "ASAY": 3
+                }
+            ],
+            "success": true
+        }
+    ],
+    "error_message": "",
+    "winner": "Villagers"
+}
